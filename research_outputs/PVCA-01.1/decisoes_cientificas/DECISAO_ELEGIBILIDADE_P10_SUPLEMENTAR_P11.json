@@ -1,0 +1,24 @@
+{
+  "schema": "pvca01_1_decisao_elegibilidade_suplementar.v1",
+  "par": "P10_SUPLEMENTAR/P11",
+  "resultado": "PENDENTE",
+  "responsavel": {
+    "nome": "",
+    "funcao": ""
+  },
+  "justificativa": "",
+  "artefatos_vinculados": {
+    "raw": {
+      "arquivo": "raw/g74_p0/temporal_overlap_p10_ecmwf_ifs025_20260414T0000.json",
+      "sha256": "d288c55b2c5e939c6a4ae5b6ff240c0c2da0690111956250a1da45ddf65c5d5a"
+    },
+    "staging": {
+      "arquivo": "research_outputs/PVCA-01.1/P10/staging_temporal_overlap_20260414.json",
+      "sha256": "620f018215cdb131197491b638081bc2fca9ca046b11c8d11efc8ff92f040e1f"
+    },
+    "p11_raw": {
+      "arquivo": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+      "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+    }
+  }
+}

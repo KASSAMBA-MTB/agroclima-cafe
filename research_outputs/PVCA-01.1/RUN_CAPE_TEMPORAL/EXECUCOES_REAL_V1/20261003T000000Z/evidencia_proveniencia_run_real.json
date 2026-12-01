@@ -1,0 +1,41 @@
+{
+  "schema": "pvca01_1_cape_run_provenance.v1",
+  "run_id": "PVCA011-RUN-CAPE-20261003T000000Z",
+  "provider": "Open-Meteo Single Runs API",
+  "retrieved_at_utc": "2026-12-01T01:04:41Z",
+  "artifact_id": "PVCA011-RUN-CAPE-20261003T000000Z-RESPONSE",
+  "request_id": "PVCA011-RUN-CAPE-20261003T000000Z-REQUEST",
+  "response_id": "PVCA011-RUN-CAPE-20261003T000000Z-RESPONSE",
+  "artifact": {
+    "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/open_meteo_original_response.json",
+    "sha256": "24c9d18193dda53bffad6506908ab1d266984e34180f5852fc77ddd4e35fe3fd"
+  },
+  "source": "Open-Meteo Single Runs API",
+  "endpoint": "https://single-runs-api.open-meteo.com/v1/forecast",
+  "model": "ecmwf_ifs025",
+  "model_version": "ecmwf_ifs025",
+  "requested_coordinates": {
+    "latitude": -21.7874,
+    "longitude": -46.5614
+  },
+  "returned_coordinates": {
+    "latitude": -21.75,
+    "longitude": -46.5
+  },
+  "municipality": "Andradas",
+  "ibge_code": "3102605",
+  "method": "land",
+  "http_status": 200,
+  "error": null,
+  "query_parameters": {
+    "latitude": "-21.7874",
+    "longitude": "-46.5614",
+    "timezone": "GMT",
+    "cell_selection": "land",
+    "models": "ecmwf_ifs025",
+    "hourly": "cape,temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,wind_speed_10m,wind_direction_10m,pressure_msl,surface_pressure,temperature_850hPa,relative_humidity_850hPa,geopotential_height_850hPa,temperature_500hPa,geopotential_height_500hPa",
+    "forecast_days": "2",
+    "run": "2026-10-03T00:00"
+  },
+  "request_url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-21.7874&longitude=-46.5614&timezone=GMT&cell_selection=land&models=ecmwf_ifs025&hourly=cape%2Ctemperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cprecipitation%2Cwind_speed_10m%2Cwind_direction_10m%2Cpressure_msl%2Csurface_pressure%2Ctemperature_850hPa%2Crelative_humidity_850hPa%2Cgeopotential_height_850hPa%2Ctemperature_500hPa%2Cgeopotential_height_500hPa&forecast_days=2&run=2026-10-03T00%3A00"
+}

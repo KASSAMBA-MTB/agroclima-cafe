@@ -1,0 +1,244 @@
+{
+  "schema": "pvca01_1_manifesto_integridade_pacote_c.v1",
+  "generated_utc": "2026-12-01T14:16:43.802544+00:00",
+  "self_hash": "EXCLUDED_FROM_SELF_REFERENTIAL_MANIFEST",
+  "source_files": [
+    {
+      "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+      "size_bytes": 281881,
+      "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6",
+      "role": "P9_staging",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+      "size_bytes": 14091,
+      "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314",
+      "role": "P10_primary_raw_or_staging",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+      "size_bytes": 13961,
+      "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285",
+      "role": "P11_primary_raw_or_staging",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+      "size_bytes": 14070,
+      "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068",
+      "role": "P9_primary_response",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "raw/g74_p0/temporal_overlap_p10_ecmwf_ifs025_20260414T0000.json",
+      "size_bytes": 6196,
+      "sha256": "d288c55b2c5e939c6a4ae5b6ff240c0c2da0690111956250a1da45ddf65c5d5a",
+      "role": "reconciler_verified_input",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-01/pacote_a_governanca_v1.json",
+      "size_bytes": 29010,
+      "sha256": "9891337e8d70ee4572e8a18695370d99c4ba3f33cb1c66248ac31b5f8cd50ee3",
+      "role": "mission_reference",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-02/indice_referencias_pacote_b_v3.json",
+      "size_bytes": 1374,
+      "sha256": "1be4defc47e6e332e5ed26a65d2185dab8528fda4bb3cdc5010c18626e606f6a",
+      "role": "mission_reference",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-02/manifesto_integridade_pacote_b_v3.json",
+      "size_bytes": 35981,
+      "sha256": "85d34997e0e8d3d5bdca562198b63d39e98bbde4d7e6e63c6902beb358a8677c",
+      "role": "mission_reference",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-02/pacote_b_proveniencia_auditoria_integral_v3.json",
+      "size_bytes": 71331,
+      "sha256": "b0c345731954adf3063842f984f840295a27f3ec07512d3ef7ddfe2a83d0bdc6",
+      "role": "mission_reference",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-02/relatorio_pacote_b_proveniencia_auditoria_integral_v3.md",
+      "size_bytes": 6200,
+      "sha256": "797fb586998a92ac2c5d2c9b97ea706b1c39388e0929c44bb8e020fb67bc3109",
+      "role": "mission_reference",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/matriz_compatibilidade_mp0124_2.json",
+      "size_bytes": 22841,
+      "sha256": "5e6c776ce6955c0804e0b9fefb4f6f7043a14e542157e04bccb56c9839264242",
+      "role": "mission_reference",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/plano_saneamento_mp0124_4.json",
+      "size_bytes": 14624,
+      "sha256": "0af236b65e2d35114b02b65ca460a1f04920ba5396ffa2aebb96c427a0bc2cac",
+      "role": "mission_reference",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/registro_pendencias_mp0124_3.json",
+      "size_bytes": 10037,
+      "sha256": "23b2889d2033dba5bc9cdc68f9aa30f634b1a790d1a48597109233b0cd2dc3c3",
+      "role": "mission_reference",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/ANALISE_INTEGRADA_POS_V8.md",
+      "size_bytes": 26968,
+      "sha256": "83976598409297cbc36df4c73701d076643b3bff7a654778e759f0110b3b2719",
+      "role": "mission_reference",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/MANIFESTO_VINCULACAO_RAW_STAGING_P10_P11_V1_20261128.json",
+      "size_bytes": 4903,
+      "sha256": "f8ccdddba455652fbf5148a82ff049d353445b829df56422a6e4a972742222b8",
+      "role": "raw_staging_hash_link_manifest",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+      "size_bytes": 268615,
+      "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc",
+      "role": "P10_primary_raw_or_staging",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/P10/staging_p10_resultado.json",
+      "size_bytes": 2792,
+      "sha256": "a5b584b09a4ea731d5b0a6c68fb012e327cbbfc8c34f5247e8aa05795c88163f",
+      "role": "P10_staging_link_summary",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/P10/staging_temporal_overlap_20260414.json",
+      "size_bytes": 306650,
+      "sha256": "620f018215cdb131197491b638081bc2fca9ca046b11c8d11efc8ff92f040e1f",
+      "role": "reconciler_verified_input",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+      "size_bytes": 265797,
+      "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4",
+      "role": "P11_primary_raw_or_staging",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/P11/staging_p11_resultado.json",
+      "size_bytes": 845,
+      "sha256": "688650bb1f4220d5adda4db250a32e4cd4284d3e72379a9a9ed6ae8a6eb995c3",
+      "role": "P11_staging_link_summary",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RELATORIO_ELEGIBILIDADE_CIENTIFICA_P10_SUPLEMENTAR_P11_V5_20261128.json",
+      "size_bytes": 39900,
+      "sha256": "320970dc4025a76f8e2147921a3cd39c5797e3212803def3ebb1c58486923239",
+      "role": "hash_linked_spatial_temporal_source",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RELATORIO_EVIDENCIAS_PRIMARIAS_P10_P11_20261128_190411.json",
+      "size_bytes": 21248,
+      "sha256": "438f9ee2d6bf1cb07271d993c92389a28ff993bd15ec16169b153c42de178227",
+      "role": "P10_P11_primary_evidence_report",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RELATORIO_EVIDENCIA_SPACIAL_TEMPORAL_PARES_V4_20261128.json",
+      "size_bytes": 38815,
+      "sha256": "56077f0edf00ca446b90d88c4aa0119efe7d54e796304b88c34f17cda8a967b2",
+      "role": "mission_reference",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/PROTOCOLO_REQUISITOS_CIENTIFICOS_V2.json",
+      "size_bytes": 25598,
+      "sha256": "0c3cb51ff19e3563fe1f2debc162a2e87d2d45e8bfe30a0a778f07eff96a1e23",
+      "role": "reconciler_verified_input",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/decisoes_cientificas/DECISAO_ELEGIBILIDADE_P10_SUPLEMENTAR_P11.json",
+      "size_bytes": 809,
+      "sha256": "834d4aac92f9662f37ccebbf7b4d96e5844a6f07a4da245c3aca96fc4512cde5",
+      "role": "reconciler_verified_input",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/decisoes_cientificas/DECISAO_ELEGIBILIDADE_P10_SUPLEMENTAR_P11.json.sha256",
+      "size_bytes": 113,
+      "sha256": "04dcd49158a8a5cf802d301c0b73fd9f7e2342c01ab33067696779b2f14e66a5",
+      "role": "reconciler_verified_input",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/staging_p9_resultado.json",
+      "size_bytes": 2833,
+      "sha256": "565cb08bee2102cbbf5303b7eb219c7c7860fe6f563ac822f43d868c5255324f",
+      "role": "P9_staging_link_summary",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "tools/pvca01_1_conciliacao_governanca.py",
+      "size_bytes": 202114,
+      "sha256": "c722666f0ba9640206f6bcc2074d6238669f8dfd698beef0bd9478185f6a121e",
+      "role": "mission_reference",
+      "validation_status": "PRESENTE"
+    },
+    {
+      "path": "tools/test_pvca01_1_conciliacao_governanca.py",
+      "size_bytes": 63347,
+      "sha256": "7c76433306998aaf808611c5be23acb1e77ad8d32728b7914c283f2c375b3b25",
+      "role": "mission_reference",
+      "validation_status": "PRESENTE"
+    }
+  ],
+  "deliverables": [
+    {
+      "path": "research_outputs/MP-01.24.1/WP-03/pacote_c_identidade_equivalencia_espacial_v1.json",
+      "size_bytes": 64170,
+      "sha256": "2f8d8bba88b933b9ce62dd772a48a3985b7d576c9530b23d77518f7e2a45ab7f",
+      "file_type": "json",
+      "role": "WP03_CANONICAL",
+      "validation_status": "JSON_VALIDATED"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-03/relatorio_pacote_c_identidade_equivalencia_espacial_v1.md",
+      "size_bytes": 6508,
+      "sha256": "f110340159ef2cb57d275ab364f9133744dcc71908b7753d31cc8d6ba70cf7d2",
+      "file_type": "md",
+      "role": "WP03_REPORT",
+      "validation_status": "DERIVED_FROM_CANONICAL_JSON"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-03/indice_referencias_pacote_c_v1.json",
+      "size_bytes": 2899,
+      "sha256": "3596e2e6db36172318008aa6427ca27bcc1527517b9d027b54ab13f1085f43cd",
+      "file_type": "json",
+      "role": "WP03_INDEX",
+      "validation_status": "JSON_VALIDATED"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-03/evidencia_execucao_wp03_v1.json",
+      "size_bytes": 3287,
+      "sha256": "694b5d2feb8ac9e7191e86a27de3328e4a1fda24582d60b3711a42b77643c824",
+      "file_type": "json",
+      "role": "WP03_EXECUTION",
+      "validation_status": "JSON_VALIDATED"
+    }
+  ]
+}

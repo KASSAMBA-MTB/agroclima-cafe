@@ -1,0 +1,39 @@
+{
+  "schema": "pvca01_1_manifesto_execucao_real_run_cape.v1",
+  "run_id": "PVCA011-RUN-CAPE-20261201T010000Z",
+  "run_utc": "2026-12-01T01:00:00Z",
+  "municipality": "Andradas",
+  "ibge_code": "3102605",
+  "http_status": 400,
+  "received_at_utc": "2026-12-01T01:03:35Z",
+  "gate_state": "BLOQUEADO",
+  "acquisition_enabled": false,
+  "scientific_homologation_granted": false,
+  "files": [
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/open_meteo_original_response.json",
+      "sha256": "a7c92cb9c4a38ea06b14de3860198a75cce1287dd8e96a8d2bedb6057dfec85a"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/contrato_candidato_run_real_v1.json",
+      "sha256": "25aa5104b5b009d7ab2a794414fa27471929fca7840e177167cbae3918e0d87c"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/evidencia_disponibilidade_run_real.json",
+      "sha256": "3113b76b06104448277644687f4b89cf1ba5777b65596766be55624d1af09779"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/evidencia_identidade_celula_run_real.json",
+      "sha256": "5a5bbee84e1b0a96e1c48a0825d30a1f71fa74b702d1a607c862f9b072e5681a"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/evidencia_proveniencia_run_real.json",
+      "sha256": "a0b1eed23feb93545e9205dab1c46727d9041a917b2e859bdc4e54c728c6b051"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/registro_execucao_real_run_cape.json",
+      "sha256": "8a74a073f88a9f30b93fd1ebb84f379b9301704f4ecae906f4f0807be85a8098"
+    }
+  ],
+  "error": "HTTPError 400"
+}

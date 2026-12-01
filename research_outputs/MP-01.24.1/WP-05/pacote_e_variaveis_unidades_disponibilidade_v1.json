@@ -1,0 +1,3444 @@
+{
+  "schema": "pvca01_1_pacote_e_variaveis_unidades_disponibilidade.v1",
+  "identification": {
+    "mission": "MP-01.24.1 / WP-05",
+    "package": "E",
+    "version": "1.0",
+    "generated_utc": "2026-12-01T15:20:45.688864+00:00",
+    "canonical": "pacote_e_variaveis_unidades_disponibilidade_v1.json"
+  },
+  "integrity": {
+    "WP02_v3": {
+      "status": "INTEGRIDADE_CONFIRMADA",
+      "manifest": "research_outputs/MP-01.24.1/WP-02/manifesto_integridade_pacote_b_v3.json",
+      "manifest_sha256": "85d34997e0e8d3d5bdca562198b63d39e98bbde4d7e6e63c6902beb358a8677c",
+      "manifest_self_hash": "NAO_APLICAVEL",
+      "checks": [
+        {
+          "path": "research_outputs/MP-01.24.1/WP-02/pacote_b_proveniencia_auditoria_integral_v3.json",
+          "declared_sha256": "b0c345731954adf3063842f984f840295a27f3ec07512d3ef7ddfe2a83d0bdc6",
+          "actual_sha256": "b0c345731954adf3063842f984f840295a27f3ec07512d3ef7ddfe2a83d0bdc6",
+          "status": "CONFERE"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-02/relatorio_pacote_b_proveniencia_auditoria_integral_v3.md",
+          "declared_sha256": "797fb586998a92ac2c5d2c9b97ea706b1c39388e0929c44bb8e020fb67bc3109",
+          "actual_sha256": "797fb586998a92ac2c5d2c9b97ea706b1c39388e0929c44bb8e020fb67bc3109",
+          "status": "CONFERE"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-02/indice_referencias_pacote_b_v3.json",
+          "declared_sha256": "1be4defc47e6e332e5ed26a65d2185dab8528fda4bb3cdc5010c18626e606f6a",
+          "actual_sha256": "1be4defc47e6e332e5ed26a65d2185dab8528fda4bb3cdc5010c18626e606f6a",
+          "status": "CONFERE"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-02/auditar_proveniencia_integral_v3.py",
+          "declared_sha256": "16d042d910369e69ac0b18c518c452da956d47577b271bda9ee280b2c6d3b68b",
+          "actual_sha256": "16d042d910369e69ac0b18c518c452da956d47577b271bda9ee280b2c6d3b68b",
+          "status": "CONFERE"
+        }
+      ]
+    },
+    "WP03_v1": {
+      "status": "VALIDO",
+      "json_validated": true,
+      "markdown_derived": true,
+      "governance_preserved": true,
+      "deliverable_hashes": [
+        {
+          "path": "research_outputs/MP-01.24.1/WP-03/pacote_c_identidade_equivalencia_espacial_v1.json",
+          "status": "CONFERE",
+          "sha256": "2f8d8bba88b933b9ce62dd772a48a3985b7d576c9530b23d77518f7e2a45ab7f"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-03/relatorio_pacote_c_identidade_equivalencia_espacial_v1.md",
+          "status": "CONFERE",
+          "sha256": "f110340159ef2cb57d275ab364f9133744dcc71908b7753d31cc8d6ba70cf7d2"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-03/indice_referencias_pacote_c_v1.json",
+          "status": "CONFERE",
+          "sha256": "3596e2e6db36172318008aa6427ca27bcc1527517b9d027b54ab13f1085f43cd"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-03/evidencia_execucao_wp03_v1.json",
+          "status": "CONFERE",
+          "sha256": "694b5d2feb8ac9e7191e86a27de3328e4a1fda24582d60b3711a42b77643c824"
+        }
+      ]
+    },
+    "WP04_v1": {
+      "status": "VALIDO",
+      "json_validated": true,
+      "markdown_derived": true,
+      "governance_preserved": true,
+      "deliverable_hashes": [
+        {
+          "path": "research_outputs/MP-01.24.1/WP-04/pacote_d_compatibilidade_temporal_v1.json",
+          "status": "CONFERE",
+          "sha256": "cef209b6245bbfa04b65d74687e7967877d2a799b65a2e8f8575d69070a4f0f0"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-04/relatorio_pacote_d_compatibilidade_temporal_v1.md",
+          "status": "CONFERE",
+          "sha256": "f207e2e96d74637ce74257cf42f4374bf3ee96d8428cce58b49364554f368c9b"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-04/indice_referencias_pacote_d_v1.json",
+          "status": "CONFERE",
+          "sha256": "cb8b8dc3c67af9ea015b18833d1d53355d73a1d11be5c5d5e7409bf78e9cfde7"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-04/evidencia_execucao_wp04_v1.json",
+          "status": "CONFERE",
+          "sha256": "70f1d47e082e051e2eb66eae525e637185dfef2e2943591af69790c493bd4af5"
+        }
+      ]
+    }
+  },
+  "scope": {
+    "candidates": [
+      "P9",
+      "P10",
+      "P11"
+    ],
+    "sources": [
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+        "status": "PRESENTE",
+        "size_bytes": 14070,
+        "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+        "status": "PRESENTE",
+        "size_bytes": 281881,
+        "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+        "status": "PRESENTE",
+        "size_bytes": 14091,
+        "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+        "status": "PRESENTE",
+        "size_bytes": 268615,
+        "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+        "status": "PRESENTE",
+        "size_bytes": 13961,
+        "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+        "status": "PRESENTE",
+        "size_bytes": 265797,
+        "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-01/desenho_governanca_cientifica_v1.md",
+        "status": "PRESENTE",
+        "size_bytes": 6488,
+        "sha256": "3a9fdb3aedd42ae3b7faea9aa949433189dacd6fa9c8b46321187d90f86516d1",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-01/pacote_a_governanca_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 29010,
+        "sha256": "9891337e8d70ee4572e8a18695370d99c4ba3f33cb1c66248ac31b5f8cd50ee3",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-01/registro_decisoes_metodologicas_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 16823,
+        "sha256": "36230fc5d6a50c4b990aa47f34c9276545f758485bb463ada38607148bced250",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-02/indice_referencias_pacote_b_v3.json",
+        "status": "PRESENTE",
+        "size_bytes": 1374,
+        "sha256": "1be4defc47e6e332e5ed26a65d2185dab8528fda4bb3cdc5010c18626e606f6a",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-02/manifesto_integridade_pacote_b_v3.json",
+        "status": "PRESENTE",
+        "size_bytes": 35981,
+        "sha256": "85d34997e0e8d3d5bdca562198b63d39e98bbde4d7e6e63c6902beb358a8677c",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-02/pacote_b_proveniencia_auditoria_integral_v3.json",
+        "status": "PRESENTE",
+        "size_bytes": 71331,
+        "sha256": "b0c345731954adf3063842f984f840295a27f3ec07512d3ef7ddfe2a83d0bdc6",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-02/relatorio_pacote_b_proveniencia_auditoria_integral_v3.md",
+        "status": "PRESENTE",
+        "size_bytes": 6200,
+        "sha256": "797fb586998a92ac2c5d2c9b97ea706b1c39388e0929c44bb8e020fb67bc3109",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/evidencia_execucao_wp03_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 3287,
+        "sha256": "694b5d2feb8ac9e7191e86a27de3328e4a1fda24582d60b3711a42b77643c824",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/indice_referencias_pacote_c_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 2899,
+        "sha256": "3596e2e6db36172318008aa6427ca27bcc1527517b9d027b54ab13f1085f43cd",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/manifesto_integridade_pacote_c_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 10121,
+        "sha256": "43632d2f4398a248d8efd742dde27429cac13cee1ec073c29db437a28d9062a0",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/pacote_c_identidade_equivalencia_espacial_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 64170,
+        "sha256": "2f8d8bba88b933b9ce62dd772a48a3985b7d576c9530b23d77518f7e2a45ab7f",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/relatorio_pacote_c_identidade_equivalencia_espacial_v1.md",
+        "status": "PRESENTE",
+        "size_bytes": 6508,
+        "sha256": "f110340159ef2cb57d275ab364f9133744dcc71908b7753d31cc8d6ba70cf7d2",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-04/evidencia_execucao_wp04_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 4308,
+        "sha256": "70f1d47e082e051e2eb66eae525e637185dfef2e2943591af69790c493bd4af5",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-04/indice_referencias_pacote_d_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 7325,
+        "sha256": "cb8b8dc3c67af9ea015b18833d1d53355d73a1d11be5c5d5e7409bf78e9cfde7",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-04/manifesto_integridade_pacote_d_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 8018,
+        "sha256": "03644ca076d5f70aab1b32344b0c5eeb7afb8180aa5a5e7ed0daedd2097c260a",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-04/pacote_d_compatibilidade_temporal_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 58534,
+        "sha256": "cef209b6245bbfa04b65d74687e7967877d2a799b65a2e8f8575d69070a4f0f0",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-04/relatorio_pacote_d_compatibilidade_temporal_v1.md",
+        "status": "PRESENTE",
+        "size_bytes": 6388,
+        "sha256": "f207e2e96d74637ce74257cf42f4374bf3ee96d8428cce58b49364554f368c9b",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/matriz_compatibilidade_mp0124_2.json",
+        "status": "PRESENTE",
+        "size_bytes": 22841,
+        "sha256": "5e6c776ce6955c0804e0b9fefb4f6f7043a14e542157e04bccb56c9839264242",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/plano_saneamento_mp0124_4.json",
+        "status": "PRESENTE",
+        "size_bytes": 14624,
+        "sha256": "0af236b65e2d35114b02b65ca460a1f04920ba5396ffa2aebb96c427a0bc2cac",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/registro_pendencias_mp0124_3.json",
+        "status": "PRESENTE",
+        "size_bytes": 10037,
+        "sha256": "23b2889d2033dba5bc9cdc68f9aa30f634b1a790d1a48597109233b0cd2dc3c3",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/ANALISE_INTEGRADA_POS_V8.md",
+        "status": "PRESENTE",
+        "size_bytes": 26968,
+        "sha256": "83976598409297cbc36df4c73701d076643b3bff7a654778e759f0110b3b2719",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/MANIFESTO_INTEGRACAO_P9.json",
+        "status": "PRESENTE",
+        "size_bytes": 8606,
+        "sha256": "13682174bad9dae32bbf0f62d020be3bd12acd652650db928ee15a441c869885",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/MANIFESTO_VINCULACAO_RAW_STAGING_P10_P11_V1_20261128.json",
+        "status": "PRESENTE",
+        "size_bytes": 4903,
+        "sha256": "f8ccdddba455652fbf5148a82ff049d353445b829df56422a6e4a972742222b8",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P10/manifesto_integracao_p10.json",
+        "status": "PRESENTE",
+        "size_bytes": 3398,
+        "sha256": "a1b42e7073bd11f312de01bb7a7933eff29cefac8b00964e64af3af4c36ecb44",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P10/staging_p10_resultado.json",
+        "status": "PRESENTE",
+        "size_bytes": 2792,
+        "sha256": "a5b584b09a4ea731d5b0a6c68fb012e327cbbfc8c34f5247e8aa05795c88163f",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P11/manifesto_integracao_p11.json",
+        "status": "PRESENTE",
+        "size_bytes": 3394,
+        "sha256": "cc11e6a2757ad1a6ce0039a59cf83339ddbc3bb76bb8f2f0550e99ea43473347",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P11/staging_p11_resultado.json",
+        "status": "PRESENTE",
+        "size_bytes": 845,
+        "sha256": "688650bb1f4220d5adda4db250a32e4cd4284d3e72379a9a9ed6ae8a6eb995c3",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/RELATORIO_EVIDENCIAS_PRIMARIAS_P10_P11_20261128_190411.json",
+        "status": "PRESENTE",
+        "size_bytes": 21248,
+        "sha256": "438f9ee2d6bf1cb07271d993c92389a28ff993bd15ec16169b153c42de178227",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/RELATORIO_EVIDENCIA_SPACIAL_TEMPORAL_PARES_V3_20261128.json",
+        "status": "PRESENTE",
+        "size_bytes": 38760,
+        "sha256": "bcfcf229ae526fe9a4fdbc4677f37cdefb09303b7306f4812eaa24fe6ebde76b",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/RELATORIO_EVIDENCIA_SPACIAL_TEMPORAL_PARES_V4_20261128.json",
+        "status": "PRESENTE",
+        "size_bytes": 38815,
+        "sha256": "56077f0edf00ca446b90d88c4aa0119efe7d54e796304b88c34f17cda8a967b2",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/marco_comparativo_p9_p10_v3.json",
+        "status": "PRESENTE",
+        "size_bytes": 2064,
+        "sha256": "33221581085c8d305b4bfb431cd37e00b43812e089f93a189a1c6a011fa49b6e",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/marco_portal_consolidado_p9_p10_p11_v4_1.json",
+        "status": "PRESENTE",
+        "size_bytes": 2377,
+        "sha256": "f4abdfa886b26a351ae3c526bd34cec44618bd1714f5b4f89518b80ee9df1ee1",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/matriz_evidencias_consolidada.json",
+        "status": "PRESENTE",
+        "size_bytes": 4180,
+        "sha256": "e1ebd2282a06af14103fcdc4731f2f5db3ec9cf26d8de36b250a7a49b7efd7a3",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/staging_p9_resultado.json",
+        "status": "PRESENTE",
+        "size_bytes": 2833,
+        "sha256": "565cb08bee2102cbbf5303b7eb219c7c7860fe6f563ac822f43d868c5255324f",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "tools/pvca01_1_conciliacao_governanca.py",
+        "status": "PRESENTE",
+        "size_bytes": 271467,
+        "sha256": "d44942252e4fba3d58da7ef788e9264e4c2e1fb68b753f63f4c54c903a25f8e6",
+        "role": "mission_or_prior_package"
+      },
+      {
+        "path": "tools/test_pvca01_1_conciliacao_governanca.py",
+        "status": "PRESENTE",
+        "size_bytes": 72673,
+        "sha256": "0f863501ad6edfb8b8a4012b98aa4ebba9d2b4afc4c15fdebfeec9e50ed1ff57",
+        "role": "mission_or_prior_package"
+      }
+    ],
+    "missing_references": []
+  },
+  "methodological_requirements": {
+    "required_variables": {
+      "status": "NAO_DEFINIDAS",
+      "decision": "DM-04",
+      "evidence": "WP-01 registra pendência; nenhum campo é inferido como requisito científico."
+    },
+    "definitions_and_units": {
+      "status": "PENDENTE_DE_APROVACAO",
+      "decision": "DM-05"
+    },
+    "absence_protocol": {
+      "status": "PROTOCOLO_NAO_APROVADO",
+      "decision_record": {
+        "path": "research_outputs/MP-01.24.1/WP-01/registro_decisoes_metodologicas_v1.json",
+        "sha256": "36230fc5d6a50c4b990aa47f34c9276545f758485bb463ada38607148bced250",
+        "field": "decisoes[DM-10].situacao/evidencia_aprovacao"
+      },
+      "proposal_not_authorized": true,
+      "imputation_performed": false,
+      "quantitative_comparison_authorized": false,
+      "immediate_handling_proposal": "Preserve each null as MISSING; report availability denominators explicitly; do not impute or interpret missing as zero.",
+      "alternatives_for_responsible_scientific_decision": [
+        {
+          "option": "MANTER_MISSING_E_EXCLUIR_APENAS_DA_METRICA_QUE_EXIGE_VALOR",
+          "consequence": "reduces n; may bias estimates if missingness is informative; requires a preapproved denominator and rule"
+        },
+        {
+          "option": "CASOS_COMPLETOS",
+          "consequence": "simplifies paired analysis but discards valid observations and can select a biased subset"
+        },
+        {
+          "option": "IMPUTACAO_INTERPOLACAO_OU_ZERO",
+          "consequence": "can fabricate weather values or treat an unknown as no precipitation; not authorized and not applied"
+        }
+      ],
+      "approval_required_from": "responsável científico competente registrado no WP-01"
+    }
+  },
+  "source_documentation": {
+    "title": "ECMWF Weather Forecast API",
+    "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+    "version": "documentation page; no release identifier displayed",
+    "accessed_date": "2026-12-01",
+    "sections": [
+      "Hourly Parameter Definition",
+      "Native ECMWF Variables",
+      "Derived Variables",
+      "API Response"
+    ],
+    "claims": [
+      "hourly fields may be instantaneous or preceding-hour sums",
+      "hourly_units reports the units returned",
+      "API-derived fields and their transformations are identified in the documentation"
+    ]
+  },
+  "variable_dictionary": {
+    "cape": {
+      "identifier_original": "cape",
+      "name_original_documented": "CAPE",
+      "definition_documented": "Listed as a surface field and ECMWF native field used by the API; the accessed page does not supply a fuller operational definition.",
+      "definition_status": "PARCIALMENTE_DOCUMENTADA",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "J/kg",
+          "staging_units": [
+            "J/kg"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "J/kg",
+          "staging_units": [
+            "J/kg"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "J/kg",
+          "staging_units": [
+            "J/kg"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": null,
+      "temporal_nature_documented": "instantaneous",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.cape",
+      "raw_unit_field": "payload.hourly_units.cape",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.cape/hourly_units.cape",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.cape/hourly_units.cape",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.cape/hourly_units.cape",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    },
+    "dew_point_2m": {
+      "identifier_original": "dew_point_2m",
+      "name_original_documented": "Dewpoint (2 m)",
+      "definition_documented": "2 m dew point is identified as an ECMWF native field; the page does not provide a fuller operational definition.",
+      "definition_status": "PARCIALMENTE_DOCUMENTADA",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°C",
+          "staging_units": [
+            "°C"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°C",
+          "staging_units": [
+            "°C"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°C",
+          "staging_units": [
+            "°C"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": null,
+      "temporal_nature_documented": "instantaneous",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.dew_point_2m",
+      "raw_unit_field": "payload.hourly_units.dew_point_2m",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.dew_point_2m/hourly_units.dew_point_2m",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.dew_point_2m/hourly_units.dew_point_2m",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.dew_point_2m/hourly_units.dew_point_2m",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    },
+    "geopotential_height_500hPa": {
+      "identifier_original": "geopotential_height_500hPa",
+      "name_original_documented": "Geopotential Height (500 hPa)",
+      "definition_documented": "Geopotential height at an atmospheric pressure level.",
+      "definition_status": "DOCUMENTADA",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "m",
+          "staging_units": [
+            "m"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "m",
+          "staging_units": [
+            "m"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "m",
+          "staging_units": [
+            "m"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": null,
+      "temporal_nature_documented": "instantaneous",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.geopotential_height_500hPa",
+      "raw_unit_field": "payload.hourly_units.geopotential_height_500hPa",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.geopotential_height_500hPa/hourly_units.geopotential_height_500hPa",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.geopotential_height_500hPa/hourly_units.geopotential_height_500hPa",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.geopotential_height_500hPa/hourly_units.geopotential_height_500hPa",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    },
+    "geopotential_height_850hPa": {
+      "identifier_original": "geopotential_height_850hPa",
+      "name_original_documented": "Geopotential Height (850 hPa)",
+      "definition_documented": "Geopotential height at an atmospheric pressure level.",
+      "definition_status": "DOCUMENTADA",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "m",
+          "staging_units": [
+            "m"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "m",
+          "staging_units": [
+            "m"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "m",
+          "staging_units": [
+            "m"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": null,
+      "temporal_nature_documented": "instantaneous",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.geopotential_height_850hPa",
+      "raw_unit_field": "payload.hourly_units.geopotential_height_850hPa",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.geopotential_height_850hPa/hourly_units.geopotential_height_850hPa",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.geopotential_height_850hPa/hourly_units.geopotential_height_850hPa",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.geopotential_height_850hPa/hourly_units.geopotential_height_850hPa",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    },
+    "precipitation": {
+      "identifier_original": "precipitation",
+      "name_original_documented": "Precipitation (rain + snow + showers)",
+      "definition_documented": "Total precipitation (rain, showers, snow), sum for the preceding hour.",
+      "definition_status": "DOCUMENTADA",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "mm",
+          "staging_units": [
+            "mm"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "mm",
+          "staging_units": [
+            "mm"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "mm",
+          "staging_units": [
+            "mm"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": null,
+      "temporal_nature_documented": "preceding-hour sum",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.precipitation",
+      "raw_unit_field": "payload.hourly_units.precipitation",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.precipitation/hourly_units.precipitation",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.precipitation/hourly_units.precipitation",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.precipitation/hourly_units.precipitation",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    },
+    "pressure_msl": {
+      "identifier_original": "pressure_msl",
+      "name_original_documented": "Sea Level Pressure",
+      "definition_documented": "Atmospheric air pressure reduced to mean sea level.",
+      "definition_status": "DOCUMENTADA",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "hPa",
+          "staging_units": [
+            "hPa"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "hPa",
+          "staging_units": [
+            "hPa"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "hPa",
+          "staging_units": [
+            "hPa"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": null,
+      "temporal_nature_documented": "instantaneous",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.pressure_msl",
+      "raw_unit_field": "payload.hourly_units.pressure_msl",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.pressure_msl/hourly_units.pressure_msl",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.pressure_msl/hourly_units.pressure_msl",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.pressure_msl/hourly_units.pressure_msl",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    },
+    "relative_humidity_2m": {
+      "identifier_original": "relative_humidity_2m",
+      "name_original_documented": "Relative Humidity (2 m)",
+      "definition_documented": "Relative humidity; Open-Meteo describes it as calculated from temperature and 2 m dew point for ECMWF.",
+      "definition_status": "DOCUMENTADA_COM_DERIVACAO_DA_API",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "%",
+          "staging_units": [
+            "%"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "%",
+          "staging_units": [
+            "%"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "%",
+          "staging_units": [
+            "%"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": "API derives relative humidity from temperature and dew point; no local calculation was performed.",
+      "temporal_nature_documented": "instantaneous",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.relative_humidity_2m",
+      "raw_unit_field": "payload.hourly_units.relative_humidity_2m",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.relative_humidity_2m/hourly_units.relative_humidity_2m",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.relative_humidity_2m/hourly_units.relative_humidity_2m",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.relative_humidity_2m/hourly_units.relative_humidity_2m",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    },
+    "relative_humidity_850hPa": {
+      "identifier_original": "relative_humidity_850hPa",
+      "name_original_documented": "Relative Humidity (850 hPa)",
+      "definition_documented": "Relative humidity at the specified atmospheric pressure level.",
+      "definition_status": "DOCUMENTADA",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "%",
+          "staging_units": [
+            "%"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "%",
+          "staging_units": [
+            "%"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "%",
+          "staging_units": [
+            "%"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": null,
+      "temporal_nature_documented": "instantaneous",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.relative_humidity_850hPa",
+      "raw_unit_field": "payload.hourly_units.relative_humidity_850hPa",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.relative_humidity_850hPa/hourly_units.relative_humidity_850hPa",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.relative_humidity_850hPa/hourly_units.relative_humidity_850hPa",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.relative_humidity_850hPa/hourly_units.relative_humidity_850hPa",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    },
+    "surface_pressure": {
+      "identifier_original": "surface_pressure",
+      "name_original_documented": "Surface Pressure",
+      "definition_documented": "Actual atmospheric pressure at surface level; Open-Meteo documents it as calculated from mean sea-level pressure, 2 m temperature and terrain elevation.",
+      "definition_status": "DOCUMENTADA_COM_DERIVACAO_DA_API",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "hPa",
+          "staging_units": [
+            "hPa"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "hPa",
+          "staging_units": [
+            "hPa"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "hPa",
+          "staging_units": [
+            "hPa"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": "API derivation documented; no local calculation was performed.",
+      "temporal_nature_documented": "instantaneous",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.surface_pressure",
+      "raw_unit_field": "payload.hourly_units.surface_pressure",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.surface_pressure/hourly_units.surface_pressure",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.surface_pressure/hourly_units.surface_pressure",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.surface_pressure/hourly_units.surface_pressure",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    },
+    "temperature_2m": {
+      "identifier_original": "temperature_2m",
+      "name_original_documented": "Temperature (2 m)",
+      "definition_documented": "Air temperature 2 metres above ground.",
+      "definition_status": "DOCUMENTADA",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°C",
+          "staging_units": [
+            "°C"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°C",
+          "staging_units": [
+            "°C"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°C",
+          "staging_units": [
+            "°C"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": null,
+      "temporal_nature_documented": "instantaneous",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.temperature_2m",
+      "raw_unit_field": "payload.hourly_units.temperature_2m",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.temperature_2m/hourly_units.temperature_2m",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.temperature_2m/hourly_units.temperature_2m",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.temperature_2m/hourly_units.temperature_2m",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    },
+    "temperature_500hPa": {
+      "identifier_original": "temperature_500hPa",
+      "name_original_documented": "Temperature (500 hPa)",
+      "definition_documented": "Atmospheric temperature at the 500 hPa pressure level.",
+      "definition_status": "DOCUMENTADA",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°C",
+          "staging_units": [
+            "°C"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°C",
+          "staging_units": [
+            "°C"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°C",
+          "staging_units": [
+            "°C"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": null,
+      "temporal_nature_documented": "instantaneous",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.temperature_500hPa",
+      "raw_unit_field": "payload.hourly_units.temperature_500hPa",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.temperature_500hPa/hourly_units.temperature_500hPa",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.temperature_500hPa/hourly_units.temperature_500hPa",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.temperature_500hPa/hourly_units.temperature_500hPa",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    },
+    "temperature_850hPa": {
+      "identifier_original": "temperature_850hPa",
+      "name_original_documented": "Temperature (850 hPa)",
+      "definition_documented": "Atmospheric temperature at the 850 hPa pressure level.",
+      "definition_status": "DOCUMENTADA",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°C",
+          "staging_units": [
+            "°C"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°C",
+          "staging_units": [
+            "°C"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°C",
+          "staging_units": [
+            "°C"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": null,
+      "temporal_nature_documented": "instantaneous",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.temperature_850hPa",
+      "raw_unit_field": "payload.hourly_units.temperature_850hPa",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.temperature_850hPa/hourly_units.temperature_850hPa",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.temperature_850hPa/hourly_units.temperature_850hPa",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.temperature_850hPa/hourly_units.temperature_850hPa",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    },
+    "wind_direction_10m": {
+      "identifier_original": "wind_direction_10m",
+      "name_original_documented": "Wind Direction (10 m)",
+      "definition_documented": "Wind direction at 10 metres above ground; API direction is calculated from U and V components.",
+      "definition_status": "DOCUMENTADA_COM_DERIVACAO_DA_API",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°",
+          "staging_units": [
+            "°"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°",
+          "staging_units": [
+            "°"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "°",
+          "staging_units": [
+            "°"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": "API derives direction from U/V wind components; no local calculation was performed.",
+      "temporal_nature_documented": "instantaneous",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.wind_direction_10m",
+      "raw_unit_field": "payload.hourly_units.wind_direction_10m",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.wind_direction_10m/hourly_units.wind_direction_10m",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.wind_direction_10m/hourly_units.wind_direction_10m",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.wind_direction_10m/hourly_units.wind_direction_10m",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    },
+    "wind_speed_10m": {
+      "identifier_original": "wind_speed_10m",
+      "name_original_documented": "Wind Speed (10 m)",
+      "definition_documented": "Wind speed at 10 metres above ground; API wind speed is calculated from U and V components.",
+      "definition_status": "DOCUMENTADA_COM_DERIVACAO_DA_API",
+      "documentation_reference": {
+        "title": "ECMWF Weather Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release identifier displayed",
+        "accessed_date": "2026-12-01",
+        "sections": [
+          "Hourly Parameter Definition",
+          "Native ECMWF Variables",
+          "Derived Variables",
+          "API Response"
+        ],
+        "claims": [
+          "hourly fields may be instantaneous or preceding-hour sums",
+          "hourly_units reports the units returned",
+          "API-derived fields and their transformations are identified in the documentation"
+        ]
+      },
+      "provider": "Open-Meteo ECMWF Forecast API / ECMWF IFS Open-Data",
+      "candidate_ids": [
+        "P9",
+        "P10",
+        "P11"
+      ],
+      "required_by_scientific_design": {
+        "status": "NAO_DEFINIDO",
+        "decision_id": "DM-04"
+      },
+      "availability_status": "PRESENTE",
+      "structural_cross_candidate_alignment": "IDENTIFICADOR_E_UNIDADE_LITERAL_ALINHADOS",
+      "scientific_comparability": "NAO_HOMOLOGADA; nomes/unidades não substituem definição e aprovação metodológica",
+      "unit_original_by_candidate": {
+        "P9": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "km/h",
+          "staging_units": [
+            "km/h"
+          ]
+        },
+        "P10": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "km/h",
+          "staging_units": [
+            "km/h"
+          ]
+        },
+        "P11": {
+          "status": "UNIDADE_LITERAL_EQUIVALENTE",
+          "raw_unit": "km/h",
+          "staging_units": [
+            "km/h"
+          ]
+        }
+      },
+      "standardized_unit": null,
+      "transformations_or_conversions": [],
+      "source_api_derivation": "API derives speed from U/V wind components; no local calculation was performed.",
+      "temporal_nature_documented": "instantaneous",
+      "observed_data_type": "NUMERIC",
+      "raw_field": "payload.hourly.wind_speed_10m",
+      "raw_unit_field": "payload.hourly_units.wind_speed_10m",
+      "staging_fields": {
+        "variable": "variable",
+        "value": "value",
+        "unit": "unit",
+        "value_status": "value_status",
+        "valid_time": "forecast_datetime"
+      },
+      "evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "payload.hourly.wind_speed_10m/hourly_units.wind_speed_10m",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "payload.hourly.wind_speed_10m/hourly_units.wind_speed_10m",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "payload.hourly.wind_speed_10m/hourly_units.wind_speed_10m",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "variable/value/unit/value_status/forecast_datetime",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    }
+  },
+  "candidates": {
+    "P9": {
+      "raw_file": {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+        "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+      },
+      "staging_file": {
+        "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+        "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+      },
+      "primary_link_status": "COMPROVADO",
+      "raw_staging_content_match": {
+        "status": "EQUIVALENCIA_COMPROVADA",
+        "registros_raw": 672,
+        "registros_staging": 672,
+        "correspondencias_exatas": 672,
+        "divergencias_amostra": [],
+        "chaves_duplicadas_staging": 0,
+        "normalizacao_temporal": "UTC usando fuso 'GMT' declarado no RAW"
+      },
+      "run_datetime": "2026-10-03T00:00",
+      "timezone": "GMT",
+      "utc_offset_seconds": 0,
+      "forecast_instants": 48,
+      "forecast_window_raw": [
+        "2026-10-03T00:00",
+        "2026-10-04T23:00"
+      ],
+      "staging_records": 672,
+      "requested_variables": [
+        "temperature_2m",
+        "relative_humidity_2m",
+        "dew_point_2m",
+        "precipitation",
+        "wind_speed_10m",
+        "wind_direction_10m",
+        "pressure_msl",
+        "surface_pressure",
+        "cape",
+        "temperature_850hPa",
+        "relative_humidity_850hPa",
+        "geopotential_height_850hPa",
+        "temperature_500hPa",
+        "geopotential_height_500hPa"
+      ],
+      "observed_raw_variables": [
+        "cape",
+        "dew_point_2m",
+        "geopotential_height_500hPa",
+        "geopotential_height_850hPa",
+        "precipitation",
+        "pressure_msl",
+        "relative_humidity_2m",
+        "relative_humidity_850hPa",
+        "surface_pressure",
+        "temperature_2m",
+        "temperature_500hPa",
+        "temperature_850hPa",
+        "wind_direction_10m",
+        "wind_speed_10m"
+      ],
+      "observed_staging_variables": [
+        "cape",
+        "dew_point_2m",
+        "geopotential_height_500hPa",
+        "geopotential_height_850hPa",
+        "precipitation",
+        "pressure_msl",
+        "relative_humidity_2m",
+        "relative_humidity_850hPa",
+        "surface_pressure",
+        "temperature_2m",
+        "temperature_500hPa",
+        "temperature_850hPa",
+        "wind_direction_10m",
+        "wind_speed_10m"
+      ],
+      "variable_inventory": {
+        "cape": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-10-03T00:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "J/kg",
+            "staging_units": [
+              "J/kg"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "dew_point_2m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-10-03T00:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°C",
+            "staging_units": [
+              "°C"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "geopotential_height_500hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-10-03T00:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "m",
+            "staging_units": [
+              "m"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "geopotential_height_850hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-10-03T00:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "m",
+            "staging_units": [
+              "m"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "precipitation": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 47,
+          "staging_valid_distinct_instants": 47,
+          "raw_null_values": 1,
+          "staging_null_values": 1,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 97.91666666666667,
+          "missing_percent": 2.0833333333333335,
+          "first_available": "2026-10-03T01:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "mm",
+            "staging_units": [
+              "mm"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "pressure_msl": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-10-03T00:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "hPa",
+            "staging_units": [
+              "hPa"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "relative_humidity_2m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-10-03T00:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "%",
+            "staging_units": [
+              "%"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "relative_humidity_850hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-10-03T00:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "%",
+            "staging_units": [
+              "%"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "surface_pressure": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-10-03T00:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "hPa",
+            "staging_units": [
+              "hPa"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "temperature_2m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-10-03T00:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°C",
+            "staging_units": [
+              "°C"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "temperature_500hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-10-03T00:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°C",
+            "staging_units": [
+              "°C"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "temperature_850hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-10-03T00:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°C",
+            "staging_units": [
+              "°C"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "wind_direction_10m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-10-03T00:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°",
+            "staging_units": [
+              "°"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "wind_speed_10m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-10-03T00:00:00+00:00",
+          "last_available": "2026-10-04T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "km/h",
+            "staging_units": [
+              "km/h"
+            ]
+          },
+          "imputation_performed": false
+        }
+      }
+    },
+    "P10": {
+      "raw_file": {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+        "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+      },
+      "staging_file": {
+        "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+        "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+      },
+      "primary_link_status": "COMPROVADO",
+      "raw_staging_content_match": {
+        "status": "EQUIVALENCIA_COMPROVADA",
+        "registros_raw": 672,
+        "registros_staging": 672,
+        "correspondencias_exatas": 672,
+        "divergencias_amostra": [],
+        "chaves_duplicadas_staging": 0,
+        "normalizacao_temporal": "UTC usando fuso 'GMT' declarado no RAW"
+      },
+      "run_datetime": "2026-04-02T00:00",
+      "timezone": "GMT",
+      "utc_offset_seconds": 0,
+      "forecast_instants": 48,
+      "forecast_window_raw": [
+        "2026-04-02T00:00",
+        "2026-04-03T23:00"
+      ],
+      "staging_records": 672,
+      "requested_variables": [
+        "temperature_2m",
+        "relative_humidity_2m",
+        "dew_point_2m",
+        "precipitation",
+        "wind_speed_10m",
+        "wind_direction_10m",
+        "pressure_msl",
+        "surface_pressure",
+        "cape",
+        "temperature_850hPa",
+        "relative_humidity_850hPa",
+        "geopotential_height_850hPa",
+        "temperature_500hPa",
+        "geopotential_height_500hPa"
+      ],
+      "observed_raw_variables": [
+        "cape",
+        "dew_point_2m",
+        "geopotential_height_500hPa",
+        "geopotential_height_850hPa",
+        "precipitation",
+        "pressure_msl",
+        "relative_humidity_2m",
+        "relative_humidity_850hPa",
+        "surface_pressure",
+        "temperature_2m",
+        "temperature_500hPa",
+        "temperature_850hPa",
+        "wind_direction_10m",
+        "wind_speed_10m"
+      ],
+      "observed_staging_variables": [
+        "cape",
+        "dew_point_2m",
+        "geopotential_height_500hPa",
+        "geopotential_height_850hPa",
+        "precipitation",
+        "pressure_msl",
+        "relative_humidity_2m",
+        "relative_humidity_850hPa",
+        "surface_pressure",
+        "temperature_2m",
+        "temperature_500hPa",
+        "temperature_850hPa",
+        "wind_direction_10m",
+        "wind_speed_10m"
+      ],
+      "variable_inventory": {
+        "cape": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-02T00:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "J/kg",
+            "staging_units": [
+              "J/kg"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "dew_point_2m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-02T00:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°C",
+            "staging_units": [
+              "°C"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "geopotential_height_500hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-02T00:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "m",
+            "staging_units": [
+              "m"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "geopotential_height_850hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-02T00:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "m",
+            "staging_units": [
+              "m"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "precipitation": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 47,
+          "staging_valid_distinct_instants": 47,
+          "raw_null_values": 1,
+          "staging_null_values": 1,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 97.91666666666667,
+          "missing_percent": 2.0833333333333335,
+          "first_available": "2026-04-02T01:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "mm",
+            "staging_units": [
+              "mm"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "pressure_msl": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-02T00:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "hPa",
+            "staging_units": [
+              "hPa"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "relative_humidity_2m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-02T00:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "%",
+            "staging_units": [
+              "%"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "relative_humidity_850hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-02T00:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "%",
+            "staging_units": [
+              "%"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "surface_pressure": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-02T00:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "hPa",
+            "staging_units": [
+              "hPa"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "temperature_2m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-02T00:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°C",
+            "staging_units": [
+              "°C"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "temperature_500hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-02T00:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°C",
+            "staging_units": [
+              "°C"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "temperature_850hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-02T00:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°C",
+            "staging_units": [
+              "°C"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "wind_direction_10m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-02T00:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°",
+            "staging_units": [
+              "°"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "wind_speed_10m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-02T00:00:00+00:00",
+          "last_available": "2026-04-03T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "km/h",
+            "staging_units": [
+              "km/h"
+            ]
+          },
+          "imputation_performed": false
+        }
+      }
+    },
+    "P11": {
+      "raw_file": {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+        "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+      },
+      "staging_file": {
+        "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+        "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+      },
+      "primary_link_status": "COMPROVADO",
+      "raw_staging_content_match": {
+        "status": "EQUIVALENCIA_COMPROVADA",
+        "registros_raw": 672,
+        "registros_staging": 672,
+        "correspondencias_exatas": 672,
+        "divergencias_amostra": [],
+        "chaves_duplicadas_staging": 0,
+        "normalizacao_temporal": "UTC usando fuso 'GMT' declarado no RAW"
+      },
+      "run_datetime": "2026-04-15T00:00",
+      "timezone": "GMT",
+      "utc_offset_seconds": 0,
+      "forecast_instants": 48,
+      "forecast_window_raw": [
+        "2026-04-15T00:00",
+        "2026-04-16T23:00"
+      ],
+      "staging_records": 672,
+      "requested_variables": [
+        "temperature_2m",
+        "relative_humidity_2m",
+        "dew_point_2m",
+        "precipitation",
+        "wind_speed_10m",
+        "wind_direction_10m",
+        "pressure_msl",
+        "surface_pressure",
+        "cape",
+        "temperature_850hPa",
+        "relative_humidity_850hPa",
+        "geopotential_height_850hPa",
+        "temperature_500hPa",
+        "geopotential_height_500hPa"
+      ],
+      "observed_raw_variables": [
+        "cape",
+        "dew_point_2m",
+        "geopotential_height_500hPa",
+        "geopotential_height_850hPa",
+        "precipitation",
+        "pressure_msl",
+        "relative_humidity_2m",
+        "relative_humidity_850hPa",
+        "surface_pressure",
+        "temperature_2m",
+        "temperature_500hPa",
+        "temperature_850hPa",
+        "wind_direction_10m",
+        "wind_speed_10m"
+      ],
+      "observed_staging_variables": [
+        "cape",
+        "dew_point_2m",
+        "geopotential_height_500hPa",
+        "geopotential_height_850hPa",
+        "precipitation",
+        "pressure_msl",
+        "relative_humidity_2m",
+        "relative_humidity_850hPa",
+        "surface_pressure",
+        "temperature_2m",
+        "temperature_500hPa",
+        "temperature_850hPa",
+        "wind_direction_10m",
+        "wind_speed_10m"
+      ],
+      "variable_inventory": {
+        "cape": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-15T00:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "J/kg",
+            "staging_units": [
+              "J/kg"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "dew_point_2m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-15T00:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°C",
+            "staging_units": [
+              "°C"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "geopotential_height_500hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-15T00:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "m",
+            "staging_units": [
+              "m"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "geopotential_height_850hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-15T00:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "m",
+            "staging_units": [
+              "m"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "precipitation": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 47,
+          "staging_valid_distinct_instants": 47,
+          "raw_null_values": 1,
+          "staging_null_values": 1,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 97.91666666666667,
+          "missing_percent": 2.0833333333333335,
+          "first_available": "2026-04-15T01:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "mm",
+            "staging_units": [
+              "mm"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "pressure_msl": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-15T00:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "hPa",
+            "staging_units": [
+              "hPa"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "relative_humidity_2m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-15T00:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "%",
+            "staging_units": [
+              "%"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "relative_humidity_850hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-15T00:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "%",
+            "staging_units": [
+              "%"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "surface_pressure": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-15T00:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "hPa",
+            "staging_units": [
+              "hPa"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "temperature_2m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-15T00:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°C",
+            "staging_units": [
+              "°C"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "temperature_500hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-15T00:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°C",
+            "staging_units": [
+              "°C"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "temperature_850hPa": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-15T00:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°C",
+            "staging_units": [
+              "°C"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "wind_direction_10m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-15T00:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "°",
+            "staging_units": [
+              "°"
+            ]
+          },
+          "imputation_performed": false
+        },
+        "wind_speed_10m": {
+          "field_present_in_raw": true,
+          "requested_by_api": true,
+          "expected_records": 48,
+          "raw_records_found": 48,
+          "staging_records_found": 48,
+          "raw_valid_values": 48,
+          "staging_valid_distinct_instants": 48,
+          "raw_null_values": 0,
+          "staging_null_values": 0,
+          "missing_value_fields": 0,
+          "invalid_values": 0,
+          "missing_records": 0,
+          "extra_records_outside_expected_window": 0,
+          "duplicate_timestamp_variable_records": 0,
+          "raw_staging_value_mismatches": 0,
+          "availability_percent": 100.0,
+          "missing_percent": 0.0,
+          "first_available": "2026-04-15T00:00:00+00:00",
+          "last_available": "2026-04-16T23:00:00+00:00",
+          "unit": {
+            "status": "UNIDADE_LITERAL_EQUIVALENTE",
+            "raw_unit": "km/h",
+            "staging_units": [
+              "km/h"
+            ]
+          },
+          "imputation_performed": false
+        }
+      }
+    }
+  },
+  "governance": {
+    "pair_decisions_preserved": {
+      "P10/P11": "NAO_APTO",
+      "P9/P10": "NAO_APTO",
+      "P9/P11": "NAO_APTO"
+    },
+    "global_decision_preserved": "NENHUM_PAR_APTO",
+    "quantitative_comparison_preserved": "BLOQUEADA",
+    "COND-05": {
+      "status": "PENDENTE_DE_EVIDENCIA_E_APROVACAO",
+      "reason": "Required variables, scientific definitions, unit policy and absence protocol are not approved in WP-01."
+    },
+    "IMP-06": {
+      "status": "CONFIRMADO_E_QUANTIFICADO",
+      "reason": "One null precipitation observation is verified per candidate; variable/unit suitability is still unhomologated."
+    },
+    "scientific_approval": false,
+    "no_pair_promotion": true,
+    "no_metrics_calculated": true
+  },
+  "test_results": [
+    {
+      "suite": "wp05_especifica",
+      "command": "C:\\Users\\Walter\\agroclima-cafe\\.venv\\Scripts\\python.exe -m unittest tools.test_pvca01_1_conciliacao_governanca -k wp05",
+      "resultado": "PASSOU",
+      "exit_code": 0,
+      "summary": "Ran 19 tests in 0.001s",
+      "output_sha256": "3b252b4b30824510c43deef68b14d0eb3a6ac95b8f91329ce07dd256a36db41c",
+      "failure_excerpt": null
+    },
+    {
+      "suite": "focada_reconciliador",
+      "command": "C:\\Users\\Walter\\agroclima-cafe\\.venv\\Scripts\\python.exe -m unittest tools.test_pvca01_1_conciliacao_governanca",
+      "resultado": "PASSOU",
+      "exit_code": 0,
+      "summary": "Ran 116 tests in 30.189s",
+      "output_sha256": "27bded7da590938144e18e17991ca4ca05211504ab6fe86f5535ec351693ec62",
+      "failure_excerpt": null
+    },
+    {
+      "suite": "regressao_PVCA01_1",
+      "command": "C:\\Users\\Walter\\agroclima-cafe\\.venv\\Scripts\\python.exe -m unittest discover -s tools -p test_pvca01_1*.py",
+      "resultado": "FALHOU",
+      "exit_code": 1,
+      "summary": "Ran 164 tests in 30.152s",
+      "output_sha256": "7172048767f00bb5a0a606a5001e12f153143360c50e8689b01d6a08ca2fd6d0",
+      "failure_excerpt": "de)\n    ~~~~~~~~^^^^^^^^^^^^\nPermissionError: [WinError 5] Acesso negado: 'C:\\\\Users\\\\Walter\\\\AppData\\\\Local\\\\Temp\\\\tmpluhwy8th\\\\research_outputs'\n\n======================================================================\nERROR: test_liberacao_indevida_rejeitada (test_pvca01_1_validar_gate_cape_v2.TestGateCapeV2.test_liberacao_indevida_rejeitada)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<frozen os>\", line 377, in walk\nPermissionError: [WinError 5] Acesso negado: 'C:\\\\Users\\\\Walter\\\\AppData\\\\Local\\\\Temp\\\\tmpluhwy8th'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 975, in cleanup\n    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 955, in _rmtree\n    _shutil.rmtree(name, onexc=onexc)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\shutil.py\", line 852, in rmtree\n    _rmtree_impl(path, dir_fd, onexc)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\shutil.py\", line 689, in _rmtree_unsafe\n    for dirpath, dirnames, filenames in results:\n                                        ^^^^^^^\n  File \"<frozen os>\", line 413, in walk\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\shutil.py\", line 687, in onerror\n    onexc(os.scandir, err.filename, err)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 927, in onexc\n    _resetperms(path)\n    ~~~~~~~~~~~^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 287, in _resetperms\n    _dont_follow_symlinks(_os.chmod, path, 0o700)\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 276, in _dont_follow_symlinks\n    func(path, *args, follow_symlinks=False)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nPermissionError: [WinError 5] Acesso negado: 'C:\\\\Users\\\\Walter\\\\AppData\\\\Local\\\\Temp\\\\tmpluhwy8th'\n\n----------------------------------------------------------------------\nRan 164 tests in 30.152s\n\nFAILED (errors=8)\n"
+    }
+  ],
+  "limitations": [
+    "The 14 observed variables are not automatically the methodologically required variable set; WP-01 DM-04 is pending.",
+    "Equal identifier and literal unit establish only structural alignment; they do not homologate scientific meaning or comparability.",
+    "The Open-Meteo documentation describes API fields and units but does not approve the project's scientific definitions or use.",
+    "A null precipitation value is a missing observation, not zero precipitation and not evidence of absence of a weather phenomenon.",
+    "No conversion, imputation, interpolation, extrapolation, or quantitative comparison was performed."
+  ]
+}

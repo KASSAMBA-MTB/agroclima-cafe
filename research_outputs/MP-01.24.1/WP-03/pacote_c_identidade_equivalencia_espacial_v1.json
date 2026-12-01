@@ -1,0 +1,1382 @@
+{
+  "schema": "pvca01_1_pacote_c_identidade_equivalencia_espacial.v1",
+  "identification": {
+    "mission": "MP-01.24 / WP-03",
+    "package": "C",
+    "version": "1.0",
+    "generated_utc": "2026-12-01T14:16:43.802544+00:00",
+    "canonical": "pacote_c_identidade_equivalencia_espacial_v1.json"
+  },
+  "integrity": {
+    "WP02_v3": {
+      "status": "INTEGRIDADE_CONFIRMADA",
+      "manifest": "research_outputs/MP-01.24.1/WP-02/manifesto_integridade_pacote_b_v3.json",
+      "manifest_sha256": "85d34997e0e8d3d5bdca562198b63d39e98bbde4d7e6e63c6902beb358a8677c",
+      "manifest_self_hash": "NAO_APLICAVEL",
+      "checks": [
+        {
+          "path": "research_outputs/MP-01.24.1/WP-02/pacote_b_proveniencia_auditoria_integral_v3.json",
+          "declared_sha256": "b0c345731954adf3063842f984f840295a27f3ec07512d3ef7ddfe2a83d0bdc6",
+          "actual_sha256": "b0c345731954adf3063842f984f840295a27f3ec07512d3ef7ddfe2a83d0bdc6",
+          "status": "CONFERE"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-02/relatorio_pacote_b_proveniencia_auditoria_integral_v3.md",
+          "declared_sha256": "797fb586998a92ac2c5d2c9b97ea706b1c39388e0929c44bb8e020fb67bc3109",
+          "actual_sha256": "797fb586998a92ac2c5d2c9b97ea706b1c39388e0929c44bb8e020fb67bc3109",
+          "status": "CONFERE"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-02/indice_referencias_pacote_b_v3.json",
+          "declared_sha256": "1be4defc47e6e332e5ed26a65d2185dab8528fda4bb3cdc5010c18626e606f6a",
+          "actual_sha256": "1be4defc47e6e332e5ed26a65d2185dab8528fda4bb3cdc5010c18626e606f6a",
+          "status": "CONFERE"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-02/auditar_proveniencia_integral_v3.py",
+          "declared_sha256": "16d042d910369e69ac0b18c518c452da956d47577b271bda9ee280b2c6d3b68b",
+          "actual_sha256": "16d042d910369e69ac0b18c518c452da956d47577b271bda9ee280b2c6d3b68b",
+          "status": "CONFERE"
+        }
+      ]
+    },
+    "evidence_report_v4_sha256": "56077f0edf00ca446b90d88c4aa0119efe7d54e796304b88c34f17cda8a967b2",
+    "primary_link_manifest_sha256": "f8ccdddba455652fbf5148a82ff049d353445b829df56422a6e4a972742222b8"
+  },
+  "scope": {
+    "candidates": [
+      "P9",
+      "P10",
+      "P11"
+    ],
+    "sources": [
+      {
+        "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+        "status": "PRESENTE",
+        "role": "P9_staging",
+        "size_bytes": 281881,
+        "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+      },
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+        "status": "PRESENTE",
+        "role": "P10_primary_raw_or_staging",
+        "size_bytes": 14091,
+        "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+      },
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+        "status": "PRESENTE",
+        "role": "P11_primary_raw_or_staging",
+        "size_bytes": 13961,
+        "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+      },
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+        "status": "PRESENTE",
+        "role": "P9_primary_response",
+        "size_bytes": 14070,
+        "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+      },
+      {
+        "path": "raw/g74_p0/temporal_overlap_p10_ecmwf_ifs025_20260414T0000.json",
+        "status": "PRESENTE",
+        "role": "reconciler_verified_input",
+        "size_bytes": 6196,
+        "sha256": "d288c55b2c5e939c6a4ae5b6ff240c0c2da0690111956250a1da45ddf65c5d5a"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-01/pacote_a_governanca_v1.json",
+        "status": "PRESENTE",
+        "role": "mission_reference",
+        "size_bytes": 29010,
+        "sha256": "9891337e8d70ee4572e8a18695370d99c4ba3f33cb1c66248ac31b5f8cd50ee3"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-02/indice_referencias_pacote_b_v3.json",
+        "status": "PRESENTE",
+        "role": "mission_reference",
+        "size_bytes": 1374,
+        "sha256": "1be4defc47e6e332e5ed26a65d2185dab8528fda4bb3cdc5010c18626e606f6a"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-02/manifesto_integridade_pacote_b_v3.json",
+        "status": "PRESENTE",
+        "role": "mission_reference",
+        "size_bytes": 35981,
+        "sha256": "85d34997e0e8d3d5bdca562198b63d39e98bbde4d7e6e63c6902beb358a8677c"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-02/pacote_b_proveniencia_auditoria_integral_v3.json",
+        "status": "PRESENTE",
+        "role": "mission_reference",
+        "size_bytes": 71331,
+        "sha256": "b0c345731954adf3063842f984f840295a27f3ec07512d3ef7ddfe2a83d0bdc6"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-02/relatorio_pacote_b_proveniencia_auditoria_integral_v3.md",
+        "status": "PRESENTE",
+        "role": "mission_reference",
+        "size_bytes": 6200,
+        "sha256": "797fb586998a92ac2c5d2c9b97ea706b1c39388e0929c44bb8e020fb67bc3109"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/matriz_compatibilidade_mp0124_2.json",
+        "status": "PRESENTE",
+        "role": "mission_reference",
+        "size_bytes": 22841,
+        "sha256": "5e6c776ce6955c0804e0b9fefb4f6f7043a14e542157e04bccb56c9839264242"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/plano_saneamento_mp0124_4.json",
+        "status": "PRESENTE",
+        "role": "mission_reference",
+        "size_bytes": 14624,
+        "sha256": "0af236b65e2d35114b02b65ca460a1f04920ba5396ffa2aebb96c427a0bc2cac"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/registro_pendencias_mp0124_3.json",
+        "status": "PRESENTE",
+        "role": "mission_reference",
+        "size_bytes": 10037,
+        "sha256": "23b2889d2033dba5bc9cdc68f9aa30f634b1a790d1a48597109233b0cd2dc3c3"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/ANALISE_INTEGRADA_POS_V8.md",
+        "status": "PRESENTE",
+        "role": "mission_reference",
+        "size_bytes": 26968,
+        "sha256": "83976598409297cbc36df4c73701d076643b3bff7a654778e759f0110b3b2719"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/MANIFESTO_VINCULACAO_RAW_STAGING_P10_P11_V1_20261128.json",
+        "status": "PRESENTE",
+        "role": "raw_staging_hash_link_manifest",
+        "size_bytes": 4903,
+        "sha256": "f8ccdddba455652fbf5148a82ff049d353445b829df56422a6e4a972742222b8"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+        "status": "PRESENTE",
+        "role": "P10_primary_raw_or_staging",
+        "size_bytes": 268615,
+        "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P10/staging_p10_resultado.json",
+        "status": "PRESENTE",
+        "role": "P10_staging_link_summary",
+        "size_bytes": 2792,
+        "sha256": "a5b584b09a4ea731d5b0a6c68fb012e327cbbfc8c34f5247e8aa05795c88163f"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P10/staging_temporal_overlap_20260414.json",
+        "status": "PRESENTE",
+        "role": "reconciler_verified_input",
+        "size_bytes": 306650,
+        "sha256": "620f018215cdb131197491b638081bc2fca9ca046b11c8d11efc8ff92f040e1f"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+        "status": "PRESENTE",
+        "role": "P11_primary_raw_or_staging",
+        "size_bytes": 265797,
+        "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P11/staging_p11_resultado.json",
+        "status": "PRESENTE",
+        "role": "P11_staging_link_summary",
+        "size_bytes": 845,
+        "sha256": "688650bb1f4220d5adda4db250a32e4cd4284d3e72379a9a9ed6ae8a6eb995c3"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/RELATORIO_ELEGIBILIDADE_CIENTIFICA_P10_SUPLEMENTAR_P11_V5_20261128.json",
+        "status": "PRESENTE",
+        "role": "hash_linked_spatial_temporal_source",
+        "size_bytes": 39900,
+        "sha256": "320970dc4025a76f8e2147921a3cd39c5797e3212803def3ebb1c58486923239"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/RELATORIO_EVIDENCIAS_PRIMARIAS_P10_P11_20261128_190411.json",
+        "status": "PRESENTE",
+        "role": "P10_P11_primary_evidence_report",
+        "size_bytes": 21248,
+        "sha256": "438f9ee2d6bf1cb07271d993c92389a28ff993bd15ec16169b153c42de178227"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/RELATORIO_EVIDENCIA_SPACIAL_TEMPORAL_PARES_V4_20261128.json",
+        "status": "PRESENTE",
+        "role": "mission_reference",
+        "size_bytes": 38815,
+        "sha256": "56077f0edf00ca446b90d88c4aa0119efe7d54e796304b88c34f17cda8a967b2"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/PROTOCOLO_REQUISITOS_CIENTIFICOS_V2.json",
+        "status": "PRESENTE",
+        "role": "reconciler_verified_input",
+        "size_bytes": 25598,
+        "sha256": "0c3cb51ff19e3563fe1f2debc162a2e87d2d45e8bfe30a0a778f07eff96a1e23"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/decisoes_cientificas/DECISAO_ELEGIBILIDADE_P10_SUPLEMENTAR_P11.json",
+        "status": "PRESENTE",
+        "role": "reconciler_verified_input",
+        "size_bytes": 809,
+        "sha256": "834d4aac92f9662f37ccebbf7b4d96e5844a6f07a4da245c3aca96fc4512cde5"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/decisoes_cientificas/DECISAO_ELEGIBILIDADE_P10_SUPLEMENTAR_P11.json.sha256",
+        "status": "PRESENTE",
+        "role": "reconciler_verified_input",
+        "size_bytes": 113,
+        "sha256": "04dcd49158a8a5cf802d301c0b73fd9f7e2342c01ab33067696779b2f14e66a5"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/staging_p9_resultado.json",
+        "status": "PRESENTE",
+        "role": "P9_staging_link_summary",
+        "size_bytes": 2833,
+        "sha256": "565cb08bee2102cbbf5303b7eb219c7c7860fe6f563ac822f43d868c5255324f"
+      },
+      {
+        "path": "tools/pvca01_1_conciliacao_governanca.py",
+        "status": "PRESENTE",
+        "role": "mission_reference",
+        "size_bytes": 202114,
+        "sha256": "c722666f0ba9640206f6bcc2074d6238669f8dfd698beef0bd9478185f6a121e"
+      },
+      {
+        "path": "tools/test_pvca01_1_conciliacao_governanca.py",
+        "status": "PRESENTE",
+        "role": "mission_reference",
+        "size_bytes": 63347,
+        "sha256": "7c76433306998aaf808611c5be23acb1e77ad8d32728b7914c283f2c375b3b25"
+      }
+    ],
+    "missing_references": []
+  },
+  "spatial_contract": {
+    "distinctions": [
+      "solicitada",
+      "retornada_pela_API",
+      "centro_reportado_pela_API",
+      "identidade_fisica_da_celula",
+      "resolucao_nominal_do_modelo",
+      "equivalencia_espacial"
+    ],
+    "physical_identity_requirement": "linked CRS + documented resolution + physical cell/grid identifier, or a separately documented authoritative cell ID linked to primary responses",
+    "same_coordinates_are_not_identity": true,
+    "official_documentation": [
+      {
+        "title": "ECMWF Forecast API",
+        "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+        "version": "documentation page; no release number displayed",
+        "accessed_date": "2026-12-01",
+        "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+      },
+      {
+        "title": "Weather Forecast API documentation",
+        "url": "https://open-meteo.com/en/docs",
+        "version": "documentation page; no release number displayed",
+        "accessed_date": "2026-12-01",
+        "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+      },
+      {
+        "title": "Single Runs API",
+        "url": "https://open-meteo.com/en/docs/single-runs-api",
+        "version": "documentation page; no release number displayed",
+        "accessed_date": "2026-12-01",
+        "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+      }
+    ]
+  },
+  "candidates": {
+    "P9": {
+      "candidate": "P9",
+      "run": "2026-10-03T00:00",
+      "provider_endpoint": "https://single-runs-api.open-meteo.com/v1/forecast",
+      "model": "ecmwf_ifs025",
+      "requested_coordinates": {
+        "latitude": "-21.7874",
+        "longitude": "-46.5614"
+      },
+      "returned_coordinates": {
+        "latitude": -21.75,
+        "longitude": -46.5
+      },
+      "returned_elevation": 1208.0,
+      "timezone": "GMT",
+      "utc_offset_seconds": 0,
+      "cell_selection_requested": "land",
+      "staging_values": {
+        "latitude": -21.7874,
+        "longitude": -46.5614,
+        "model": "ecmwf_ifs025",
+        "cell_selection": "land",
+        "elevation": null,
+        "timezone": "GMT"
+      },
+      "primary_link_status": "COMPROVADO",
+      "raw_staging_spatial_crosscheck": {
+        "status": "CONTRADITORIO",
+        "divergencias": [
+          {
+            "field": "latitude",
+            "raw": -21.75,
+            "staging": -21.7874
+          },
+          {
+            "field": "longitude",
+            "raw": -46.5,
+            "staging": -46.5614
+          }
+        ],
+        "campos_ausentes": [],
+        "primary_evidence_linked": true
+      },
+      "identity_metadata_for_pair_evaluation": {
+        "crs": "WGS84",
+        "resolution": "0.25 degree (~25 km nominal)",
+        "cell_selection": "land",
+        "api_reported_cell_center_wgs84": [
+          -21.75,
+          -46.5
+        ],
+        "cell_id": null
+      },
+      "items": {
+        "requested_coordinates": {
+          "status": "COMPROVADO",
+          "value": {
+            "latitude": "-21.7874",
+            "longitude": "-46.5614"
+          },
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068",
+              "field": "request.params.latitude/longitude"
+            }
+          ],
+          "justification": "Valores recuperados dos parâmetros da requisição primária; não são o centro retornado."
+        },
+        "api_returned_coordinates": {
+          "status": "CONTRADITORIO",
+          "value": {
+            "latitude": -21.75,
+            "longitude": -46.5
+          },
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068",
+              "field": "payload.latitude/longitude"
+            },
+            {
+              "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6",
+              "field": "latitude/longitude"
+            }
+          ],
+          "justification": "Coordenadas do payload original, confrontadas com latitude/longitude no staging."
+        },
+        "api_reported_cell_center": {
+          "status": "CONTRADITORIO",
+          "value": {
+            "latitude": -21.75,
+            "longitude": -46.5
+          },
+          "evidence_kind": "INTERPRETATION",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068",
+              "field": "payload.latitude/longitude"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "A documentação geral define latitude/longitude retornadas como WGS84 do centro da célula usada; isso não constitui um ID de célula."
+        },
+        "crs": {
+          "status": "COMPROVADO",
+          "value": "WGS84",
+          "evidence_kind": "DOCUMENTED_SEMANTICS",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "request.params.models",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "Semântica geral documentada da resposta Open-Meteo; o CRS não está gravado no JSON da execução."
+        },
+        "datum": {
+          "status": "COMPROVADO",
+          "value": "WGS84",
+          "evidence_kind": "DOCUMENTED_SEMANTICS",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "request.params.models",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "WGS84 é a referência geodésica declarada pela documentação API para as coordenadas retornadas; não há campo datum no payload."
+        },
+        "nominal_model_resolution": {
+          "status": "COMPROVADO",
+          "value": "0.25 degree (~25 km nominal)",
+          "evidence_kind": "DOCUMENTED_SEMANTICS",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "request.params.models",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "Resolução nominal do modelo ecmwf_ifs025 documentada como 0.25 degree (~25 km); não é um índice de célula nem tamanho físico local exato."
+        },
+        "model_grid": {
+          "status": "COMPROVADO",
+          "value": "ECMWF IFS Open-Data 0.25 degree",
+          "evidence_kind": "DOCUMENTED_SEMANTICS",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "request.params.models",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "Derivada do identificador ecmwf_ifs025 efetivamente presente na requisição, interpretado pela documentação oficial."
+        },
+        "cell_selection": {
+          "status": "COMPROVADO",
+          "value": "land",
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068",
+              "field": "request.params.cell_selection"
+            },
+            {
+              "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6",
+              "field": "cell_selection"
+            }
+          ],
+          "justification": "Parâmetro `land` da requisição primária, conferido contra o campo homônimo do staging."
+        },
+        "selection_rule": {
+          "status": "PARCIALMENTE_COMPROVADO",
+          "value": "land: suitable land cell with similar elevation (general API semantics)",
+          "evidence_kind": "INTERPRETATION",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "Documentação descreve a preferência geral de seleção; não expõe a decisão de desempate nem a célula/index exatos desta requisição."
+        },
+        "rounding_or_cell_index": {
+          "status": "NAO_LOCALIZADO",
+          "value": null,
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+            }
+          ],
+          "justification": "Nenhuma regra de arredondamento, índice ou ID físico da célula foi localizado nos artefatos da execução."
+        },
+        "physical_cell_id": {
+          "status": "NAO_LOCALIZADO",
+          "value": null,
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+            }
+          ],
+          "justification": "RAW, staging e manifesto não registram identificador/índice físico de célula nem ID autoritativo equivalente."
+        }
+      },
+      "source_files": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        }
+      ]
+    },
+    "P10": {
+      "candidate": "P10",
+      "run": "2026-04-02T00:00",
+      "provider_endpoint": "https://single-runs-api.open-meteo.com/v1/forecast",
+      "model": "ecmwf_ifs025",
+      "requested_coordinates": {
+        "latitude": "-21.7874",
+        "longitude": "-46.5614"
+      },
+      "returned_coordinates": {
+        "latitude": -21.75,
+        "longitude": -46.5
+      },
+      "returned_elevation": 1208.0,
+      "timezone": "GMT",
+      "utc_offset_seconds": 0,
+      "cell_selection_requested": "land",
+      "staging_values": {
+        "latitude": -21.75,
+        "longitude": -46.5,
+        "model": "ecmwf_ifs025",
+        "cell_selection": "land",
+        "elevation": null,
+        "timezone": "GMT"
+      },
+      "primary_link_status": "COMPROVADO",
+      "raw_staging_spatial_crosscheck": {
+        "status": "COMPROVADO",
+        "divergencias": [],
+        "campos_ausentes": [],
+        "primary_evidence_linked": true
+      },
+      "identity_metadata_for_pair_evaluation": {
+        "crs": "WGS84",
+        "resolution": "0.25 degree (~25 km nominal)",
+        "cell_selection": "land",
+        "api_reported_cell_center_wgs84": [
+          -21.75,
+          -46.5
+        ],
+        "cell_id": null
+      },
+      "items": {
+        "requested_coordinates": {
+          "status": "COMPROVADO",
+          "value": {
+            "latitude": "-21.7874",
+            "longitude": "-46.5614"
+          },
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314",
+              "field": "request.params.latitude/longitude"
+            }
+          ],
+          "justification": "Valores recuperados dos parâmetros da requisição primária; não são o centro retornado."
+        },
+        "api_returned_coordinates": {
+          "status": "COMPROVADO",
+          "value": {
+            "latitude": -21.75,
+            "longitude": -46.5
+          },
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314",
+              "field": "payload.latitude/longitude"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+              "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc",
+              "field": "latitude/longitude"
+            }
+          ],
+          "justification": "Coordenadas do payload original, confrontadas com latitude/longitude no staging."
+        },
+        "api_reported_cell_center": {
+          "status": "PARCIALMENTE_COMPROVADO",
+          "value": {
+            "latitude": -21.75,
+            "longitude": -46.5
+          },
+          "evidence_kind": "INTERPRETATION",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314",
+              "field": "payload.latitude/longitude"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "A documentação geral define latitude/longitude retornadas como WGS84 do centro da célula usada; isso não constitui um ID de célula."
+        },
+        "crs": {
+          "status": "COMPROVADO",
+          "value": "WGS84",
+          "evidence_kind": "DOCUMENTED_SEMANTICS",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "field": "request.params.models",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "Semântica geral documentada da resposta Open-Meteo; o CRS não está gravado no JSON da execução."
+        },
+        "datum": {
+          "status": "COMPROVADO",
+          "value": "WGS84",
+          "evidence_kind": "DOCUMENTED_SEMANTICS",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "field": "request.params.models",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "WGS84 é a referência geodésica declarada pela documentação API para as coordenadas retornadas; não há campo datum no payload."
+        },
+        "nominal_model_resolution": {
+          "status": "COMPROVADO",
+          "value": "0.25 degree (~25 km nominal)",
+          "evidence_kind": "DOCUMENTED_SEMANTICS",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "field": "request.params.models",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "Resolução nominal do modelo ecmwf_ifs025 documentada como 0.25 degree (~25 km); não é um índice de célula nem tamanho físico local exato."
+        },
+        "model_grid": {
+          "status": "COMPROVADO",
+          "value": "ECMWF IFS Open-Data 0.25 degree",
+          "evidence_kind": "DOCUMENTED_SEMANTICS",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "field": "request.params.models",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "Derivada do identificador ecmwf_ifs025 efetivamente presente na requisição, interpretado pela documentação oficial."
+        },
+        "cell_selection": {
+          "status": "COMPROVADO",
+          "value": "land",
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314",
+              "field": "request.params.cell_selection"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+              "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc",
+              "field": "cell_selection"
+            }
+          ],
+          "justification": "Parâmetro `land` da requisição primária, conferido contra o campo homônimo do staging."
+        },
+        "selection_rule": {
+          "status": "PARCIALMENTE_COMPROVADO",
+          "value": "land: suitable land cell with similar elevation (general API semantics)",
+          "evidence_kind": "INTERPRETATION",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "Documentação descreve a preferência geral de seleção; não expõe a decisão de desempate nem a célula/index exatos desta requisição."
+        },
+        "rounding_or_cell_index": {
+          "status": "NAO_LOCALIZADO",
+          "value": null,
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+            }
+          ],
+          "justification": "Nenhuma regra de arredondamento, índice ou ID físico da célula foi localizado nos artefatos da execução."
+        },
+        "physical_cell_id": {
+          "status": "NAO_LOCALIZADO",
+          "value": null,
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+            }
+          ],
+          "justification": "RAW, staging e manifesto não registram identificador/índice físico de célula nem ID autoritativo equivalente."
+        }
+      },
+      "source_files": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        }
+      ]
+    },
+    "P11": {
+      "candidate": "P11",
+      "run": "2026-04-15T00:00",
+      "provider_endpoint": "https://single-runs-api.open-meteo.com/v1/forecast",
+      "model": "ecmwf_ifs025",
+      "requested_coordinates": {
+        "latitude": "-21.7874",
+        "longitude": "-46.5614"
+      },
+      "returned_coordinates": {
+        "latitude": -21.75,
+        "longitude": -46.5
+      },
+      "returned_elevation": 1208.0,
+      "timezone": "GMT",
+      "utc_offset_seconds": 0,
+      "cell_selection_requested": "land",
+      "staging_values": {
+        "latitude": -21.75,
+        "longitude": -46.5,
+        "model": "ecmwf_ifs025",
+        "cell_selection": "land",
+        "elevation": null,
+        "timezone": "GMT"
+      },
+      "primary_link_status": "COMPROVADO",
+      "raw_staging_spatial_crosscheck": {
+        "status": "COMPROVADO",
+        "divergencias": [],
+        "campos_ausentes": [],
+        "primary_evidence_linked": true
+      },
+      "identity_metadata_for_pair_evaluation": {
+        "crs": "WGS84",
+        "resolution": "0.25 degree (~25 km nominal)",
+        "cell_selection": "land",
+        "api_reported_cell_center_wgs84": [
+          -21.75,
+          -46.5
+        ],
+        "cell_id": null
+      },
+      "items": {
+        "requested_coordinates": {
+          "status": "COMPROVADO",
+          "value": {
+            "latitude": "-21.7874",
+            "longitude": "-46.5614"
+          },
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285",
+              "field": "request.params.latitude/longitude"
+            }
+          ],
+          "justification": "Valores recuperados dos parâmetros da requisição primária; não são o centro retornado."
+        },
+        "api_returned_coordinates": {
+          "status": "COMPROVADO",
+          "value": {
+            "latitude": -21.75,
+            "longitude": -46.5
+          },
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285",
+              "field": "payload.latitude/longitude"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+              "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4",
+              "field": "latitude/longitude"
+            }
+          ],
+          "justification": "Coordenadas do payload original, confrontadas com latitude/longitude no staging."
+        },
+        "api_reported_cell_center": {
+          "status": "PARCIALMENTE_COMPROVADO",
+          "value": {
+            "latitude": -21.75,
+            "longitude": -46.5
+          },
+          "evidence_kind": "INTERPRETATION",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285",
+              "field": "payload.latitude/longitude"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "A documentação geral define latitude/longitude retornadas como WGS84 do centro da célula usada; isso não constitui um ID de célula."
+        },
+        "crs": {
+          "status": "COMPROVADO",
+          "value": "WGS84",
+          "evidence_kind": "DOCUMENTED_SEMANTICS",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "field": "request.params.models",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "Semântica geral documentada da resposta Open-Meteo; o CRS não está gravado no JSON da execução."
+        },
+        "datum": {
+          "status": "COMPROVADO",
+          "value": "WGS84",
+          "evidence_kind": "DOCUMENTED_SEMANTICS",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "field": "request.params.models",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "WGS84 é a referência geodésica declarada pela documentação API para as coordenadas retornadas; não há campo datum no payload."
+        },
+        "nominal_model_resolution": {
+          "status": "COMPROVADO",
+          "value": "0.25 degree (~25 km nominal)",
+          "evidence_kind": "DOCUMENTED_SEMANTICS",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "field": "request.params.models",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "Resolução nominal do modelo ecmwf_ifs025 documentada como 0.25 degree (~25 km); não é um índice de célula nem tamanho físico local exato."
+        },
+        "model_grid": {
+          "status": "COMPROVADO",
+          "value": "ECMWF IFS Open-Data 0.25 degree",
+          "evidence_kind": "DOCUMENTED_SEMANTICS",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "field": "request.params.models",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+            },
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "Derivada do identificador ecmwf_ifs025 efetivamente presente na requisição, interpretado pela documentação oficial."
+        },
+        "cell_selection": {
+          "status": "COMPROVADO",
+          "value": "land",
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285",
+              "field": "request.params.cell_selection"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+              "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4",
+              "field": "cell_selection"
+            }
+          ],
+          "justification": "Parâmetro `land` da requisição primária, conferido contra o campo homônimo do staging."
+        },
+        "selection_rule": {
+          "status": "PARCIALMENTE_COMPROVADO",
+          "value": "land: suitable land cell with similar elevation (general API semantics)",
+          "evidence_kind": "INTERPRETATION",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "title": "ECMWF Forecast API",
+              "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+              "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+            },
+            {
+              "title": "Weather Forecast API documentation",
+              "url": "https://open-meteo.com/en/docs",
+              "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+            },
+            {
+              "title": "Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+            }
+          ],
+          "justification": "Documentação descreve a preferência geral de seleção; não expõe a decisão de desempate nem a célula/index exatos desta requisição."
+        },
+        "rounding_or_cell_index": {
+          "status": "NAO_LOCALIZADO",
+          "value": null,
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+            }
+          ],
+          "justification": "Nenhuma regra de arredondamento, índice ou ID físico da célula foi localizado nos artefatos da execução."
+        },
+        "physical_cell_id": {
+          "status": "NAO_LOCALIZADO",
+          "value": null,
+          "evidence_kind": "PRIMARY_RECORD",
+          "primary_evidence_linked": true,
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+            }
+          ],
+          "justification": "RAW, staging e manifesto não registram identificador/índice físico de célula nem ID autoritativo equivalente."
+        }
+      },
+      "source_files": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "pair": "P9/P10",
+      "reported_location_equivalence": {
+        "status": "EQUIVALENCIA_COMPROVADA",
+        "campos_ausentes": [],
+        "campos_divergentes": [],
+        "vinculo_primario": true
+      },
+      "physical_grid_equivalence": {
+        "status": "AUSENCIA_DE_EVIDENCIA",
+        "campos_ausentes": [
+          "cell_identity"
+        ],
+        "campos_divergentes": [],
+        "vinculo_primario": true,
+        "classification": "EQUIVALENCIA_NAO_COMPROVADA",
+        "basis": "CRS + nominal model resolution + linked physical cell identifier or authoritative cell identifier",
+        "equal_returned_coordinates_are_not_cell_identity": true
+      },
+      "decision_scope": "identity/equivalence of the selected spatial cell only",
+      "scientific_pair_decision_preserved": "NAO_APTO",
+      "quantitative_comparison": "BLOQUEADA"
+    },
+    {
+      "pair": "P9/P11",
+      "reported_location_equivalence": {
+        "status": "EQUIVALENCIA_COMPROVADA",
+        "campos_ausentes": [],
+        "campos_divergentes": [],
+        "vinculo_primario": true
+      },
+      "physical_grid_equivalence": {
+        "status": "AUSENCIA_DE_EVIDENCIA",
+        "campos_ausentes": [
+          "cell_identity"
+        ],
+        "campos_divergentes": [],
+        "vinculo_primario": true,
+        "classification": "EQUIVALENCIA_NAO_COMPROVADA",
+        "basis": "CRS + nominal model resolution + linked physical cell identifier or authoritative cell identifier",
+        "equal_returned_coordinates_are_not_cell_identity": true
+      },
+      "decision_scope": "identity/equivalence of the selected spatial cell only",
+      "scientific_pair_decision_preserved": "NAO_APTO",
+      "quantitative_comparison": "BLOQUEADA"
+    },
+    {
+      "pair": "P10/P11",
+      "reported_location_equivalence": {
+        "status": "EQUIVALENCIA_COMPROVADA",
+        "campos_ausentes": [],
+        "campos_divergentes": [],
+        "vinculo_primario": true
+      },
+      "physical_grid_equivalence": {
+        "status": "AUSENCIA_DE_EVIDENCIA",
+        "campos_ausentes": [
+          "cell_identity"
+        ],
+        "campos_divergentes": [],
+        "vinculo_primario": true,
+        "classification": "EQUIVALENCIA_NAO_COMPROVADA",
+        "basis": "CRS + nominal model resolution + linked physical cell identifier or authoritative cell identifier",
+        "equal_returned_coordinates_are_not_cell_identity": true
+      },
+      "decision_scope": "identity/equivalence of the selected spatial cell only",
+      "scientific_pair_decision_preserved": "NAO_APTO",
+      "quantitative_comparison": "BLOQUEADA"
+    }
+  ],
+  "input_pair_temporal_governance": {
+    "pair_decisions_unchanged": {
+      "P10/P11": "NAO_APTO",
+      "P9/P10": "NAO_APTO",
+      "P9/P11": "NAO_APTO"
+    },
+    "temporal_windows_remain_in_scope": true,
+    "quantitative_comparison": "BLOQUEADA"
+  },
+  "governance": {
+    "pair_decisions_preserved": {
+      "P10/P11": "NAO_APTO",
+      "P9/P10": "NAO_APTO",
+      "P9/P11": "NAO_APTO"
+    },
+    "global_decision_preserved": "NENHUM_PAR_APTO",
+    "quantitative_comparison_preserved": "BLOQUEADA",
+    "no_pair_promotion": true,
+    "scientific_homologation": false,
+    "COND-03": {
+      "plan_status": "PENDENTE_DE_EVIDENCIA",
+      "assessment": "PARCIALMENTE_ATENDIDA: API CRS WGS84 e resolução nominal do modelo documentados; ID físico/equivalência da célula não demonstrados."
+    },
+    "IMP-03": {
+      "plan_status": "PENDENTE_DE_EVIDENCIA",
+      "assessment": "PARCIALMENTE_REDUZIDO: CRS e resolução nominal disponíveis por documentação oficial; identificador da célula, transformação e equivalência física continuam ausentes."
+    }
+  },
+  "reconciler_output_reference": {
+    "schema": "pvca01_1_elegibilidade_cientifica_p10_suplementar_p11.v1",
+    "source_manifest_sha256": "f8ccdddba455652fbf5148a82ff049d353445b829df56422a6e4a972742222b8",
+    "pair_spatial_classifications": [
+      {
+        "pair": "P9/P10",
+        "status": "AUSENCIA_DE_EVIDENCIA"
+      },
+      {
+        "pair": "P9/P11",
+        "status": "AUSENCIA_DE_EVIDENCIA"
+      },
+      {
+        "pair": "P10/P11",
+        "status": "AUSENCIA_DE_EVIDENCIA"
+      }
+    ]
+  },
+  "test_results": [
+    {
+      "suite": "focada",
+      "command": "C:\\Users\\Walter\\agroclima-cafe\\.venv\\Scripts\\python.exe -m unittest tools.test_pvca01_1_conciliacao_governanca",
+      "resultado": "PASSOU",
+      "exit_code": 0,
+      "summary": "Ran 85 tests in 29.685s",
+      "output_sha256": "2e244d72cc31375c2c1b112a639f55eb039968f29b083c699ad83423f2f08e02"
+    },
+    {
+      "suite": "regressao_PVCA01_1",
+      "command": "C:\\Users\\Walter\\agroclima-cafe\\.venv\\Scripts\\python.exe -m unittest discover -s tools -p test_pvca01_1*.py",
+      "resultado": "FALHOU",
+      "exit_code": 1,
+      "summary": "Ran 133 tests in 29.709s",
+      "output_sha256": "9090a77819d0bf0633d098378f090eec0e3dca1b5353893fa5c1e6b8d6f95fd1"
+    }
+  ],
+  "limitations": [
+    "Official API documentation defines general field semantics; it does not supply the cell index for these individual runs.",
+    "CRS/resolution values are documentation-derived and cross-referenced to the linked model/request; they are not fields stored in the original response JSON.",
+    "The reported center coordinates, elevation and `land` selection agree across these linked records, but do not establish physical cell identity.",
+    "No external grid file, per-run cell identifier, or deterministic cell-selection index was located.",
+    "No geometric or quantitative comparison was performed; no pair eligibility was changed."
+  ]
+}

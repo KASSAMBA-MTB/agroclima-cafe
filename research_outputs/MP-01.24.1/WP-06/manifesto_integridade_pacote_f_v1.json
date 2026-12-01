@@ -1,0 +1,72 @@
+{
+  "schema": "pvca01_1_manifesto_integridade_pacote_f.v1",
+  "generated_utc": "2026-12-01T15:49:58.556715+00:00",
+  "self_hash": "EXCLUDED_FROM_SELF_REFERENTIAL_MANIFEST",
+  "source_packages": [
+    {
+      "package": "WP-01",
+      "canonical_path": "research_outputs/MP-01.24.1/WP-01/pacote_a_governanca_v1.json",
+      "sha256": "9891337e8d70ee4572e8a18695370d99c4ba3f33cb1c66248ac31b5f8cd50ee3",
+      "integrity_status": "VALIDADO_POR_PRESENCA_E_JSON",
+      "package_status": "VALIDO"
+    },
+    {
+      "package": "WP-02",
+      "canonical_path": "research_outputs/MP-01.24.1/WP-02/pacote_b_proveniencia_auditoria_integral_v3.json",
+      "sha256": "b0c345731954adf3063842f984f840295a27f3ec07512d3ef7ddfe2a83d0bdc6",
+      "integrity_status": "INTEGRIDADE_CONFIRMADA",
+      "package_status": "VALIDO"
+    },
+    {
+      "package": "WP-03",
+      "canonical_path": "research_outputs/MP-01.24.1/WP-03/pacote_c_identidade_equivalencia_espacial_v1.json",
+      "sha256": "2f8d8bba88b933b9ce62dd772a48a3985b7d576c9530b23d77518f7e2a45ab7f",
+      "integrity_status": "VALIDO",
+      "package_status": "VALIDO"
+    },
+    {
+      "package": "WP-04",
+      "canonical_path": "research_outputs/MP-01.24.1/WP-04/pacote_d_compatibilidade_temporal_v1.json",
+      "sha256": "cef209b6245bbfa04b65d74687e7967877d2a799b65a2e8f8575d69070a4f0f0",
+      "integrity_status": "VALIDO",
+      "package_status": "VALIDO"
+    },
+    {
+      "package": "WP-05",
+      "canonical_path": "research_outputs/MP-01.24.1/WP-05/pacote_e_variaveis_unidades_disponibilidade_v1.json",
+      "sha256": "1f043e2275dcf1c75ccf156cc9cefb1f74f4107284e18675697b30b8d58b361c",
+      "integrity_status": "VALIDO",
+      "package_status": "VALIDO"
+    }
+  ],
+  "deliverables": [
+    {
+      "path": "research_outputs/MP-01.24.1/WP-06/pacote_f_reavaliacao_documental_elegibilidade_v1.json",
+      "size_bytes": 129304,
+      "sha256": "cee2fd2a7606b080b71c23a9b784aded065e9ff481f302b84ada0c16f836924e",
+      "role": "WP06_CANONICAL",
+      "validation_status": "JSON_VALIDATED"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-06/relatorio_pacote_f_reavaliacao_documental_elegibilidade_v1.md",
+      "size_bytes": 10502,
+      "sha256": "d106b51effdb85b064be0973e404bdc140c40018ebd8800baf686c499c993028",
+      "role": "WP06_REPORT",
+      "validation_status": "DERIVED_FROM_CANONICAL_JSON"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-06/indice_referencias_pacote_f_v1.json",
+      "size_bytes": 7194,
+      "sha256": "0a28730d9af0d4e0d8a247b63b56cb5b1538f478cee63c75b6367a1e973d5e9c",
+      "role": "WP06_INDEX",
+      "validation_status": "JSON_VALIDATED"
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-06/evidencia_execucao_wp06_v1.json",
+      "size_bytes": 4341,
+      "sha256": "ebb953c410e698a2bcf5a3658c02bfcf5ef3166d37901bbb341930798d44012b",
+      "role": "WP06_EXECUTION",
+      "validation_status": "JSON_VALIDATED"
+    }
+  ]
+}

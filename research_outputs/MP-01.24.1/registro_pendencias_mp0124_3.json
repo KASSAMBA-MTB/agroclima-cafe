@@ -1,0 +1,210 @@
+{
+  "etapa": "MP-01.24.3",
+  "produto": "Registro de Pendências de Elegibilidade",
+  "versao": "consolidada",
+  "gerado_em_utc": "2026-12-01T11:54:42.994008+00:00",
+  "natureza": "Registro documental de impedimentos e condições",
+  "quantidade_impedimentos": 8,
+  "quantidade_condicoes": 6,
+  "impedimentos": [
+    {
+      "registro": "IMP-01",
+      "origem": "parecer.impedimentos",
+      "conteudo_original": {
+        "conteudo_original": "Janelas forecast_datetime distintas e sem interseção entre os três pares, conforme evidência local."
+      },
+      "identificadores_documentados": [],
+      "status_saneamento": "PENDENTE_DE_AVALIACAO_DOCUMENTAL",
+      "evidencia_de_cumprimento": null,
+      "observacao": "Status inicial conservador; não representa conclusão de auditoria nem comprovação de impedimento individual."
+    },
+    {
+      "registro": "IMP-02",
+      "origem": "parecer.impedimentos",
+      "conteudo_original": {
+        "conteudo_original": "Cadeia de aquisição e proveniência científica não demonstradas integralmente."
+      },
+      "identificadores_documentados": [],
+      "status_saneamento": "PENDENTE_DE_AVALIACAO_DOCUMENTAL",
+      "evidencia_de_cumprimento": null,
+      "observacao": "Status inicial conservador; não representa conclusão de auditoria nem comprovação de impedimento individual."
+    },
+    {
+      "registro": "IMP-03",
+      "origem": "parecer.impedimentos",
+      "conteudo_original": {
+        "conteudo_original": "CRS, resolução verificável, índice/identidade da célula espacial e equivalência geográfica ausentes."
+      },
+      "identificadores_documentados": [],
+      "status_saneamento": "PENDENTE_DE_AVALIACAO_DOCUMENTAL",
+      "evidencia_de_cumprimento": null,
+      "observacao": "Status inicial conservador; não representa conclusão de auditoria nem comprovação de impedimento individual."
+    },
+    {
+      "registro": "IMP-04",
+      "origem": "parecer.impedimentos",
+      "conteudo_original": {
+        "conteudo_original": "run_datetime e convenções de fuso não têm evidência uniforme suficiente para homologação entre fontes."
+      },
+      "identificadores_documentados": [],
+      "status_saneamento": "PENDENTE_DE_AVALIACAO_DOCUMENTAL",
+      "evidencia_de_cumprimento": null,
+      "observacao": "Status inicial conservador; não representa conclusão de auditoria nem comprovação de impedimento individual."
+    },
+    {
+      "registro": "IMP-05",
+      "origem": "parecer.impedimentos",
+      "conteudo_original": {
+        "conteudo_original": "Caracterização V3 é estrutural/descritiva e explicitamente não promove casos a APTO."
+      },
+      "identificadores_documentados": [],
+      "status_saneamento": "PENDENTE_DE_AVALIACAO_DOCUMENTAL",
+      "evidencia_de_cumprimento": null,
+      "observacao": "Status inicial conservador; não representa conclusão de auditoria nem comprovação de impedimento individual."
+    },
+    {
+      "registro": "IMP-06",
+      "origem": "parecer.impedimentos",
+      "conteudo_original": {
+        "conteudo_original": "Disponibilidade parcial de precipitation (1 ausência por caso na caracterização); adequação científica das variáveis e das unidades não homologada."
+      },
+      "identificadores_documentados": [],
+      "status_saneamento": "PENDENTE_DE_AVALIACAO_DOCUMENTAL",
+      "evidencia_de_cumprimento": null,
+      "observacao": "Status inicial conservador; não representa conclusão de auditoria nem comprovação de impedimento individual."
+    },
+    {
+      "registro": "IMP-07",
+      "origem": "parecer.impedimentos",
+      "conteudo_original": {
+        "conteudo_original": "Governança V8 conclui equivalência científica inconclusiva e não declara elegibilidade científica/homologação."
+      },
+      "identificadores_documentados": [],
+      "status_saneamento": "PENDENTE_DE_AVALIACAO_DOCUMENTAL",
+      "evidencia_de_cumprimento": null,
+      "observacao": "Status inicial conservador; não representa conclusão de auditoria nem comprovação de impedimento individual."
+    },
+    {
+      "registro": "IMP-08",
+      "origem": "parecer.impedimentos",
+      "conteudo_original": {
+        "conteudo_original": "Não foi definido ou aplicado critério científico externo ao acervo para sanar lacunas."
+      },
+      "identificadores_documentados": [],
+      "status_saneamento": "PENDENTE_DE_AVALIACAO_DOCUMENTAL",
+      "evidencia_de_cumprimento": null,
+      "observacao": "Status inicial conservador; não representa conclusão de auditoria nem comprovação de impedimento individual."
+    }
+  ],
+  "condicoes_de_desbloqueio": [
+    {
+      "registro": "COND-01",
+      "origem": "parecer.condicoes_de_desbloqueio",
+      "conteudo_original": {
+        "conteudo_original": "Definir previamente o desenho e o critério científico de comparação; obter revisão/homologação responsável."
+      },
+      "referencias_explicitas_extraidas": [],
+      "impedimentos_com_identificador_correspondente": [],
+      "vinculo_documental": "VINCULO_NAO_DEMONSTRADO",
+      "status_atendimento": "NAO_AVALIADO",
+      "evidencia_de_atendimento": null,
+      "observacao": "Nenhuma condição foi considerada cumprida sem evidência documental específica."
+    },
+    {
+      "registro": "COND-02",
+      "origem": "parecer.condicoes_de_desbloqueio",
+      "conteudo_original": {
+        "conteudo_original": "Apresentar evidência rastreável da cadeia de aquisição e integridade para cada caso, incluindo parâmetros e respostas arquivadas da origem."
+      },
+      "referencias_explicitas_extraidas": [],
+      "impedimentos_com_identificador_correspondente": [],
+      "vinculo_documental": "VINCULO_NAO_DEMONSTRADO",
+      "status_atendimento": "NAO_AVALIADO",
+      "evidencia_de_atendimento": null,
+      "observacao": "Nenhuma condição foi considerada cumprida sem evidência documental específica."
+    },
+    {
+      "registro": "COND-03",
+      "origem": "parecer.condicoes_de_desbloqueio",
+      "conteudo_original": {
+        "conteudo_original": "Fornecer metadados verificáveis de CRS, coordenadas geodésicas, resolução e identificação da célula; demonstrar equivalência espacial sem depender apenas de igualdade de coordenadas armazenadas."
+      },
+      "referencias_explicitas_extraidas": [],
+      "impedimentos_com_identificador_correspondente": [],
+      "vinculo_documental": "VINCULO_NAO_DEMONSTRADO",
+      "status_atendimento": "NAO_AVALIADO",
+      "evidencia_de_atendimento": null,
+      "observacao": "Nenhuma condição foi considerada cumprida sem evidência documental específica."
+    },
+    {
+      "registro": "COND-04",
+      "origem": "parecer.condicoes_de_desbloqueio",
+      "conteudo_original": {
+        "conteudo_original": "Disponibilizar janela comum de validade adequada ao desenho e comprovar run_datetime, forecast_datetime, horizonte e fuso com convenção consistente."
+      },
+      "referencias_explicitas_extraidas": [],
+      "impedimentos_com_identificador_correspondente": [],
+      "vinculo_documental": "VINCULO_NAO_DEMONSTRADO",
+      "status_atendimento": "NAO_AVALIADO",
+      "evidencia_de_atendimento": null,
+      "observacao": "Nenhuma condição foi considerada cumprida sem evidência documental específica."
+    },
+    {
+      "registro": "COND-05",
+      "origem": "parecer.condicoes_de_desbloqueio",
+      "conteudo_original": {
+        "conteudo_original": "Documentar definições, unidades e disponibilidade das variáveis requeridas, resolver/tratar explicitamente ausências segundo protocolo aprovado."
+      },
+      "referencias_explicitas_extraidas": [],
+      "impedimentos_com_identificador_correspondente": [],
+      "vinculo_documental": "VINCULO_NAO_DEMONSTRADO",
+      "status_atendimento": "NAO_AVALIADO",
+      "evidencia_de_atendimento": null,
+      "observacao": "Nenhuma condição foi considerada cumprida sem evidência documental específica."
+    },
+    {
+      "registro": "COND-06",
+      "origem": "parecer.condicoes_de_desbloqueio",
+      "conteudo_original": {
+        "conteudo_original": "Reavaliar elegibilidade documentalmente após atender condições; não implica aprovação automática."
+      },
+      "referencias_explicitas_extraidas": [],
+      "impedimentos_com_identificador_correspondente": [],
+      "vinculo_documental": "VINCULO_NAO_DEMONSTRADO",
+      "status_atendimento": "NAO_AVALIADO",
+      "evidencia_de_atendimento": null,
+      "observacao": "Nenhuma condição foi considerada cumprida sem evidência documental específica."
+    }
+  ],
+  "decisoes_pareadas_preservadas": {
+    "P10/P11": "NAO_APTO",
+    "P9/P10": "NAO_APTO",
+    "P9/P11": "NAO_APTO"
+  },
+  "decisao_global": "NENHUM_PAR_APTO",
+  "comparacao_quantitativa_autorizada": false,
+  "criterios_de_governanca": {
+    "conteudo_original_preservado": true,
+    "condicoes_nao_consideradas_cumpridas_sem_evidencia": true,
+    "vinculos_sem_identificador_nao_inferidos": true,
+    "status_nao_equivale_a_reavaliacao_cientifica": true,
+    "decisoes_originais_nao_reclassificadas": true
+  },
+  "fontes_e_hashes": [
+    {
+      "identificador": "parecer",
+      "caminho": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/PARECER_ELEGIBILIDADE_P9_P10_P11_V2.json",
+      "sha256": "5a2c0535fa2e3a773bbb5ff02bdad4099851d82c8820c2148fd5253770409cf0"
+    },
+    {
+      "identificador": "congelamento",
+      "caminho": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/MARCO_CONGELAMENTO_PARECER_V2.json",
+      "sha256": "641db04a7c802829bea5e08b7af3a80acac985008ef6d60fd543c390ba4a2db5"
+    },
+    {
+      "identificador": "matriz",
+      "caminho": "research_outputs/MP-01.24.1/matriz_compatibilidade_mp0124_2.json",
+      "sha256": "5e6c776ce6955c0804e0b9fefb4f6f7043a14e542157e04bccb56c9839264242"
+    }
+  ]
+}

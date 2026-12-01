@@ -1,0 +1,173 @@
+{
+  "schema": "pvca01_1_indice_referencias_wp06.v1",
+  "canonical_json": "research_outputs/MP-01.24.1/WP-06/pacote_f_reavaliacao_documental_elegibilidade_v1.json",
+  "report": "research_outputs/MP-01.24.1/WP-06/relatorio_pacote_f_reavaliacao_documental_elegibilidade_v1.md",
+  "manifest": "research_outputs/MP-01.24.1/WP-06/manifesto_integridade_pacote_f_v1.json",
+  "execution_evidence": "research_outputs/MP-01.24.1/WP-06/evidencia_execucao_wp06_v1.json",
+  "reconciler": "tools/pvca01_1_conciliacao_governanca.py",
+  "source_packages": [
+    {
+      "package": "WP-01",
+      "canonical_path": "research_outputs/MP-01.24.1/WP-01/pacote_a_governanca_v1.json",
+      "sha256": "9891337e8d70ee4572e8a18695370d99c4ba3f33cb1c66248ac31b5f8cd50ee3",
+      "integrity_status": "VALIDADO_POR_PRESENCA_E_JSON",
+      "package_status": "VALIDO"
+    },
+    {
+      "package": "WP-02",
+      "canonical_path": "research_outputs/MP-01.24.1/WP-02/pacote_b_proveniencia_auditoria_integral_v3.json",
+      "sha256": "b0c345731954adf3063842f984f840295a27f3ec07512d3ef7ddfe2a83d0bdc6",
+      "integrity_status": "INTEGRIDADE_CONFIRMADA",
+      "package_status": "VALIDO"
+    },
+    {
+      "package": "WP-03",
+      "canonical_path": "research_outputs/MP-01.24.1/WP-03/pacote_c_identidade_equivalencia_espacial_v1.json",
+      "sha256": "2f8d8bba88b933b9ce62dd772a48a3985b7d576c9530b23d77518f7e2a45ab7f",
+      "integrity_status": "VALIDO",
+      "package_status": "VALIDO"
+    },
+    {
+      "package": "WP-04",
+      "canonical_path": "research_outputs/MP-01.24.1/WP-04/pacote_d_compatibilidade_temporal_v1.json",
+      "sha256": "cef209b6245bbfa04b65d74687e7967877d2a799b65a2e8f8575d69070a4f0f0",
+      "integrity_status": "VALIDO",
+      "package_status": "VALIDO"
+    },
+    {
+      "package": "WP-05",
+      "canonical_path": "research_outputs/MP-01.24.1/WP-05/pacote_e_variaveis_unidades_disponibilidade_v1.json",
+      "sha256": "1f043e2275dcf1c75ccf156cc9cefb1f74f4107284e18675697b30b8d58b361c",
+      "integrity_status": "VALIDO",
+      "package_status": "VALIDO"
+    }
+  ],
+  "package_files": [
+    {
+      "package": "WP-01",
+      "path": "research_outputs/MP-01.24.1/WP-01/pacote_a_governanca_v1.json",
+      "status": "PRESENTE",
+      "sha256": "9891337e8d70ee4572e8a18695370d99c4ba3f33cb1c66248ac31b5f8cd50ee3"
+    },
+    {
+      "package": "WP-01",
+      "path": "research_outputs/MP-01.24.1/WP-01/relatorio_pacote_a_governanca_v1.md",
+      "status": "PRESENTE",
+      "sha256": "608f432ad549545235ac5917eb20e40c05d7a3161ccfd6b63d6873b37a5c19bc"
+    },
+    {
+      "package": "WP-02",
+      "path": "research_outputs/MP-01.24.1/WP-02/pacote_b_proveniencia_auditoria_integral_v3.json",
+      "status": "PRESENTE",
+      "sha256": "b0c345731954adf3063842f984f840295a27f3ec07512d3ef7ddfe2a83d0bdc6"
+    },
+    {
+      "package": "WP-02",
+      "path": "research_outputs/MP-01.24.1/WP-02/relatorio_pacote_b_proveniencia_auditoria_integral_v3.md",
+      "status": "PRESENTE",
+      "sha256": "797fb586998a92ac2c5d2c9b97ea706b1c39388e0929c44bb8e020fb67bc3109"
+    },
+    {
+      "package": "WP-02",
+      "path": "research_outputs/MP-01.24.1/WP-02/manifesto_integridade_pacote_b_v3.json",
+      "status": "PRESENTE",
+      "sha256": "85d34997e0e8d3d5bdca562198b63d39e98bbde4d7e6e63c6902beb358a8677c"
+    },
+    {
+      "package": "WP-02",
+      "path": "research_outputs/MP-01.24.1/WP-02/indice_referencias_pacote_b_v3.json",
+      "status": "PRESENTE",
+      "sha256": "1be4defc47e6e332e5ed26a65d2185dab8528fda4bb3cdc5010c18626e606f6a"
+    },
+    {
+      "package": "WP-03",
+      "path": "research_outputs/MP-01.24.1/WP-03/pacote_c_identidade_equivalencia_espacial_v1.json",
+      "status": "PRESENTE",
+      "sha256": "2f8d8bba88b933b9ce62dd772a48a3985b7d576c9530b23d77518f7e2a45ab7f"
+    },
+    {
+      "package": "WP-03",
+      "path": "research_outputs/MP-01.24.1/WP-03/relatorio_pacote_c_identidade_equivalencia_espacial_v1.md",
+      "status": "PRESENTE",
+      "sha256": "f110340159ef2cb57d275ab364f9133744dcc71908b7753d31cc8d6ba70cf7d2"
+    },
+    {
+      "package": "WP-03",
+      "path": "research_outputs/MP-01.24.1/WP-03/manifesto_integridade_pacote_c_v1.json",
+      "status": "PRESENTE",
+      "sha256": "43632d2f4398a248d8efd742dde27429cac13cee1ec073c29db437a28d9062a0"
+    },
+    {
+      "package": "WP-03",
+      "path": "research_outputs/MP-01.24.1/WP-03/indice_referencias_pacote_c_v1.json",
+      "status": "PRESENTE",
+      "sha256": "3596e2e6db36172318008aa6427ca27bcc1527517b9d027b54ab13f1085f43cd"
+    },
+    {
+      "package": "WP-03",
+      "path": "research_outputs/MP-01.24.1/WP-03/evidencia_execucao_wp03_v1.json",
+      "status": "PRESENTE",
+      "sha256": "694b5d2feb8ac9e7191e86a27de3328e4a1fda24582d60b3711a42b77643c824"
+    },
+    {
+      "package": "WP-04",
+      "path": "research_outputs/MP-01.24.1/WP-04/pacote_d_compatibilidade_temporal_v1.json",
+      "status": "PRESENTE",
+      "sha256": "cef209b6245bbfa04b65d74687e7967877d2a799b65a2e8f8575d69070a4f0f0"
+    },
+    {
+      "package": "WP-04",
+      "path": "research_outputs/MP-01.24.1/WP-04/relatorio_pacote_d_compatibilidade_temporal_v1.md",
+      "status": "PRESENTE",
+      "sha256": "f207e2e96d74637ce74257cf42f4374bf3ee96d8428cce58b49364554f368c9b"
+    },
+    {
+      "package": "WP-04",
+      "path": "research_outputs/MP-01.24.1/WP-04/manifesto_integridade_pacote_d_v1.json",
+      "status": "PRESENTE",
+      "sha256": "03644ca076d5f70aab1b32344b0c5eeb7afb8180aa5a5e7ed0daedd2097c260a"
+    },
+    {
+      "package": "WP-04",
+      "path": "research_outputs/MP-01.24.1/WP-04/indice_referencias_pacote_d_v1.json",
+      "status": "PRESENTE",
+      "sha256": "cb8b8dc3c67af9ea015b18833d1d53355d73a1d11be5c5d5e7409bf78e9cfde7"
+    },
+    {
+      "package": "WP-04",
+      "path": "research_outputs/MP-01.24.1/WP-04/evidencia_execucao_wp04_v1.json",
+      "status": "PRESENTE",
+      "sha256": "70f1d47e082e051e2eb66eae525e637185dfef2e2943591af69790c493bd4af5"
+    },
+    {
+      "package": "WP-05",
+      "path": "research_outputs/MP-01.24.1/WP-05/pacote_e_variaveis_unidades_disponibilidade_v1.json",
+      "status": "PRESENTE",
+      "sha256": "1f043e2275dcf1c75ccf156cc9cefb1f74f4107284e18675697b30b8d58b361c"
+    },
+    {
+      "package": "WP-05",
+      "path": "research_outputs/MP-01.24.1/WP-05/relatorio_pacote_e_variaveis_unidades_disponibilidade_v1.md",
+      "status": "PRESENTE",
+      "sha256": "af777a23f4ce8b52efe8ddd16aab5bccd3d3a6db675c524029b71ddf61950cf7"
+    },
+    {
+      "package": "WP-05",
+      "path": "research_outputs/MP-01.24.1/WP-05/manifesto_integridade_pacote_e_v1.json",
+      "status": "PRESENTE",
+      "sha256": "1616625080446b194dcd82a5c6885385357159a472f0ed7bc4a8d2d32fd65d2a"
+    },
+    {
+      "package": "WP-05",
+      "path": "research_outputs/MP-01.24.1/WP-05/indice_referencias_pacote_e_v1.json",
+      "status": "PRESENTE",
+      "sha256": "f6b6f16e2971fec0f39df4dfedb1c86da8b1cbd819811aeabe7906ec51fd3118"
+    },
+    {
+      "package": "WP-05",
+      "path": "research_outputs/MP-01.24.1/WP-05/evidencia_execucao_wp05_v1.json",
+      "status": "PRESENTE",
+      "sha256": "012ba62fab622972161df62935c2a04d56e51fdaddcd3d90ab500ffa9096e7b3"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "schema": "pvca01_1_manifesto_integracao.v1",
+  "status": "PACOTE_EXPERIMENTAL_CONSOLIDADO",
+  "origem_sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc",
+  "contexto": {
+    "source": "Open-Meteo Single Runs API",
+    "model": "ecmwf_ifs025",
+    "run_datetime": "2026-04-02T00:00:00+00:00",
+    "latitude": -21.75,
+    "longitude": -46.5,
+    "timezone": "GMT",
+    "cell_selection": "land"
+  },
+  "total_registros": 672,
+  "total_horarios": 48,
+  "total_variaveis": 14,
+  "cobertura": {
+    "cape": {
+      "numeric": 48,
+      "missing": 0,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "J/kg"
+      ]
+    },
+    "dew_point_2m": {
+      "numeric": 48,
+      "missing": 0,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "°C"
+      ]
+    },
+    "geopotential_height_500hPa": {
+      "numeric": 48,
+      "missing": 0,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "m"
+      ]
+    },
+    "geopotential_height_850hPa": {
+      "numeric": 48,
+      "missing": 0,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "m"
+      ]
+    },
+    "precipitation": {
+      "numeric": 47,
+      "missing": 1,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "mm"
+      ]
+    },
+    "pressure_msl": {
+      "numeric": 48,
+      "missing": 0,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "hPa"
+      ]
+    },
+    "relative_humidity_2m": {
+      "numeric": 48,
+      "missing": 0,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "%"
+      ]
+    },
+    "relative_humidity_850hPa": {
+      "numeric": 48,
+      "missing": 0,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "%"
+      ]
+    },
+    "surface_pressure": {
+      "numeric": 48,
+      "missing": 0,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "hPa"
+      ]
+    },
+    "temperature_2m": {
+      "numeric": 48,
+      "missing": 0,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "°C"
+      ]
+    },
+    "temperature_500hPa": {
+      "numeric": 48,
+      "missing": 0,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "°C"
+      ]
+    },
+    "temperature_850hPa": {
+      "numeric": 48,
+      "missing": 0,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "°C"
+      ]
+    },
+    "wind_direction_10m": {
+      "numeric": 48,
+      "missing": 0,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "°"
+      ]
+    },
+    "wind_speed_10m": {
+      "numeric": 48,
+      "missing": 0,
+      "horarios_sem_registro": 0,
+      "unidades": [
+        "km/h"
+      ]
+    }
+  },
+  "artefatos": [
+    {
+      "caminho": "research_outputs\\PVCA-01.1\\P10\\staging_p10_resultado.json",
+      "sha256": "a5b584b09a4ea731d5b0a6c68fb012e327cbbfc8c34f5247e8aa05795c88163f"
+    },
+    {
+      "caminho": "research_outputs\\PVCA-01.1\\P10\\previsao_temporal_p10.json",
+      "sha256": "22235603161a7c5a10f4f797cd8c8838d0526fcd2eb24bc66dd672de24384a02"
+    },
+    {
+      "caminho": "research_outputs\\PVCA-01.1\\P10\\cobertura_temporal_p10.json",
+      "sha256": "d60176f6da7ccf01accde8027e73bbfcafe2a948b530c86143df3fd6a9935204"
+    }
+  ],
+  "homologacao_cientifica": false,
+  "autorizacao_operacional": false
+}

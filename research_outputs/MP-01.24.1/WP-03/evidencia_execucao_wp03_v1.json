@@ -1,0 +1,84 @@
+{
+  "schema": "pvca01_1_evidencia_execucao_wp03.v1",
+  "generated_utc": "2026-12-01T14:16:43.802544+00:00",
+  "branch_and_commit": {
+    "branch": "fix/hail-municipal-last-result-isolation",
+    "commit": "4f3a77ae2c8585a454ed6f72f4322c8fb9fc2125"
+  },
+  "test_runs": [
+    {
+      "suite": "focada",
+      "command": "C:\\Users\\Walter\\agroclima-cafe\\.venv\\Scripts\\python.exe -m unittest tools.test_pvca01_1_conciliacao_governanca",
+      "resultado": "PASSOU",
+      "exit_code": 0,
+      "summary": "Ran 85 tests in 29.685s",
+      "output_sha256": "2e244d72cc31375c2c1b112a639f55eb039968f29b083c699ad83423f2f08e02"
+    },
+    {
+      "suite": "regressao_PVCA01_1",
+      "command": "C:\\Users\\Walter\\agroclima-cafe\\.venv\\Scripts\\python.exe -m unittest discover -s tools -p test_pvca01_1*.py",
+      "resultado": "FALHOU",
+      "exit_code": 1,
+      "summary": "Ran 133 tests in 29.709s",
+      "output_sha256": "9090a77819d0bf0633d098378f090eec0e3dca1b5353893fa5c1e6b8d6f95fd1"
+    }
+  ],
+  "deliverables_written": [
+    {
+      "path": "research_outputs/MP-01.24.1/WP-03/pacote_c_identidade_equivalencia_espacial_v1.json",
+      "sha256": "2f8d8bba88b933b9ce62dd772a48a3985b7d576c9530b23d77518f7e2a45ab7f",
+      "hash_status": "HASHED",
+      "size_bytes": 64170
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-03/relatorio_pacote_c_identidade_equivalencia_espacial_v1.md",
+      "sha256": "f110340159ef2cb57d275ab364f9133744dcc71908b7753d31cc8d6ba70cf7d2",
+      "hash_status": "HASHED",
+      "size_bytes": 6508
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-03/indice_referencias_pacote_c_v1.json",
+      "sha256": "3596e2e6db36172318008aa6427ca27bcc1527517b9d027b54ab13f1085f43cd",
+      "hash_status": "HASHED",
+      "size_bytes": 2899
+    },
+    {
+      "path": "research_outputs/MP-01.24.1/WP-03/evidencia_execucao_wp03_v1.json",
+      "sha256": null,
+      "hash_status": "SELF_HASH_OMITTED",
+      "size_bytes": null
+    }
+  ],
+  "database_accessed": false,
+  "migrations_executed": false,
+  "source_evidence_modified": false,
+  "scientific_decisions_modified": false,
+  "validation": {
+    "status": "VALIDO",
+    "json_validated": true,
+    "markdown_derived": true,
+    "governance_preserved": true,
+    "deliverable_hashes": [
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/pacote_c_identidade_equivalencia_espacial_v1.json",
+        "status": "CONFERE",
+        "sha256": "2f8d8bba88b933b9ce62dd772a48a3985b7d576c9530b23d77518f7e2a45ab7f"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/relatorio_pacote_c_identidade_equivalencia_espacial_v1.md",
+        "status": "CONFERE",
+        "sha256": "f110340159ef2cb57d275ab364f9133744dcc71908b7753d31cc8d6ba70cf7d2"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/indice_referencias_pacote_c_v1.json",
+        "status": "CONFERE",
+        "sha256": "3596e2e6db36172318008aa6427ca27bcc1527517b9d027b54ab13f1085f43cd"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/evidencia_execucao_wp03_v1.json",
+        "status": "CONFERE",
+        "sha256": "d97b8c8bf420793099a894f85aa8b8600ceaef86be5043d1ca8bb446c4f2346a"
+      }
+    ]
+  }
+}

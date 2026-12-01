@@ -1,0 +1,19 @@
+{
+  "schema": "pvca01_1_contrato_candidato_run_cape.v1",
+  "status": "CANDIDATO_RUN_REAL_EXECUTADO_PENDENTE_DECISAO",
+  "run_id": "PVCA011-RUN-CAPE-20261201T010000Z",
+  "run_utc": "2026-12-01T01:00:00Z",
+  "run_valid": false,
+  "source": "Open-Meteo Single Runs API",
+  "model": "ecmwf_ifs025",
+  "requested_coordinates": {
+    "latitude": -21.7874,
+    "longitude": -46.5614
+  },
+  "cell_selection": "land",
+  "municipality": "Andradas",
+  "ibge_code": "3102605",
+  "acquisition_enabled": false,
+  "acquisition_authorized": true,
+  "scientific_homologation_granted": false
+}

@@ -1,0 +1,480 @@
+{
+  "etapa": "MP-01.24.2",
+  "produto": "Matriz de Compatibilidade Pareada",
+  "versao": "consolidada",
+  "gerado_em_utc": "2026-12-01T11:52:00.304103+00:00",
+  "natureza": "Consolidação documental das decisões congeladas",
+  "quantidade_pares": 3,
+  "decisao_global": "NENHUM_PAR_APTO",
+  "comparacao_quantitativa_autorizada": false,
+  "pares": [
+    {
+      "par": "P10/P11",
+      "decisao_parecer": "NAO_APTO",
+      "decisao_congelamento": "NAO_APTO",
+      "decisao_consolidada": "NAO_APTO",
+      "escopo_decisao": "Comparação pareada das janelas atualmente congeladas",
+      "justificativa_original": "As janelas de validade observadas não se sobrepõem: P10 = 02–03/04/2026; P11 = 15–16/04/2026. Coordenadas e identificador de modelo repetidos são declarações dos registros e não provam equivalência de célula, CRS ou cadeia de aquisição.",
+      "sobreposicao_temporal_documentada": "Nenhuma nas janelas documentadas",
+      "sobreposicao_espacial_documentada": "Não demonstrada; igualdade numérica de coordenadas não foi tomada como prova",
+      "metricas_calculadas": false,
+      "casos_componentes": [
+        "P10",
+        "P11"
+      ],
+      "evidencias_dos_casos": {
+        "P10": {
+          "fonte": {
+            "declarada": "Open-Meteo Single Runs API",
+            "comprovada": "Somente indicação em staging; cadeia completa de aquisição não comprovada"
+          },
+          "modelo": {
+            "declarado": "ecmwf_ifs025",
+            "comprovado": "Identificador presente nos registros",
+            "resolucao": "Ausente como metadado verificável"
+          },
+          "espacial": {
+            "latitude_declarada": -21.75,
+            "longitude_declarada": -46.5,
+            "CRS": "Ausente",
+            "celula": "land declarada; identificador/índice da célula ausente",
+            "equivalencia_geografica": "Não comprovada"
+          },
+          "temporal": {
+            "run_datetime": "2026-04-02T00:00:00+00:00",
+            "forecast_datetime": "2026-04-02T00:00:00Z a 2026-04-03T23:00:00Z",
+            "horizonte_horas": "0 a 47, conforme caracterização",
+            "fuso": "UTC/offset explícito nos timestamps; timezone GMT declarado"
+          },
+          "variaveis": "14 variáveis estruturadas; unidades declaradas. Precipitação 47 numéricas e 1 ausente em 48",
+          "fonte_evidencia": "Caracterização V2, staging P10, caso analítico e governança V8"
+        },
+        "P11": {
+          "fonte": {
+            "declarada": "open_meteo_single_runs",
+            "comprovada": "Somente indicação em staging; cadeia completa de aquisição não comprovada"
+          },
+          "modelo": {
+            "declarado": "ecmwf_ifs025",
+            "comprovado": "Identificador presente nos registros",
+            "resolucao": "Ausente como metadado verificável"
+          },
+          "espacial": {
+            "latitude_declarada": -21.75,
+            "longitude_declarada": -46.5,
+            "CRS": "Ausente",
+            "celula": "land declarada; identificador/índice da célula ausente",
+            "equivalencia_geografica": "Não comprovada, inclusive em relação a P10"
+          },
+          "temporal": {
+            "run_datetime": "2026-04-15T00:00:00+00:00",
+            "forecast_datetime": "2026-04-15T00:00:00Z a 2026-04-16T23:00:00Z",
+            "horizonte_horas": "0 a 47, conforme caracterização",
+            "fuso": "UTC/offset explícito nos timestamps; timezone GMT declarado"
+          },
+          "variaveis": "14 variáveis estruturadas; unidades declaradas. Precipitação 47 numéricas e 1 ausente em 48; caso analítico relata CAPE constante em 48 horas Evidência CAPE: staging P11 contém 48/48 registros CAPE iguais a zero; separadamente, o caso analítico selecionado contém 4/4 registros CAPE iguais a zero. A contagem do staging não representa a janela selecionada.",
+          "fonte_evidencia": "Caracterização V2, staging P11, caso analítico e marco de congelamento"
+        }
+      },
+      "avaliacao_individual_dos_impedimentos": "NAO_INFERIDA_ALEM_DAS_EVIDENCIAS_DO_PARECER"
+    },
+    {
+      "par": "P9/P10",
+      "decisao_parecer": "NAO_APTO",
+      "decisao_congelamento": "NAO_APTO",
+      "decisao_consolidada": "NAO_APTO",
+      "escopo_decisao": "Comparação pareada das janelas atualmente congeladas",
+      "justificativa_original": "As janelas de validade observadas não se sobrepõem (outubro/2026 versus abril/2026). As coordenadas armazenadas também diferem. Fonte/modelo declarados não comprovam cadeia de aquisição, CRS, resolução ou equivalência geográfica.",
+      "sobreposicao_temporal_documentada": "Nenhuma nas janelas documentadas",
+      "sobreposicao_espacial_documentada": "Indeterminada; coordenadas declaradas diferem e não há CRS/célula verificáveis",
+      "metricas_calculadas": false,
+      "casos_componentes": [
+        "P9",
+        "P10"
+      ],
+      "evidencias_dos_casos": {
+        "P9": {
+          "fonte": {
+            "declarada": "Open-Meteo Single Runs API",
+            "comprovada": "O envelope local identifica fonte e modelo; cadeia completa de aquisição externa não comprovada"
+          },
+          "modelo": {
+            "declarado": "ecmwf_ifs025",
+            "comprovado": "Identificador presente no envelope",
+            "resolucao": "Ausente como metadado verificável"
+          },
+          "espacial": {
+            "latitude_declarada": -21.7874,
+            "longitude_declarada": -46.5614,
+            "CRS": "Ausente",
+            "celula": "Seleção land declarada; identificador/índice da célula ausente",
+            "equivalencia_geografica": "Não comprovada"
+          },
+          "temporal": {
+            "run_datetime": "2026-10-03T00:00",
+            "forecast_datetime": "2026-10-03T00:00 a 2026-10-04T23:00",
+            "horizonte_horas": "0 a 47, conforme caracterização",
+            "fuso": "GMT declarado nos registros; timestamps do resumo sem offset; governança marca identidade de execução indeterminada"
+          },
+          "variaveis": "14 variáveis estruturadas; unidades declaradas. Precipitação 47 numéricas e 1 ausente em 48",
+          "fonte_evidencia": "Caracterização V2, envelope raw identificado no marco V3, caso analítico e governança V8"
+        },
+        "P10": {
+          "fonte": {
+            "declarada": "Open-Meteo Single Runs API",
+            "comprovada": "Somente indicação em staging; cadeia completa de aquisição não comprovada"
+          },
+          "modelo": {
+            "declarado": "ecmwf_ifs025",
+            "comprovado": "Identificador presente nos registros",
+            "resolucao": "Ausente como metadado verificável"
+          },
+          "espacial": {
+            "latitude_declarada": -21.75,
+            "longitude_declarada": -46.5,
+            "CRS": "Ausente",
+            "celula": "land declarada; identificador/índice da célula ausente",
+            "equivalencia_geografica": "Não comprovada"
+          },
+          "temporal": {
+            "run_datetime": "2026-04-02T00:00:00+00:00",
+            "forecast_datetime": "2026-04-02T00:00:00Z a 2026-04-03T23:00:00Z",
+            "horizonte_horas": "0 a 47, conforme caracterização",
+            "fuso": "UTC/offset explícito nos timestamps; timezone GMT declarado"
+          },
+          "variaveis": "14 variáveis estruturadas; unidades declaradas. Precipitação 47 numéricas e 1 ausente em 48",
+          "fonte_evidencia": "Caracterização V2, staging P10, caso analítico e governança V8"
+        }
+      },
+      "avaliacao_individual_dos_impedimentos": "NAO_INFERIDA_ALEM_DAS_EVIDENCIAS_DO_PARECER"
+    },
+    {
+      "par": "P9/P11",
+      "decisao_parecer": "NAO_APTO",
+      "decisao_congelamento": "NAO_APTO",
+      "decisao_consolidada": "NAO_APTO",
+      "escopo_decisao": "Comparação pareada das janelas atualmente congeladas",
+      "justificativa_original": "As janelas de validade observadas não se sobrepõem (outubro/2026 versus abril/2026). As coordenadas armazenadas diferem. A proveniência e a equivalência geográfica não estão comprovadas.",
+      "sobreposicao_temporal_documentada": "Nenhuma nas janelas documentadas",
+      "sobreposicao_espacial_documentada": "Indeterminada; coordenadas declaradas diferem e não há CRS/célula verificáveis",
+      "metricas_calculadas": false,
+      "casos_componentes": [
+        "P9",
+        "P11"
+      ],
+      "evidencias_dos_casos": {
+        "P9": {
+          "fonte": {
+            "declarada": "Open-Meteo Single Runs API",
+            "comprovada": "O envelope local identifica fonte e modelo; cadeia completa de aquisição externa não comprovada"
+          },
+          "modelo": {
+            "declarado": "ecmwf_ifs025",
+            "comprovado": "Identificador presente no envelope",
+            "resolucao": "Ausente como metadado verificável"
+          },
+          "espacial": {
+            "latitude_declarada": -21.7874,
+            "longitude_declarada": -46.5614,
+            "CRS": "Ausente",
+            "celula": "Seleção land declarada; identificador/índice da célula ausente",
+            "equivalencia_geografica": "Não comprovada"
+          },
+          "temporal": {
+            "run_datetime": "2026-10-03T00:00",
+            "forecast_datetime": "2026-10-03T00:00 a 2026-10-04T23:00",
+            "horizonte_horas": "0 a 47, conforme caracterização",
+            "fuso": "GMT declarado nos registros; timestamps do resumo sem offset; governança marca identidade de execução indeterminada"
+          },
+          "variaveis": "14 variáveis estruturadas; unidades declaradas. Precipitação 47 numéricas e 1 ausente em 48",
+          "fonte_evidencia": "Caracterização V2, envelope raw identificado no marco V3, caso analítico e governança V8"
+        },
+        "P11": {
+          "fonte": {
+            "declarada": "open_meteo_single_runs",
+            "comprovada": "Somente indicação em staging; cadeia completa de aquisição não comprovada"
+          },
+          "modelo": {
+            "declarado": "ecmwf_ifs025",
+            "comprovado": "Identificador presente nos registros",
+            "resolucao": "Ausente como metadado verificável"
+          },
+          "espacial": {
+            "latitude_declarada": -21.75,
+            "longitude_declarada": -46.5,
+            "CRS": "Ausente",
+            "celula": "land declarada; identificador/índice da célula ausente",
+            "equivalencia_geografica": "Não comprovada, inclusive em relação a P10"
+          },
+          "temporal": {
+            "run_datetime": "2026-04-15T00:00:00+00:00",
+            "forecast_datetime": "2026-04-15T00:00:00Z a 2026-04-16T23:00:00Z",
+            "horizonte_horas": "0 a 47, conforme caracterização",
+            "fuso": "UTC/offset explícito nos timestamps; timezone GMT declarado"
+          },
+          "variaveis": "14 variáveis estruturadas; unidades declaradas. Precipitação 47 numéricas e 1 ausente em 48; caso analítico relata CAPE constante em 48 horas Evidência CAPE: staging P11 contém 48/48 registros CAPE iguais a zero; separadamente, o caso analítico selecionado contém 4/4 registros CAPE iguais a zero. A contagem do staging não representa a janela selecionada.",
+          "fonte_evidencia": "Caracterização V2, staging P11, caso analítico e marco de congelamento"
+        }
+      },
+      "avaliacao_individual_dos_impedimentos": "NAO_INFERIDA_ALEM_DAS_EVIDENCIAS_DO_PARECER"
+    }
+  ],
+  "criterios_globais_elegibilidade_v1_1": {
+    "integridade_documental": {
+      "status": "APROVADA",
+      "total_referencias": 18,
+      "coincidentes": 18,
+      "falhas": 0,
+      "detalhes": [
+        {
+          "arquivo": "research_outputs/PVCA-01.1/modo_c/MARCO_MODO_C_V3.json",
+          "hash_esperado": "0fe3c06aa30b8329a5dd175dd91358d29a6e3d6296658420df4367ffce4f2fbb",
+          "hash_calculado": "0fe3c06aa30b8329a5dd175dd91358d29a6e3d6296658420df4367ffce4f2fbb",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/modo_c/resultados/caracterizacao_individual_v2.json",
+          "hash_esperado": "edda2f82a7e999291416e2d858f2adbfa584d3fde6048d5568523f319add1d42",
+          "hash_calculado": "edda2f82a7e999291416e2d858f2adbfa584d3fde6048d5568523f319add1d42",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/marco_congelamento_experimental_p9_p10_p11_v1.json",
+          "hash_esperado": "3629d3f92703581234da125fb88f64d0a175e93ef5d127afdff73d723f9666f6",
+          "hash_calculado": "3629d3f92703581234da125fb88f64d0a175e93ef5d127afdff73d723f9666f6",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/conciliacao_governanca_v8.json",
+          "hash_esperado": "80f3c8a1304e6065298ec09463a4fc602465804f7aa536a88ba35ead946b4e75",
+          "hash_calculado": "80f3c8a1304e6065298ec09463a4fc602465804f7aa536a88ba35ead946b4e75",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/conciliacao_governanca_v8.sha256",
+          "hash_esperado": "b42c2a05b2c4e4bc93862a8c066e6cfe12c9ecb449583d14c45679ad911031b2",
+          "hash_calculado": "b42c2a05b2c4e4bc93862a8c066e6cfe12c9ecb449583d14c45679ad911031b2",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "hash_esperado": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6",
+          "hash_calculado": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "hash_esperado": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc",
+          "hash_calculado": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "hash_esperado": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4",
+          "hash_calculado": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/caso_analitico_p9.json",
+          "hash_esperado": "d2e480097b8de65ac59b816ba114dbca9c06db4675d54f21a6588cdd89048a87",
+          "hash_calculado": "d2e480097b8de65ac59b816ba114dbca9c06db4675d54f21a6588cdd89048a87",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/P10/caso_analitico_p10.json",
+          "hash_esperado": "fe625cbac284357a51ebf2142f0fe478d66e927ef41dd365178dc626f300acdb",
+          "hash_calculado": "fe625cbac284357a51ebf2142f0fe478d66e927ef41dd365178dc626f300acdb",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/P11/caso_analitico_p11.json",
+          "hash_esperado": "5eadb557a826d119299c68497c1ee486e4e896bf99ff7118ae7826532d3ff8c7",
+          "hash_calculado": "5eadb557a826d119299c68497c1ee486e4e896bf99ff7118ae7826532d3ff8c7",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/PARECER_ELEGIBILIDADE_P9_P10_P11_V1.json",
+          "hash_esperado": "65cf000bcbecc153fd5b928218ce46092a3c7af78204ef5fe7643e908d8252f1",
+          "hash_calculado": "65cf000bcbecc153fd5b928218ce46092a3c7af78204ef5fe7643e908d8252f1",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/PARECER_ELEGIBILIDADE_P9_P10_P11_V2.json",
+          "hash_esperado": "5a2c0535fa2e3a773bbb5ff02bdad4099851d82c8820c2148fd5253770409cf0",
+          "hash_calculado": "5a2c0535fa2e3a773bbb5ff02bdad4099851d82c8820c2148fd5253770409cf0",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/modo_c/caracterizar.py",
+          "hash_esperado": "eb66fb388629156aaf4fcd89f7ecf6b9f951d7d4da28d977f8d6e8e0c60c00b7",
+          "hash_calculado": "eb66fb388629156aaf4fcd89f7ecf6b9f951d7d4da28d977f8d6e8e0c60c00b7",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/modo_c/test_caracterizar.py",
+          "hash_esperado": "e95ad1190e97833b3e655f8bb1250c08080d136e458f01a1755891719c1a2de6",
+          "hash_calculado": "e95ad1190e97833b3e655f8bb1250c08080d136e458f01a1755891719c1a2de6",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/modo_c/resultados/matriz_qualidade_individual_v3.json",
+          "hash_esperado": "25e723b056d0c41c793271c123b80effffdb620fe6c650dcf0847b8d7e75f4a8",
+          "hash_calculado": "25e723b056d0c41c793271c123b80effffdb620fe6c650dcf0847b8d7e75f4a8",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/modo_c/resultados/caracterizacao_individual_v1.json",
+          "hash_esperado": "f5dd1014996e992ce4cb062bd6b4dfa51538bf224d616505776df662615b1b02",
+          "hash_calculado": "f5dd1014996e992ce4cb062bd6b4dfa51538bf224d616505776df662615b1b02",
+          "status": "CONFERE"
+        },
+        {
+          "arquivo": "research_outputs/PVCA-01.1/modo_c/research_outputs/PVCA-01.1/modo_c/resultados/caracterizacao_individual_v1.json",
+          "hash_esperado": "d4077575d7a32b8360cbb6809acb00e4253801c3e8804f1df22226a5c17d7e71",
+          "hash_calculado": "d4077575d7a32b8360cbb6809acb00e4253801c3e8804f1df22226a5c17d7e71",
+          "status": "CONFERE"
+        }
+      ]
+    },
+    "proveniencia": {
+      "status": "INDETERMINADA",
+      "evidencias": [
+        {
+          "caso": "P9",
+          "proveniencia_declarada": "INDETERMINADA"
+        },
+        {
+          "caso": "P10",
+          "proveniencia_declarada": "INDETERMINADA"
+        },
+        {
+          "caso": "P11",
+          "proveniencia_declarada": "INDETERMINADA"
+        }
+      ],
+      "limitacao": "A cadeia completa de aquisição não foi demonstrada."
+    },
+    "identidade_espacial": {
+      "status": "METADADOS_PARCIAIS",
+      "evidencias": {
+        "crs": [
+          {
+            "documento": "parecer",
+            "campo": "CRS",
+            "caminho": "$.evidencias_por_caso.P9.espacial.CRS",
+            "valor": "Ausente"
+          },
+          {
+            "documento": "parecer",
+            "campo": "CRS",
+            "caminho": "$.evidencias_por_caso.P10.espacial.CRS",
+            "valor": "Ausente"
+          },
+          {
+            "documento": "parecer",
+            "campo": "CRS",
+            "caminho": "$.evidencias_por_caso.P11.espacial.CRS",
+            "valor": "Ausente"
+          }
+        ],
+        "resolucao": [],
+        "identidade_celula": [],
+        "coordenadas": []
+      },
+      "dimensoes_sem_evidencia": [
+        "resolucao",
+        "identidade_celula",
+        "coordenadas"
+      ],
+      "equivalencia_geografica": "NAO_COMPROVADA",
+      "limitacao": "Localizar metadados não demonstra que as células representam a mesma área geográfica."
+    },
+    "compatibilidade_temporal": {
+      "status": "INCONCLUSIVA",
+      "evidencias": [
+        {
+          "caso": "P9",
+          "inicio_original": "2026-10-03T00:00:00",
+          "fim_original": "2026-10-04T23:00:00",
+          "fuso_declarado": "SEM_OFFSET",
+          "inicio_utc": null,
+          "fim_utc": null
+        },
+        {
+          "caso": "P10",
+          "inicio_original": "2026-04-02T00:00:00+00:00",
+          "fim_original": "2026-04-03T23:00:00+00:00",
+          "fuso_declarado": "OFFSET_DECLARADO",
+          "inicio_utc": "2026-04-02T00:00:00+00:00",
+          "fim_utc": "2026-04-03T23:00:00+00:00"
+        },
+        {
+          "caso": "P11",
+          "inicio_original": "2026-04-15T00:00:00+00:00",
+          "fim_original": "2026-04-16T23:00:00+00:00",
+          "fuso_declarado": "OFFSET_DECLARADO",
+          "inicio_utc": "2026-04-15T00:00:00+00:00",
+          "fim_utc": "2026-04-16T23:00:00+00:00"
+        }
+      ],
+      "intersecoes": [],
+      "limitacao": "Não foi possível calcular a interseção de todos os casos. Data/fuso não comprovados em: P9"
+    },
+    "compatibilidade_variaveis": {
+      "status": "PARCIAL",
+      "evidencias": [
+        {
+          "caso": "P9",
+          "variavel": "precipitation",
+          "registros": 48,
+          "numericos": 47,
+          "ausentes": 1,
+          "unidade": "mm"
+        },
+        {
+          "caso": "P10",
+          "variavel": "precipitation",
+          "registros": 48,
+          "numericos": 47,
+          "ausentes": 1,
+          "unidade": "mm"
+        },
+        {
+          "caso": "P11",
+          "variavel": "precipitation",
+          "registros": 48,
+          "numericos": 47,
+          "ausentes": 1,
+          "unidade": "mm"
+        }
+      ],
+      "limitacao": "Existem ausências que exigem tratamento explícito antes de qualquer comparação."
+    }
+  },
+  "fontes_e_hashes": [
+    {
+      "identificador": "parecer",
+      "caminho": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/PARECER_ELEGIBILIDADE_P9_P10_P11_V2.json",
+      "sha256": "5a2c0535fa2e3a773bbb5ff02bdad4099851d82c8820c2148fd5253770409cf0"
+    },
+    {
+      "identificador": "congelamento",
+      "caminho": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/MARCO_CONGELAMENTO_PARECER_V2.json",
+      "sha256": "641db04a7c802829bea5e08b7af3a80acac985008ef6d60fd543c390ba4a2db5"
+    },
+    {
+      "identificador": "elegibilidade_v1_1",
+      "caminho": "research_outputs/MP-01.24.1/resultado_elegibilidade_v1_1.json",
+      "sha256": "7d00844bcbd827c028db614b6c1ade217dc8b2144c13c8b91246ef35d7805df6"
+    }
+  ],
+  "governanca": {
+    "parecer_original": "FONTE_DAS_DECISOES_PAREADAS",
+    "marco_congelamento": "REFERENCIA_DE_GOVERNANCA",
+    "resultado_v1_1": "EVIDENCIA_COMPLEMENTAR_DE_ELEGIBILIDADE",
+    "decisoes_preservadas_sem_reclassificacao": true,
+    "evidencias_globais_nao_projetadas_como_individuais": true,
+    "nenhuma_metricas_calculada_ou_recalculada": true,
+    "nenhuma_autorizacao_de_comparacao_concedida": true
+  }
+}

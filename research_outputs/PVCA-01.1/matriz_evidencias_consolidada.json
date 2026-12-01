@@ -1,0 +1,100 @@
+{
+  "schema": "pvca01_1_matriz_evidencias.v1",
+  "projeto": "AgroClima Cafe",
+  "ciclo": "PVCA-01.1",
+  "natureza": "Consolidacao documental",
+  "gates": {
+    "P7": {
+      "resultado_historico": "VALIDADO",
+      "relatorio": {
+        "arquivo": "reports/g74_p0/p7_contract_validation_20261007T125629Z.json",
+        "classificacao": "P7_CONTRATO_VALIDADO",
+        "presente": true,
+        "sha256": "65E74DA19C2B23C2616F318C4D9C04022F6DEC396D2847CD62F795F62AAD073C"
+      },
+      "artefatos_associados": "NAO_VERIFICADOS"
+    },
+    "P8": {
+      "resultado_historico": "VALIDADO",
+      "relatorio": {
+        "arquivo": "reports/g74_p0/p8_controlled_integration_20261007T130339Z.json",
+        "classificacao": "P8_INTEGRACAO_CONTROLADA_VALIDADA",
+        "presente": true,
+        "sha256": "AEDE6E4AF625F5E228E8DCBA8D8EF638B821F06FC2BA4C733A00D24F4E9FA775"
+      },
+      "staging_referenciado_ausente": 3,
+      "raw_hres_referenciado_ausente": 3,
+      "raw_ifs025": "NAO_VERIFICADO",
+      "cadeia_original": "INCOMPLETA"
+    },
+    "P9": {
+      "resultado_historico": "VALIDADO",
+      "relatorio": {
+        "arquivo": "reports/g74_p0/p9_regression_validation_20261015T172719Z.json",
+        "classificacao": "P9_REGRESSAO_CONTROLADA_VALIDADA",
+        "presente": true,
+        "sha256": "9D456DF06F9CBD011545423D6B0CF46B54A5BC6700D9770FEC31FAA618597E16"
+      },
+      "transcricao_correcao": {
+        "arquivo": "reports/g74_p0/P9_CORRECAO_GATE_20261015_142713.txt",
+        "classificacao": "TRANSCRICAO_CORRECAO_GATE",
+        "presente": true,
+        "sha256": "667F9797CBE1651865B88B61C3CCD1FD87FC7389607B5BAEB7E7959F545A920C"
+      },
+      "artefatos": [
+        {
+          "arquivo": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "sha256": "37E6B90DEB0AF4FF3CCD1DAB07910931516EC0FE740E78DD793D77BF4652AAB4",
+          "integridade": "CONFIRMADA"
+        },
+        {
+          "arquivo": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "sha256": "5C527DCCA4916A9AA73E16DB8922E7B355C9C699CF3C5F008EE97B7915AA81C7",
+          "integridade": "CONFIRMADA"
+        },
+        {
+          "arquivo": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "sha256": "4B245DDF0C223DE2B2DE6077605B94A675C3CD83078FDD1A6C1DC68C84DD87A6",
+          "integridade": "CONFIRMADA"
+        },
+        {
+          "arquivo": "raw/g74_p0/p9_ecmwf_ifs_20260402T0000_20261015T172717Z.json",
+          "sha256": "6D02F86B8093472D29FED978B1E25888A8C5E09DC56A91455BF2BC134DFC7054",
+          "integridade": "CONFIRMADA"
+        },
+        {
+          "arquivo": "raw/g74_p0/p9_ecmwf_ifs_20260415T0000_20261015T172718Z.json",
+          "sha256": "BF830A9439CCE988950FDAD04CD99976AC5595F031021E8583E696B0A7984C24",
+          "integridade": "CONFIRMADA"
+        },
+        {
+          "arquivo": "raw/g74_p0/p9_ecmwf_ifs_20261003T0000_20261015T172719Z.json",
+          "sha256": "3F6519D3A61CD2AAF36D3C6509A5EE4245D3E6FE7C20BC10A3E2D4B9F8DC9F8D",
+          "integridade": "CONFIRMADA"
+        },
+        {
+          "arquivo": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "sha256": "554D6E40954BB684B368319B1C55D50ABA4CA753788AF32D2EEF4FCC1BA2A314",
+          "integridade": "CONFIRMADA"
+        },
+        {
+          "arquivo": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "sha256": "AA1BE4DFD2C4BBD8B61C0FA6CE9D15F64F3EB6440423276A0B604802FF70D285",
+          "integridade": "CONFIRMADA"
+        },
+        {
+          "arquivo": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "sha256": "D06871B6E3221BC993ADED15F340FFE9CF5A35552326D7B5408B3B05FCD1B068",
+          "integridade": "CONFIRMADA"
+        }
+      ],
+      "total_artefatos": 9
+    }
+  },
+  "governanca": {
+    "homologacao_cientifica": false,
+    "autorizacao_operacional": false,
+    "reexecucao_de_gates": false,
+    "alteracao_de_codigo_protegido": false
+  }
+}

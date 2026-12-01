@@ -1,0 +1,141 @@
+{
+  "schema": "pvca01_1_staging_resultado.v1",
+  "resultado": "APROVADO",
+  "total_registros": 672,
+  "total_variaveis": 14,
+  "total_erros": 0,
+  "variaveis": {
+    "cape": {
+      "contagem": {
+        "NUMERIC": 48
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "J/kg"
+      ]
+    },
+    "dew_point_2m": {
+      "contagem": {
+        "NUMERIC": 48
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "°C"
+      ]
+    },
+    "geopotential_height_500hPa": {
+      "contagem": {
+        "NUMERIC": 48
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "m"
+      ]
+    },
+    "geopotential_height_850hPa": {
+      "contagem": {
+        "NUMERIC": 48
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "m"
+      ]
+    },
+    "precipitation": {
+      "contagem": {
+        "MISSING": 1,
+        "NUMERIC": 47
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "mm"
+      ]
+    },
+    "pressure_msl": {
+      "contagem": {
+        "NUMERIC": 48
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "hPa"
+      ]
+    },
+    "relative_humidity_2m": {
+      "contagem": {
+        "NUMERIC": 48
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "%"
+      ]
+    },
+    "relative_humidity_850hPa": {
+      "contagem": {
+        "NUMERIC": 48
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "%"
+      ]
+    },
+    "surface_pressure": {
+      "contagem": {
+        "NUMERIC": 48
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "hPa"
+      ]
+    },
+    "temperature_2m": {
+      "contagem": {
+        "NUMERIC": 48
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "°C"
+      ]
+    },
+    "temperature_500hPa": {
+      "contagem": {
+        "NUMERIC": 48
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "°C"
+      ]
+    },
+    "temperature_850hPa": {
+      "contagem": {
+        "NUMERIC": 48
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "°C"
+      ]
+    },
+    "wind_direction_10m": {
+      "contagem": {
+        "NUMERIC": 48
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "°"
+      ]
+    },
+    "wind_speed_10m": {
+      "contagem": {
+        "NUMERIC": 48
+      },
+      "horarios_distintos": 48,
+      "unidades": [
+        "km/h"
+      ]
+    }
+  },
+  "erros": [],
+  "homologacao_cientifica": false,
+  "autorizacao_operacional": false,
+  "arquivo_origem": "raw\\g74_p0\\canonical_staging\\regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+  "sha256_origem": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+}

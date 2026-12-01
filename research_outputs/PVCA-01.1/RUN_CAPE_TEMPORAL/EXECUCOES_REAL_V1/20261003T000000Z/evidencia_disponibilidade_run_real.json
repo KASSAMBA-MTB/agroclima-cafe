@@ -1,0 +1,21 @@
+{
+  "schema": "pvca01_1_cape_run_availability.v1",
+  "run_id": "PVCA011-RUN-CAPE-20261003T000000Z",
+  "source": "Open-Meteo Single Runs API",
+  "model": "ecmwf_ifs025",
+  "requested_coordinates": {
+    "latitude": -21.7874,
+    "longitude": -46.5614
+  },
+  "cell_selection": {
+    "method": "land"
+  },
+  "available": true,
+  "checked_at_utc": "2026-12-01T01:04:41Z",
+  "artifact": {
+    "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/open_meteo_original_response.json",
+    "sha256": "24c9d18193dda53bffad6506908ab1d266984e34180f5852fc77ddd4e35fe3fd"
+  },
+  "municipality": "Andradas",
+  "ibge_code": "3102605"
+}

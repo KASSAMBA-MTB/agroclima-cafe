@@ -1,0 +1,514 @@
+{
+  "arquivos_criados_ou_alterados": [
+    {
+      "acao": "alterado",
+      "arquivo": "tools/pvca01_1_conciliacao_governanca.py",
+      "detalhe": "comparador de metadados com estados de evid?ncia e reconcilia??o dos RAWs P10/P11 aos stagings"
+    },
+    {
+      "acao": "alterado",
+      "arquivo": "tools/test_pvca01_1_conciliacao_governanca.py",
+      "detalhe": "casos ausente/divergente/comprovado e valida??o dos RAWs reais"
+    },
+    {
+      "acao": "criado",
+      "arquivo": "research_outputs/PVCA-01.1/RELATORIO_EVIDENCIAS_PRIMARIAS_P10_P11_20261128_190411.json",
+      "detalhe": "relat?rio versionado deste ciclo"
+    }
+  ],
+  "artefatos_primarios_e_origem": {
+    "P10": {
+      "conteudo_raw_versus_staging": {
+        "chaves_duplicadas_staging": 0,
+        "correspondencias_exatas": 672,
+        "divergencias_amostra": [],
+        "normalizacao_temporal": "UTC usando fuso 'GMT' declarado no RAW",
+        "registros_raw": 672,
+        "registros_staging": 672,
+        "status": "EQUIVALENCIA_COMPROVADA"
+      },
+      "raw": {
+        "arquivo": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+        "endpoint": "https://single-runs-api.open-meteo.com/v1/forecast",
+        "erro": null,
+        "http_status": 200,
+        "parametros": {
+          "cell_selection": "land",
+          "forecast_days": "2",
+          "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,wind_speed_10m,wind_direction_10m,pressure_msl,surface_pressure,cape,temperature_850hPa,relative_humidity_850hPa,geopotential_height_850hPa,temperature_500hPa,geopotential_height_500hPa",
+          "latitude": "-21.7874",
+          "longitude": "-46.5614",
+          "models": "ecmwf_ifs025",
+          "run": "2026-04-02T00:00",
+          "timezone": "GMT"
+        },
+        "resposta": {
+          "elevation": 1208.0,
+          "latitude": -21.75,
+          "longitude": -46.5,
+          "timezone": "GMT",
+          "timezone_abbreviation": "GMT",
+          "utc_offset_seconds": 0
+        },
+        "run": "2026-04-02T00:00",
+        "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314",
+        "source_declarada": null,
+        "unidades": {
+          "cape": "J/kg",
+          "dew_point_2m": "°C",
+          "geopotential_height_500hPa": "m",
+          "geopotential_height_850hPa": "m",
+          "precipitation": "mm",
+          "pressure_msl": "hPa",
+          "relative_humidity_2m": "%",
+          "relative_humidity_850hPa": "%",
+          "surface_pressure": "hPa",
+          "temperature_2m": "°C",
+          "temperature_500hPa": "°C",
+          "temperature_850hPa": "°C",
+          "time": "iso8601",
+          "wind_direction_10m": "°",
+          "wind_speed_10m": "km/h"
+        },
+        "validade_utc": [
+          "2026-04-02T00:00:00+00:00",
+          "2026-04-02T01:00:00+00:00",
+          "2026-04-02T02:00:00+00:00",
+          "2026-04-02T03:00:00+00:00",
+          "2026-04-02T04:00:00+00:00",
+          "2026-04-02T05:00:00+00:00",
+          "2026-04-02T06:00:00+00:00",
+          "2026-04-02T07:00:00+00:00",
+          "2026-04-02T08:00:00+00:00",
+          "2026-04-02T09:00:00+00:00",
+          "2026-04-02T10:00:00+00:00",
+          "2026-04-02T11:00:00+00:00",
+          "2026-04-02T12:00:00+00:00",
+          "2026-04-02T13:00:00+00:00",
+          "2026-04-02T14:00:00+00:00",
+          "2026-04-02T15:00:00+00:00",
+          "2026-04-02T16:00:00+00:00",
+          "2026-04-02T17:00:00+00:00",
+          "2026-04-02T18:00:00+00:00",
+          "2026-04-02T19:00:00+00:00",
+          "2026-04-02T20:00:00+00:00",
+          "2026-04-02T21:00:00+00:00",
+          "2026-04-02T22:00:00+00:00",
+          "2026-04-02T23:00:00+00:00",
+          "2026-04-03T00:00:00+00:00",
+          "2026-04-03T01:00:00+00:00",
+          "2026-04-03T02:00:00+00:00",
+          "2026-04-03T03:00:00+00:00",
+          "2026-04-03T04:00:00+00:00",
+          "2026-04-03T05:00:00+00:00",
+          "2026-04-03T06:00:00+00:00",
+          "2026-04-03T07:00:00+00:00",
+          "2026-04-03T08:00:00+00:00",
+          "2026-04-03T09:00:00+00:00",
+          "2026-04-03T10:00:00+00:00",
+          "2026-04-03T11:00:00+00:00",
+          "2026-04-03T12:00:00+00:00",
+          "2026-04-03T13:00:00+00:00",
+          "2026-04-03T14:00:00+00:00",
+          "2026-04-03T15:00:00+00:00",
+          "2026-04-03T16:00:00+00:00",
+          "2026-04-03T17:00:00+00:00",
+          "2026-04-03T18:00:00+00:00",
+          "2026-04-03T19:00:00+00:00",
+          "2026-04-03T20:00:00+00:00",
+          "2026-04-03T21:00:00+00:00",
+          "2026-04-03T22:00:00+00:00",
+          "2026-04-03T23:00:00+00:00"
+        ],
+        "variaveis": [
+          "cape",
+          "dew_point_2m",
+          "geopotential_height_500hPa",
+          "geopotential_height_850hPa",
+          "precipitation",
+          "pressure_msl",
+          "relative_humidity_2m",
+          "relative_humidity_850hPa",
+          "surface_pressure",
+          "temperature_2m",
+          "temperature_500hPa",
+          "temperature_850hPa",
+          "wind_direction_10m",
+          "wind_speed_10m"
+        ]
+      },
+      "staging": {
+        "arquivo": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+        "modelos_declarados": [
+          "ecmwf_ifs025"
+        ],
+        "origens_declaradas": [
+          "Open-Meteo Single Runs API"
+        ],
+        "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+      },
+      "status": "EVIDENCIA_PRIMARIA_CONFERIDA"
+    },
+    "P11": {
+      "conteudo_raw_versus_staging": {
+        "chaves_duplicadas_staging": 0,
+        "correspondencias_exatas": 672,
+        "divergencias_amostra": [],
+        "normalizacao_temporal": "UTC usando fuso 'GMT' declarado no RAW",
+        "registros_raw": 672,
+        "registros_staging": 672,
+        "status": "EQUIVALENCIA_COMPROVADA"
+      },
+      "raw": {
+        "arquivo": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+        "endpoint": "https://single-runs-api.open-meteo.com/v1/forecast",
+        "erro": null,
+        "http_status": 200,
+        "parametros": {
+          "cell_selection": "land",
+          "forecast_days": "2",
+          "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,wind_speed_10m,wind_direction_10m,pressure_msl,surface_pressure,cape,temperature_850hPa,relative_humidity_850hPa,geopotential_height_850hPa,temperature_500hPa,geopotential_height_500hPa",
+          "latitude": "-21.7874",
+          "longitude": "-46.5614",
+          "models": "ecmwf_ifs025",
+          "run": "2026-04-15T00:00",
+          "timezone": "GMT"
+        },
+        "resposta": {
+          "elevation": 1208.0,
+          "latitude": -21.75,
+          "longitude": -46.5,
+          "timezone": "GMT",
+          "timezone_abbreviation": "GMT",
+          "utc_offset_seconds": 0
+        },
+        "run": "2026-04-15T00:00",
+        "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285",
+        "source_declarada": null,
+        "unidades": {
+          "cape": "J/kg",
+          "dew_point_2m": "°C",
+          "geopotential_height_500hPa": "m",
+          "geopotential_height_850hPa": "m",
+          "precipitation": "mm",
+          "pressure_msl": "hPa",
+          "relative_humidity_2m": "%",
+          "relative_humidity_850hPa": "%",
+          "surface_pressure": "hPa",
+          "temperature_2m": "°C",
+          "temperature_500hPa": "°C",
+          "temperature_850hPa": "°C",
+          "time": "iso8601",
+          "wind_direction_10m": "°",
+          "wind_speed_10m": "km/h"
+        },
+        "validade_utc": [
+          "2026-04-15T00:00:00+00:00",
+          "2026-04-15T01:00:00+00:00",
+          "2026-04-15T02:00:00+00:00",
+          "2026-04-15T03:00:00+00:00",
+          "2026-04-15T04:00:00+00:00",
+          "2026-04-15T05:00:00+00:00",
+          "2026-04-15T06:00:00+00:00",
+          "2026-04-15T07:00:00+00:00",
+          "2026-04-15T08:00:00+00:00",
+          "2026-04-15T09:00:00+00:00",
+          "2026-04-15T10:00:00+00:00",
+          "2026-04-15T11:00:00+00:00",
+          "2026-04-15T12:00:00+00:00",
+          "2026-04-15T13:00:00+00:00",
+          "2026-04-15T14:00:00+00:00",
+          "2026-04-15T15:00:00+00:00",
+          "2026-04-15T16:00:00+00:00",
+          "2026-04-15T17:00:00+00:00",
+          "2026-04-15T18:00:00+00:00",
+          "2026-04-15T19:00:00+00:00",
+          "2026-04-15T20:00:00+00:00",
+          "2026-04-15T21:00:00+00:00",
+          "2026-04-15T22:00:00+00:00",
+          "2026-04-15T23:00:00+00:00",
+          "2026-04-16T00:00:00+00:00",
+          "2026-04-16T01:00:00+00:00",
+          "2026-04-16T02:00:00+00:00",
+          "2026-04-16T03:00:00+00:00",
+          "2026-04-16T04:00:00+00:00",
+          "2026-04-16T05:00:00+00:00",
+          "2026-04-16T06:00:00+00:00",
+          "2026-04-16T07:00:00+00:00",
+          "2026-04-16T08:00:00+00:00",
+          "2026-04-16T09:00:00+00:00",
+          "2026-04-16T10:00:00+00:00",
+          "2026-04-16T11:00:00+00:00",
+          "2026-04-16T12:00:00+00:00",
+          "2026-04-16T13:00:00+00:00",
+          "2026-04-16T14:00:00+00:00",
+          "2026-04-16T15:00:00+00:00",
+          "2026-04-16T16:00:00+00:00",
+          "2026-04-16T17:00:00+00:00",
+          "2026-04-16T18:00:00+00:00",
+          "2026-04-16T19:00:00+00:00",
+          "2026-04-16T20:00:00+00:00",
+          "2026-04-16T21:00:00+00:00",
+          "2026-04-16T22:00:00+00:00",
+          "2026-04-16T23:00:00+00:00"
+        ],
+        "variaveis": [
+          "cape",
+          "dew_point_2m",
+          "geopotential_height_500hPa",
+          "geopotential_height_850hPa",
+          "precipitation",
+          "pressure_msl",
+          "relative_humidity_2m",
+          "relative_humidity_850hPa",
+          "surface_pressure",
+          "temperature_2m",
+          "temperature_500hPa",
+          "temperature_850hPa",
+          "wind_direction_10m",
+          "wind_speed_10m"
+        ]
+      },
+      "staging": {
+        "arquivo": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+        "modelos_declarados": [
+          "ecmwf_ifs025"
+        ],
+        "origens_declaradas": [
+          "open_meteo_single_runs"
+        ],
+        "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+      },
+      "status": "EVIDENCIA_PRIMARIA_CONFERIDA"
+    },
+    "codigo_e_contratos_inspecionados": [
+      {
+        "arquivo": "tools/pvca01_1_gerar_p10.py",
+        "sha256": "79cee8edafcaadbfbebddb27bb4a715ea1ec119bf6bad65d8e70990c7a0339ce"
+      },
+      {
+        "arquivo": "clima/single_runs.py",
+        "sha256": "ba1c969ccd56a0e6a06cc24514869fabd39b4d09aafe0c16e4a9f8f937503085"
+      },
+      {
+        "arquivo": "clima/single_runs_acquisition.py",
+        "sha256": "48deba962417330e4cb99e7cec00d5555d517ccc780921d82f6dd096c1869300"
+      },
+      {
+        "arquivo": "clima/views.py",
+        "sha256": "134e25ce1174951d2c1b7265246122eef665cc02f192b02d0663f715eccdbafe"
+      },
+      {
+        "arquivo": "clima/services/single_run_forecast_query_service.py",
+        "sha256": "f5c2cb27e2bc61bffc6fac78aa1a722bed5850de8d491e410bbd483529218998"
+      }
+    ],
+    "notas": [
+      "P10 generator registra source/model/run/lat/lon/cell_selection e chama a view operacional; a view encaminha para SingleRunForecastQueryService, que l? o run persistido. Nenhuma consulta ao banco foi executada neste ciclo.",
+      "P11 n?o possui gerador local recuperado entre os artefatos examinados. O RAW de 15/04 compartilha endpoint e par?metros de perfil com o staging, e os 672 pares de valor/unidade/status/validade conferem exatamente ap?s normaliza??o UTC pelo GMT declarado.",
+      "O RAW de 02/04 e o RAW de 15/04 registram HTTP 200 e par?metros expl?citos; n?o foi consultada documenta??o p?blica nem API durante este ciclo."
+    ]
+  },
+  "branch": "fix/hail-municipal-last-result-isolation",
+  "conclusao_por_par": {
+    "P10/P11": {
+      "conclusao": "INELEGIVEL_NAS_JANELAS_REGISTRADAS; a aus?ncia de sobreposi??o n?o prova incompatibilidade permanente dos modelos.",
+      "decisao_reconciliador": "INDETERMINADO",
+      "lacunas": {
+        "identidade_fisica_da_grade": "AUSENCIA_DE_EVIDENCIA",
+        "janela_temporal_comum": "INCOMPATIBILIDADE_COMPROVADA"
+      },
+      "provas_parciais": {
+        "localizacao_reportada": "EQUIVALENCIA_COMPROVADA",
+        "proveniencia": "EQUIVALENCIA_COMPROVADA"
+      }
+    },
+    "P9/P10": {
+      "conclusao": "ineleg?vel para compara??o nas janelas avaliadas; n?o afirma incompatibilidade f?sica permanente entre modelos",
+      "decisao_reconciliador": "INCOMPATIVEL",
+      "escopo": "janelas registradas sem validade comum"
+    },
+    "P9/P11": {
+      "conclusao": "ineleg?vel para compara??o nas janelas avaliadas; n?o afirma incompatibilidade f?sica permanente entre modelos",
+      "decisao_reconciliador": "INCOMPATIVEL",
+      "escopo": "janelas registradas sem validade comum"
+    }
+  },
+  "estado_final": {
+    "P10_P11": "INELEGIVEL_NAS_JANELAS_REGISTRADAS",
+    "autorizacao_operacional": false,
+    "elegibilidade": "NENHUM_PAR_APTO",
+    "homologacao": false,
+    "metricas_comparativas": "NAO_CALCULADAS",
+    "requisitos": {
+      "desenho_cientifico": {
+        "estado": "PENDENTE",
+        "justificativa": "Evidência de atendimento ainda não associada"
+      },
+      "espacialidade": {
+        "estado": "BLOQUEADO",
+        "justificativa": "Dependência obrigatória não satisfeita"
+      },
+      "proveniencia": {
+        "estado": "BLOQUEADO",
+        "justificativa": "Dependência obrigatória não satisfeita"
+      },
+      "reavaliacao": {
+        "estado": "BLOQUEADO",
+        "justificativa": "Dependência obrigatória não satisfeita"
+      },
+      "temporalidade": {
+        "estado": "BLOQUEADO",
+        "justificativa": "Dependência obrigatória não satisfeita"
+      },
+      "variaveis_unidades_ausencias": {
+        "estado": "BLOQUEADO",
+        "justificativa": "Dependência obrigatória não satisfeita"
+      }
+    }
+  },
+  "evidencia_por_dimensao_P10_P11": {
+    "escopo_cientifico": "Equival?ncia de conte?do dos artefatos e de localiza??o reportada pela API est? comprovada para as duas execu??es; n?o equivale ? comprova??o de identidade f?sica da grade nem habilita compara??o entre janelas disjuntas.",
+    "espacialidade": {
+      "conclusao": "LOCALIZACAO_REPORTADA_EQUIVALENTE; IDENTIDADE_DA_GRADE_NAO_COMPROVADA",
+      "identidade_fisica_da_grade": {
+        "campos_ausentes": [
+          "crs",
+          "resolucao_da_grade",
+          "identificador_da_celula",
+          "metodo_de_selecao_da_celula"
+        ],
+        "coordenadas_elevacao_e_cell_selection_equivalentes_na_resposta": "EQUIVALENCIA_COMPROVADA",
+        "status": "AUSENCIA_DE_EVIDENCIA"
+      },
+      "localizacao_reportada_pela_api": {
+        "campos_ausentes": [],
+        "campos_divergentes": [],
+        "status": "EQUIVALENCIA_COMPROVADA",
+        "vinculo_primario": true
+      }
+    },
+    "proveniencia": {
+      "campos_ausentes": [],
+      "campos_divergentes": [],
+      "conteudo_das_respostas_vinculado_aos_stagings_por_comparacao_exata": true,
+      "datas_de_execucao_distintas_sao_esperadas": true,
+      "run_P10": "2026-04-02T00:00",
+      "run_P11": "2026-04-15T00:00",
+      "status": "EQUIVALENCIA_COMPROVADA",
+      "vinculo_primario": true
+    },
+    "temporalidade": {
+      "escopo_da_conclusao": "somente as janelas registradas; não implica incompatibilidade física permanente entre modelos",
+      "instantes_validos_comuns": [],
+      "janela_P10_utc": [
+        "2026-04-02T00:00:00+00:00",
+        "2026-04-03T23:00:00+00:00"
+      ],
+      "janela_P11_utc": [
+        "2026-04-15T00:00:00+00:00",
+        "2026-04-16T23:00:00+00:00"
+      ],
+      "status": "INCOMPATIBILIDADE_COMPROVADA"
+    }
+  },
+  "gerado_em": "2026-11-28T19:04:11.867910-03:00",
+  "head": "4f3a77ae2c8585a454ed6f72f4322c8fb9fc2125",
+  "integridade_documental": {
+    "artefatos_historicos_modificados": false,
+    "banco_de_dados_acessado": false,
+    "documentos_congelados_modificados": false,
+    "hashes_verificados": [
+      {
+        "arquivo": "research_outputs/PVCA-01.1/RELATORIO_CONTINUIDADE_EVIDENCIAS_20261128_175828.json",
+        "sha256_esperado": "2c40809c58e8f1d0e8efc65a4486629ac0c3056ce5cfda43c08e9680a4e0b5d6",
+        "sha256_observado": "2c40809c58e8f1d0e8efc65a4486629ac0c3056ce5cfda43c08e9680a4e0b5d6",
+        "status": "CONFERE"
+      },
+      {
+        "arquivo": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/PARECER_CONSOLIDADO_ELEGIBILIDADE_V1_20261128_172107.json",
+        "sha256_esperado": "8a0643d55d0e8cf9881c3c5edc0d7c1b23c06efea8bf604b405337eeb549bb72",
+        "sha256_observado": "8a0643d55d0e8cf9881c3c5edc0d7c1b23c06efea8bf604b405337eeb549bb72",
+        "status": "CONFERE"
+      },
+      {
+        "arquivo": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/MARCO_ENCERRAMENTO_SANEAMENTO_V1_20261128_172014.json",
+        "sha256_esperado": "8ecd8439b14428ec5c89886bcc1b54cb4c36438f327b054169cbac39aa020ed7",
+        "sha256_observado": "8ecd8439b14428ec5c89886bcc1b54cb4c36438f327b054169cbac39aa020ed7",
+        "status": "CONFERE"
+      },
+      {
+        "arquivo": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/PROTOCOLO_REQUISITOS_CIENTIFICOS_V2.json",
+        "sha256_esperado": "0c3cb51ff19e3563fe1f2debc162a2e87d2d45e8bfe30a0a778f07eff96a1e23",
+        "sha256_observado": "0c3cb51ff19e3563fe1f2debc162a2e87d2d45e8bfe30a0a778f07eff96a1e23",
+        "status": "CONFERE"
+      },
+      {
+        "arquivo": "research_outputs/PVCA-01.1/conciliacao_governanca_v8.json",
+        "sha256_esperado": "80f3c8a1304e6065298ec09463a4fc602465804f7aa536a88ba35ead946b4e75",
+        "sha256_observado": "80f3c8a1304e6065298ec09463a4fc602465804f7aa536a88ba35ead946b4e75",
+        "status": "CONFERE"
+      },
+      {
+        "arquivo": "tools/test_pvca01_1_adaptador.py",
+        "sha256_esperado": "8c8430300247ddff59c423430f5d0e4e5aee806842da6a6f19936a6ca5122f91",
+        "sha256_observado": "8c8430300247ddff59c423430f5d0e4e5aee806842da6a6f19936a6ca5122f91",
+        "status": "CONFERE"
+      },
+      {
+        "arquivo": "tools/test_pvca01_1_consumidor_experimental.py",
+        "sha256_esperado": "0ee9323e167e631e48826b71fbdb7581f28eeb92106496aca4587333c3e14d2d",
+        "sha256_observado": "0ee9323e167e631e48826b71fbdb7581f28eeb92106496aca4587333c3e14d2d",
+        "status": "CONFERE"
+      },
+      {
+        "arquivo": "tools/test_pvca01_1_consumo.py",
+        "sha256_esperado": "9ed431898d99a741404ce614cae861be6ee39dbd7c3af0dcb4a31362cf4f8d75",
+        "sha256_observado": "9ed431898d99a741404ce614cae861be6ee39dbd7c3af0dcb4a31362cf4f8d75",
+        "status": "CONFERE"
+      },
+      {
+        "arquivo": "tests/fixtures/pvca01_1/evidence_scientific_design.json",
+        "sha256_esperado": "aba6ade43c0e5185ef975259532a68a9c13d3036c190ab402ad3d213cd4c334f",
+        "sha256_observado": "aba6ade43c0e5185ef975259532a68a9c13d3036c190ab402ad3d213cd4c334f",
+        "status": "CONFERE"
+      },
+      {
+        "arquivo": "tests/fixtures/pvca01_1/decision_scientific_design_valid.json",
+        "sha256_esperado": "c677cfa3ee807bd321a2a98a8103387a28f799427ad8c5d83f6108e1b6b0426d",
+        "sha256_observado": "c677cfa3ee807bd321a2a98a8103387a28f799427ad8c5d83f6108e1b6b0426d",
+        "status": "CONFERE"
+      },
+      {
+        "arquivo": "tests/fixtures/pvca01_1/decision_reassessment_valid.json",
+        "sha256_esperado": "49fb074d3e3571507d6cca92a03308831408b6d314225fccd2b4b90f375e62e3",
+        "sha256_observado": "49fb074d3e3571507d6cca92a03308831408b6d314225fccd2b4b90f375e62e3",
+        "status": "CONFERE"
+      }
+    ],
+    "map_panel_preservado": true
+  },
+  "proxima_etapa_do_cronograma": "Obter evid?ncia t?cnica prim?ria do CRS, resolu??o e identidade de c?lula (ou documenta??o autoritativa equivalente) para o perfil Open-Meteo usado, manter uma decis?o respons?vel sobre sufici?ncia espacial e, para compara??o entre previs?es, obter runs com instantes de validade em comum; reexecutar o reconciliador somente ap?s registrar essa evid?ncia. A origem/resposta P11 deve ser formalmente anexada ao manifesto do staging.",
+  "relatorio_anterior": {
+    "arquivo": "research_outputs/PVCA-01.1/RELATORIO_COMPROVACAO_CIENTIFICA_PARES_20261128_184248.json",
+    "sha256_esperado": "F6AC208DEB38FBCB76C835BB622DF4FEB927A428752691EAFBFE26AEA2BF4128",
+    "sha256_observado": "F6AC208DEB38FBCB76C835BB622DF4FEB927A428752691EAFBFE26AEA2BF4128",
+    "status": "CONFERE"
+  },
+  "resultado_ciclo": "CONCLUIDO_TECNICAMENTE_COM_BLOQUEIO_CIENTIFICO",
+  "resultados_testes": [
+    {
+      "comando": ".\\.venv\\Scripts\\python.exe -m unittest tools.test_pvca01_1_conciliacao_governanca",
+      "resultado": "PASSOU",
+      "total": 56
+    },
+    {
+      "comando": ".\\.venv\\Scripts\\python.exe -m unittest discover -s tools -p 'test_pvca01_1*.py'",
+      "resultado": "PASSOU",
+      "total": 78
+    }
+  ],
+  "schema": "pvca01_1_evidencias_primarias_p10_p11.v1",
+  "sha256_conteudo_sem_campo_hash": "736310EEE24BFF702957BC8495EDC574C04CA1AF33141AFF845E8228B1D91A13",
+  "tipo": "RELATORIO_CICLO_GOVERNANCA_EVIDENCIAS_PRIMARIAS"
+}

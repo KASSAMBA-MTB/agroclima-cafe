@@ -1,0 +1,463 @@
+﻿{
+    "programa":  "MP-01.24",
+    "pacote":  "A",
+    "produto":  "Governanca e Desenho Metodologico Integrado",
+    "versao":  "1.0",
+    "situacao":  "EM_CONSOLIDACAO_METODOLOGICA",
+    "gerado_em":  "2026-12-01T09:24:32.1773027-03:00",
+    "fontes":  {
+                   "documento_base":  {
+                                          "sha256":  "3A9FDB3AEDD42AE3B7FAEA9AA949433189DACD6FA9C8B46321187D90F86516D1",
+                                          "caminho":  "research_outputs/MP-01.24.1/WP-01/desenho_governanca_cientifica_v1.md"
+                                      },
+                   "registro_json":  {
+                                         "sha256":  "36230FC5D6A50C4B990AA47F34C9276545F758485BB463ADA38607148BCED250",
+                                         "caminho":  "research_outputs/MP-01.24.1/WP-01/registro_decisoes_metodologicas_v1.json"
+                                     },
+                   "registro_markdown":  {
+                                             "sha256":  "D3D35BB36FB18613005A316C3B02544D4B2E1D27D3D09861C99DBE12FA6A6F88",
+                                             "caminho":  "research_outputs/MP-01.24.1/WP-01/registro_decisoes_metodologicas_v1.md"
+                                         }
+               },
+    "escopo":  [
+                   "P9",
+                   "P10",
+                   "P11"
+               ],
+    "pares":  [
+                  {
+                      "id":  "P9/P10",
+                      "decisao_preservada":  "NAO_APTO"
+                  },
+                  {
+                      "id":  "P9/P11",
+                      "decisao_preservada":  "NAO_APTO"
+                  },
+                  {
+                      "id":  "P10/P11",
+                      "decisao_preservada":  "NAO_APTO"
+                  }
+              ],
+    "decisoes_metodologicas":  [
+                                   {
+                                       "id":  "DM-01",
+                                       "tema":  "Objetivo científico",
+                                       "descricao":  "Definir o objetivo científico e a pergunta central da comparação.",
+                                       "vinculos":  [
+                                                        "COND-01",
+                                                        "IMP-05",
+                                                        "IMP-07",
+                                                        "IMP-08"
+                                                    ],
+                                       "referencias_subsidiarias":  [
+                                                                        "REF-01"
+                                                                    ],
+                                       "proposta":  null,
+                                       "justificativa":  null,
+                                       "responsavel":  null,
+                                       "situacao":  "PENDENTE_DE_DEFINICAO",
+                                       "manifestacao_revisor":  null,
+                                       "evidencia_aprovacao":  [
+
+                                                               ],
+                                       "observacoes":  "Nenhuma decisão científica foi presumida."
+                                   },
+                                   {
+                                       "id":  "DM-02",
+                                       "tema":  "Escopo e pares comparativos",
+                                       "descricao":  "Definir o escopo dos casos P9, P10 e P11 e a justificativa para cada par.",
+                                       "vinculos":  [
+                                                        "COND-01",
+                                                        "IMP-05",
+                                                        "IMP-07"
+                                                    ],
+                                       "referencias_subsidiarias":  [
+
+                                                                    ],
+                                       "proposta":  null,
+                                       "justificativa":  null,
+                                       "responsavel":  null,
+                                       "situacao":  "PENDENTE_DE_DEFINICAO",
+                                       "manifestacao_revisor":  null,
+                                       "evidencia_aprovacao":  [
+
+                                                               ],
+                                       "observacoes":  "Nenhuma decisão científica foi presumida."
+                                   },
+                                   {
+                                       "id":  "DM-03",
+                                       "tema":  "Unidade de análise",
+                                       "descricao":  "Definir a unidade observacional e a unidade de análise científica.",
+                                       "vinculos":  [
+                                                        "COND-01",
+                                                        "IMP-08"
+                                                    ],
+                                       "referencias_subsidiarias":  [
+
+                                                                    ],
+                                       "proposta":  null,
+                                       "justificativa":  null,
+                                       "responsavel":  null,
+                                       "situacao":  "PENDENTE_DE_DEFINICAO",
+                                       "manifestacao_revisor":  null,
+                                       "evidencia_aprovacao":  [
+
+                                                               ],
+                                       "observacoes":  "Nenhuma decisão científica foi presumida."
+                                   },
+                                   {
+                                       "id":  "DM-04",
+                                       "tema":  "Variáveis requeridas",
+                                       "descricao":  "Definir quais variáveis são necessárias ao objetivo científico.",
+                                       "vinculos":  [
+                                                        "COND-01",
+                                                        "COND-05",
+                                                        "IMP-06",
+                                                        "IMP-08"
+                                                    ],
+                                       "referencias_subsidiarias":  [
+                                                                        "REF-04"
+                                                                    ],
+                                       "proposta":  null,
+                                       "justificativa":  null,
+                                       "responsavel":  null,
+                                       "situacao":  "PENDENTE_DE_DEFINICAO",
+                                       "manifestacao_revisor":  null,
+                                       "evidencia_aprovacao":  [
+
+                                                               ],
+                                       "observacoes":  "Nenhuma decisão científica foi presumida."
+                                   },
+                                   {
+                                       "id":  "DM-05",
+                                       "tema":  "Definições e unidades",
+                                       "descricao":  "Definir equivalência conceitual, unidades e conversões admissíveis.",
+                                       "vinculos":  [
+                                                        "COND-01",
+                                                        "COND-05",
+                                                        "IMP-06"
+                                                    ],
+                                       "referencias_subsidiarias":  [
+                                                                        "REF-04"
+                                                                    ],
+                                       "proposta":  null,
+                                       "justificativa":  null,
+                                       "responsavel":  null,
+                                       "situacao":  "PENDENTE_DE_DEFINICAO",
+                                       "manifestacao_revisor":  null,
+                                       "evidencia_aprovacao":  [
+
+                                                               ],
+                                       "observacoes":  "Nenhuma decisão científica foi presumida."
+                                   },
+                                   {
+                                       "id":  "DM-06",
+                                       "tema":  "Referência temporal",
+                                       "descricao":  "Definir a interpretação de run_datetime, forecast_datetime e fusos.",
+                                       "vinculos":  [
+                                                        "COND-01",
+                                                        "COND-04",
+                                                        "IMP-01",
+                                                        "IMP-04"
+                                                    ],
+                                       "referencias_subsidiarias":  [
+
+                                                                    ],
+                                       "proposta":  null,
+                                       "justificativa":  null,
+                                       "responsavel":  null,
+                                       "situacao":  "PENDENTE_DE_DEFINICAO",
+                                       "manifestacao_revisor":  null,
+                                       "evidencia_aprovacao":  [
+
+                                                               ],
+                                       "observacoes":  "Nenhuma decisão científica foi presumida."
+                                   },
+                                   {
+                                       "id":  "DM-07",
+                                       "tema":  "Janela de comparação",
+                                       "descricao":  "Definir a janela temporal adequada ao objetivo e ao desenho.",
+                                       "vinculos":  [
+                                                        "COND-01",
+                                                        "COND-04",
+                                                        "IMP-01",
+                                                        "IMP-04"
+                                                    ],
+                                       "referencias_subsidiarias":  [
+
+                                                                    ],
+                                       "proposta":  null,
+                                       "justificativa":  null,
+                                       "responsavel":  null,
+                                       "situacao":  "PENDENTE_DE_DEFINICAO",
+                                       "manifestacao_revisor":  null,
+                                       "evidencia_aprovacao":  [
+
+                                                               ],
+                                       "observacoes":  "Nenhuma decisão científica foi presumida."
+                                   },
+                                   {
+                                       "id":  "DM-08",
+                                       "tema":  "Identidade espacial",
+                                       "descricao":  "Definir a unidade espacial e o método de demonstração de equivalência.",
+                                       "vinculos":  [
+                                                        "COND-01",
+                                                        "COND-03",
+                                                        "IMP-03"
+                                                    ],
+                                       "referencias_subsidiarias":  [
+                                                                        "REF-02",
+                                                                        "REF-03"
+                                                                    ],
+                                       "proposta":  null,
+                                       "justificativa":  null,
+                                       "responsavel":  null,
+                                       "situacao":  "PENDENTE_DE_DEFINICAO",
+                                       "manifestacao_revisor":  null,
+                                       "evidencia_aprovacao":  [
+
+                                                               ],
+                                       "observacoes":  "Nenhuma decisão científica foi presumida."
+                                   },
+                                   {
+                                       "id":  "DM-09",
+                                       "tema":  "Métricas de avaliação",
+                                       "descricao":  "Definir métricas e suas condições de aplicação.",
+                                       "vinculos":  [
+                                                        "COND-01",
+                                                        "IMP-08"
+                                                    ],
+                                       "referencias_subsidiarias":  [
+                                                                        "REF-01",
+                                                                        "REF-02",
+                                                                        "REF-03",
+                                                                        "REF-05"
+                                                                    ],
+                                       "proposta":  null,
+                                       "justificativa":  null,
+                                       "responsavel":  null,
+                                       "situacao":  "PENDENTE_DE_DEFINICAO",
+                                       "manifestacao_revisor":  null,
+                                       "evidencia_aprovacao":  [
+
+                                                               ],
+                                       "observacoes":  "Nenhuma decisão científica foi presumida."
+                                   },
+                                   {
+                                       "id":  "DM-10",
+                                       "tema":  "Tratamento de ausências",
+                                       "descricao":  "Definir protocolo justificável para dados ausentes.",
+                                       "vinculos":  [
+                                                        "COND-01",
+                                                        "COND-05",
+                                                        "IMP-06"
+                                                    ],
+                                       "referencias_subsidiarias":  [
+                                                                        "REF-04"
+                                                                    ],
+                                       "proposta":  null,
+                                       "justificativa":  null,
+                                       "responsavel":  null,
+                                       "situacao":  "PENDENTE_DE_DEFINICAO",
+                                       "manifestacao_revisor":  null,
+                                       "evidencia_aprovacao":  [
+
+                                                               ],
+                                       "observacoes":  "Nenhuma decisão científica foi presumida."
+                                   },
+                                   {
+                                       "id":  "DM-11",
+                                       "tema":  "Tratamento de incertezas",
+                                       "descricao":  "Definir como incertezas e limitações serão documentadas e interpretadas.",
+                                       "vinculos":  [
+                                                        "COND-01",
+                                                        "IMP-03",
+                                                        "IMP-04",
+                                                        "IMP-06"
+                                                    ],
+                                       "referencias_subsidiarias":  [
+                                                                        "REF-03",
+                                                                        "REF-04",
+                                                                        "REF-05"
+                                                                    ],
+                                       "proposta":  null,
+                                       "justificativa":  null,
+                                       "responsavel":  null,
+                                       "situacao":  "PENDENTE_DE_DEFINICAO",
+                                       "manifestacao_revisor":  null,
+                                       "evidencia_aprovacao":  [
+
+                                                               ],
+                                       "observacoes":  "Nenhuma decisão científica foi presumida."
+                                   },
+                                   {
+                                       "id":  "DM-12",
+                                       "tema":  "Autorização científica",
+                                       "descricao":  "Registrar a manifestação responsável sobre o protocolo e os limites de autorização.",
+                                       "vinculos":  [
+                                                        "COND-01",
+                                                        "COND-06",
+                                                        "IMP-05",
+                                                        "IMP-07",
+                                                        "IMP-08"
+                                                    ],
+                                       "referencias_subsidiarias":  [
+
+                                                                    ],
+                                       "proposta":  null,
+                                       "justificativa":  null,
+                                       "responsavel":  null,
+                                       "situacao":  "PENDENTE_DE_DEFINICAO",
+                                       "manifestacao_revisor":  null,
+                                       "evidencia_aprovacao":  [
+
+                                                               ],
+                                       "observacoes":  "Nenhuma decisão científica foi presumida."
+                                   }
+                               ],
+    "referencias_tecnicas":  [
+                                 {
+                                     "id":  "REF-01",
+                                     "autor":  "ECMWF",
+                                     "ano":  "2026",
+                                     "titulo":  "Statistical Concepts - Deterministic Data",
+                                     "instituicao":  "European Centre for Medium-Range Weather Forecasts",
+                                     "doi":  null,
+                                     "url":  "https://confluence.ecmwf.int/spaces/FUG/pages/673551834/Section+12.A+Statistical+Concepts+-+Deterministic+Data",
+                                     "subsidia":  [
+                                                      "DM-01",
+                                                      "DM-09"
+                                                  ],
+                                     "contribuicao":  "Distinção entre acurácia, skill e utilidade; conceitos e medidas de avaliação.",
+                                     "situacao":  "REFERENCIA_TECNICA_IDENTIFICADA"
+                                 },
+                                 {
+                                     "id":  "REF-02",
+                                     "autor":  "Ebert, Elizabeth E.",
+                                     "ano":  "2009",
+                                     "titulo":  "Neighborhood Verification: A Strategy for Rewarding Close Forecasts",
+                                     "instituicao":  "Weather and Forecasting",
+                                     "doi":  "10.1175/2009WAF2222251.1",
+                                     "url":  "https://doi.org/10.1175/2009WAF2222251.1",
+                                     "subsidia":  [
+                                                      "DM-08",
+                                                      "DM-09"
+                                                  ],
+                                     "contribuicao":  "Verificação espacial por vizinhanças e avaliação em diferentes escalas.",
+                                     "situacao":  "REFERENCIA_TECNICA_IDENTIFICADA"
+                                 },
+                                 {
+                                     "id":  "REF-03",
+                                     "autor":  "Gilleland, Eric et al.",
+                                     "ano":  "2010",
+                                     "titulo":  "Verifying Forecasts Spatially",
+                                     "instituicao":  "Bulletin of the American Meteorological Society",
+                                     "doi":  "10.1175/2010BAMS2819.1",
+                                     "url":  "https://doi.org/10.1175/2010BAMS2819.1",
+                                     "subsidia":  [
+                                                      "DM-08",
+                                                      "DM-09",
+                                                      "DM-11"
+                                                  ],
+                                     "contribuicao":  "Categorias de métodos de verificação espacial e suas diferentes finalidades.",
+                                     "situacao":  "REFERENCIA_TECNICA_IDENTIFICADA"
+                                 },
+                                 {
+                                     "id":  "REF-04",
+                                     "autor":  "Dahoui, Mohamed et al.",
+                                     "ano":  "2016",
+                                     "titulo":  "Use of forecast departures in verification against observations",
+                                     "instituicao":  "ECMWF Newsletter 149",
+                                     "doi":  null,
+                                     "url":  "https://www.ecmwf.int/en/newsletter/149/meteorology/use-forecast-departures-verification-against-observations",
+                                     "subsidia":  [
+                                                      "DM-04",
+                                                      "DM-05",
+                                                      "DM-10",
+                                                      "DM-11"
+                                                  ],
+                                     "contribuicao":  "Comparação com observações, controle de qualidade, amostragem e processamento.",
+                                     "situacao":  "REFERENCIA_TECNICA_IDENTIFICADA"
+                                 },
+                                 {
+                                     "id":  "REF-05",
+                                     "autor":  "Bonavita, Massimo; Geer, Alan",
+                                     "ano":  "2025",
+                                     "titulo":  "Forecast verification using Information and Noise",
+                                     "instituicao":  "ECMWF Technical Memorandum 927",
+                                     "doi":  null,
+                                     "url":  "https://www.ecmwf.int/en/elibrary/81662-forecast-verification-using-information-and-noise",
+                                     "subsidia":  [
+                                                      "DM-09",
+                                                      "DM-11"
+                                                  ],
+                                     "contribuicao":  "Limitações de métricas tradicionais e distinção entre informação, erro e incerteza.",
+                                     "situacao":  "REFERENCIA_TECNICA_IDENTIFICADA"
+                                 }
+                             ],
+    "eixos_metodologicos":  [
+                                {
+                                    "decisoes":  [
+                                                     "DM-01",
+                                                     "DM-02",
+                                                     "DM-03"
+                                                 ],
+                                    "situacao":  "PENDENTE_DE_DEFINICAO",
+                                    "eixo":  "OBJETIVO_E_ESCOPO"
+                                },
+                                {
+                                    "decisoes":  [
+                                                     "DM-04",
+                                                     "DM-05",
+                                                     "DM-09"
+                                                 ],
+                                    "situacao":  "PENDENTE_DE_DEFINICAO",
+                                    "eixo":  "VARIAVEIS_E_MEDIDAS"
+                                },
+                                {
+                                    "decisoes":  [
+                                                     "DM-06",
+                                                     "DM-07"
+                                                 ],
+                                    "situacao":  "PENDENTE_DE_DEFINICAO",
+                                    "eixo":  "COMPATIBILIDADE_TEMPORAL"
+                                },
+                                {
+                                    "decisoes":  [
+                                                     "DM-08"
+                                                 ],
+                                    "situacao":  "PENDENTE_DE_DEFINICAO",
+                                    "eixo":  "COMPATIBILIDADE_ESPACIAL"
+                                },
+                                {
+                                    "decisoes":  [
+                                                     "DM-10",
+                                                     "DM-11"
+                                                 ],
+                                    "situacao":  "PENDENTE_DE_DEFINICAO",
+                                    "eixo":  "AUSENCIAS_E_INCERTEZAS"
+                                },
+                                {
+                                    "decisoes":  [
+                                                     "DM-12"
+                                                 ],
+                                    "situacao":  "DEPENDENTE_DE_MANIFESTACAO_RESPONSAVEL",
+                                    "eixo":  "REVISAO_E_AUTORIZACAO"
+                                }
+                            ],
+    "governanca":  {
+                       "referencias_homologadas":  0,
+                       "pendentes":  12,
+                       "decisao_global":  "NENHUM_PAR_APTO",
+                       "referencias_identificadas":  5,
+                       "aprovadas":  0,
+                       "total_decisoes":  12,
+                       "comparacao_quantitativa_autorizada":  false
+                   },
+    "limitacoes":  [
+                       "Referencias bibliograficas subsidiam a metodologia, mas nao aprovam criterios automaticamente.",
+                       "Nenhum criterio cientifico foi declarado homologado.",
+                       "Nenhuma equivalencia entre P9, P10 e P11 foi presumida.",
+                       "A definicao final depende de revisao cientifica competente."
+                   ]
+}
