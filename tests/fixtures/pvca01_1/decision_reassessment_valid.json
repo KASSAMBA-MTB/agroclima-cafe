@@ -1,0 +1,15 @@
+{
+  "schema": "pvca01_1_decisao_reavaliacao.v1",
+  "resultado": "AUTORIZAR_REAVALIACAO",
+  "responsavel": "reviewer-id",
+  "justificativa": "All prerequisites documented; authorize a new review only",
+  "escopo_pares": ["P9/P10", "P9/P11", "P10/P11"],
+  "requisitos_associados": [
+    "desenho_cientifico",
+    "espacialidade",
+    "proveniencia",
+    "temporalidade",
+    "variaveis_unidades_ausencias"
+  ],
+  "sha256_estado_requisitos": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+}

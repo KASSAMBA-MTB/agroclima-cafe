@@ -1,0 +1,16 @@
+[
+  {
+    "source": "fixture-source",
+    "model": "fixture-model",
+    "run_datetime": "2026-01-01T00:00:00+00:00",
+    "forecast_datetime": "2026-01-01T00:00:00Z",
+    "latitude": -21.7,
+    "longitude": -46.5,
+    "timezone": "GMT",
+    "cell_selection": "land",
+    "variable": "temperature_2m",
+    "unit": "C",
+    "value": 20.0,
+    "value_status": "NUMERIC"
+  }
+]
