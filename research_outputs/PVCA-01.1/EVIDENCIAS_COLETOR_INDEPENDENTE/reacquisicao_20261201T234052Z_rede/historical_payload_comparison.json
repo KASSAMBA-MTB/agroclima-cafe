@@ -1,0 +1,77 @@
+{
+  "collector_manifest_sha256": "0f59026d2af80d89191c9e52f3857d82ec621de14c1c99a0c1c528e29c3468dc",
+  "comparison_method": "JSON structural equality after excluding only the API-reported generationtime_ms field; raw response bytes and historical envelopes remain unchanged.",
+  "generated_at_utc": "2026-12-01T23:46:59Z",
+  "results": [
+    {
+      "differing_top_level_fields": [
+        "generationtime_ms"
+      ],
+      "forecast_content_equal_excluding_generationtime_ms": true,
+      "generationtime_ms_historical": 106.27269744873047,
+      "generationtime_ms_reacquired": 54.82316017150879,
+      "historical_payload_canonical_sha256": "0830f5a427de12a5d6dae9f64c73d01e3ae545a8dfdd9d4660e5b30dd654cc9b",
+      "historical_raw_file_sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068",
+      "historical_raw_path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+      "provenance_limit": "This confirms content returned by a fresh archived API request; it does not rewrite or retroactively assign the original capture timestamp or its missing metadata.",
+      "reacquired_payload_canonical_sha256": "43c9cb920de79c3769a3e9e61b0ca4b5e3c2a56375500e60cf61b24abccc9c51",
+      "reacquired_raw_path": "raw/p9_run_20261003t0000.response.json",
+      "reacquired_raw_sha256": "7bd714a1a8b0c88e9326facf4510ed2e87c40131ea04452092020f59debd17dd",
+      "status": "MESMO_CONTEUDO_EXCETO_LATENCIA_DE_PROCESSAMENTO",
+      "target_id": "P9_RUN_20261003T0000"
+    },
+    {
+      "differing_top_level_fields": [
+        "generationtime_ms"
+      ],
+      "forecast_content_equal_excluding_generationtime_ms": true,
+      "generationtime_ms_historical": 9.194731712341309,
+      "generationtime_ms_reacquired": 80.48880100250244,
+      "historical_payload_canonical_sha256": "5d29b6bdbd5618f4af98e75dbec2e45354cdb93c553a144475c5810ad8a15cd6",
+      "historical_raw_file_sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314",
+      "historical_raw_path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+      "provenance_limit": "This confirms content returned by a fresh archived API request; it does not rewrite or retroactively assign the original capture timestamp or its missing metadata.",
+      "reacquired_payload_canonical_sha256": "2ecb3766ea806ba41311bc1fbd61661473cf104405fb6627c591a057ecabd026",
+      "reacquired_raw_path": "raw/p10_run_20260402t0000.response.json",
+      "reacquired_raw_sha256": "87f0617308cb49702e3ab2f3722a7c1dd53515c21419dd18bd6959558af2d370",
+      "status": "MESMO_CONTEUDO_EXCETO_LATENCIA_DE_PROCESSAMENTO",
+      "target_id": "P10_RUN_20260402T0000"
+    },
+    {
+      "differing_top_level_fields": [
+        "generationtime_ms"
+      ],
+      "forecast_content_equal_excluding_generationtime_ms": true,
+      "generationtime_ms_historical": 124.61113929748535,
+      "generationtime_ms_reacquired": 46.57244682312012,
+      "historical_payload_canonical_sha256": "0884ccb6278a369564ec1d32aad1b219b38ebcd6f1d881dfc6e655eca0bd83ae",
+      "historical_raw_file_sha256": "d288c55b2c5e939c6a4ae5b6ff240c0c2da0690111956250a1da45ddf65c5d5a",
+      "historical_raw_path": "raw/g74_p0/temporal_overlap_p10_ecmwf_ifs025_20260414T0000.json",
+      "provenance_limit": "This confirms content returned by a fresh archived API request; it does not rewrite or retroactively assign the original capture timestamp or its missing metadata.",
+      "reacquired_payload_canonical_sha256": "04519f38fd3f5ee668b8caabdc8e6fdabc57dee2826f9a20931e28f775b4295b",
+      "reacquired_raw_path": "raw/p10_supplemental_run_20260414t0000.response.json",
+      "reacquired_raw_sha256": "9b355d3a6b1348d08338e5922e26fcb6dd1c9868610ce861595bd46eac90906e",
+      "status": "MESMO_CONTEUDO_EXCETO_LATENCIA_DE_PROCESSAMENTO",
+      "target_id": "P10_SUPPLEMENTAL_RUN_20260414T0000"
+    },
+    {
+      "differing_top_level_fields": [
+        "generationtime_ms"
+      ],
+      "forecast_content_equal_excluding_generationtime_ms": true,
+      "generationtime_ms_historical": 6.096959114074707,
+      "generationtime_ms_reacquired": 211.98880672454834,
+      "historical_payload_canonical_sha256": "a205f8e7fddd38c4d33e4979713ee548e0257ff8696662c7121e1d66cd90e386",
+      "historical_raw_file_sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285",
+      "historical_raw_path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+      "provenance_limit": "This confirms content returned by a fresh archived API request; it does not rewrite or retroactively assign the original capture timestamp or its missing metadata.",
+      "reacquired_payload_canonical_sha256": "74c30e2564a41e6a7997fb6ddfc00bf4b46ccafb28013420a8d7dff6a3fc20a8",
+      "reacquired_raw_path": "raw/p11_run_20260415t0000.response.json",
+      "reacquired_raw_sha256": "5cb3b110358fd6d4ac654104da40de415c0eb2b4b90d535603581dff4fde8e15",
+      "status": "MESMO_CONTEUDO_EXCETO_LATENCIA_DE_PROCESSAMENTO",
+      "target_id": "P11_RUN_20260415T0000"
+    }
+  ],
+  "schema": "pvca01_1_archived_payload_reacquisition_comparison.v1",
+  "scientific_decisions_changed": false
+}

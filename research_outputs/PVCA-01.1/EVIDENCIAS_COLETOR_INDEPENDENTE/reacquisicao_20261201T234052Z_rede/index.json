@@ -1,0 +1,53 @@
+{
+    "manifest":  {
+                     "path":  "manifest.json",
+                     "sha256":  "0f59026d2af80d89191c9e52f3857d82ec621de14c1c99a0c1c528e29c3468dc"
+                 },
+    "post_acquisition_comparison":  {
+                                        "path":  "historical_payload_comparison.json",
+                                        "sha256":  "c5d6e0c79da58fcee790b640922eed1e6633e0674eadf88d761a00971ef5d338"
+                                    },
+    "responses":  [
+                      {
+                          "analysis_status":  "COMPLETA_COM_VALORES_AUSENTES",
+                          "http_status":  200,
+                          "metadata_path":  "p9_run_20261003t0000.metadata.json",
+                          "metadata_sha256":  "04477c05ad7d331198799c35f3d8637f2fe50da3404f0df2adb514acd86a06e7",
+                          "raw_path":  "raw/p9_run_20261003t0000.response.json",
+                          "sha256":  "7bd714a1a8b0c88e9326facf4510ed2e87c40131ea04452092020f59debd17dd",
+                          "target_id":  "P9_RUN_20261003T0000"
+                      },
+                      {
+                          "analysis_status":  "COMPLETA_COM_VALORES_AUSENTES",
+                          "http_status":  200,
+                          "metadata_path":  "p10_run_20260402t0000.metadata.json",
+                          "metadata_sha256":  "6fc38d73f9e8516bef2efe269d8115a581cca098ae1b684a982aa83fdd1330d1",
+                          "raw_path":  "raw/p10_run_20260402t0000.response.json",
+                          "sha256":  "87f0617308cb49702e3ab2f3722a7c1dd53515c21419dd18bd6959558af2d370",
+                          "target_id":  "P10_RUN_20260402T0000"
+                      },
+                      {
+                          "analysis_status":  "COMPLETA_COM_VALORES_AUSENTES",
+                          "http_status":  200,
+                          "metadata_path":  "p10_supplemental_run_20260414t0000.metadata.json",
+                          "metadata_sha256":  "698d308d9fe5665f0a6ef722cfcbdc9eb71255c8d3e186aef56864250c25bb32",
+                          "raw_path":  "raw/p10_supplemental_run_20260414t0000.response.json",
+                          "sha256":  "9b355d3a6b1348d08338e5922e26fcb6dd1c9868610ce861595bd46eac90906e",
+                          "target_id":  "P10_SUPPLEMENTAL_RUN_20260414T0000"
+                      },
+                      {
+                          "analysis_status":  "COMPLETA_COM_VALORES_AUSENTES",
+                          "http_status":  200,
+                          "metadata_path":  "p11_run_20260415t0000.metadata.json",
+                          "metadata_sha256":  "43ff93c5da67c377e116b057cf3db58cbf66dcebb24d016f32b898b9aa7e8c34",
+                          "raw_path":  "raw/p11_run_20260415t0000.response.json",
+                          "sha256":  "5cb3b110358fd6d4ac654104da40de415c0eb2b4b90d535603581dff4fde8e15",
+                          "target_id":  "P11_RUN_20260415T0000"
+                      }
+                  ],
+    "schema":  "pvca01_1_independent_real_runs_index.v1",
+    "collection_report":  {
+                              "sha256":  "EF91B69FB41C5E582A8439D3961D83D00BA5BA7CFB4F288C0DB346DE8F9363DB",
+                              "path":  "collection_report.md"
+                          }
+}
