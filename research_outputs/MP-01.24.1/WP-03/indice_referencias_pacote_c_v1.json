@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "canonical_json": "research_outputs/MP-01.24.1/WP-03/pacote_c_identidade_equivalencia_espacial_v1.json",
+  "report": "research_outputs/MP-01.24.1/WP-03/relatorio_pacote_c_identidade_equivalencia_espacial_v1.md",
+  "integrity_manifest": "research_outputs/MP-01.24.1/WP-03/manifesto_integridade_pacote_c_v1.json",
+  "execution_evidence": "research_outputs/MP-01.24.1/WP-03/evidencia_execucao_wp03_v1.json",
+  "reconciler": "tools/pvca01_1_conciliacao_governanca.py",
+  "candidate_sources": {
+    "P9": [
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+        "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+      },
+      {
+        "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+        "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+      }
+    ],
+    "P10": [
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+        "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+        "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+      }
+    ],
+    "P11": [
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+        "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+        "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+      }
+    ]
+  },
+  "documentation": [
+    {
+      "title": "ECMWF Forecast API",
+      "url": "https://open-meteo.com/en/docs/ecmwf-api?models=ecmwf_ifs%2Cecmwf_ifs025%2Cecmwf_aifs025_single",
+      "version": "documentation page; no release number displayed",
+      "accessed_date": "2026-12-01",
+      "claim": "ecmwf_ifs025 is IFS Open-Data at 0.25 degree (~25 km); API output latitude/longitude are WGS84 coordinates of the grid-cell center."
+    },
+    {
+      "title": "Weather Forecast API documentation",
+      "url": "https://open-meteo.com/en/docs",
+      "version": "documentation page; no release number displayed",
+      "accessed_date": "2026-12-01",
+      "claim": "cell_selection=land prefers a suitable land cell with similar elevation; API response latitude/longitude denote the center of the selected grid cell."
+    },
+    {
+      "title": "Single Runs API",
+      "url": "https://open-meteo.com/en/docs/single-runs-api",
+      "version": "documentation page; no release number displayed",
+      "accessed_date": "2026-12-01",
+      "claim": "run is the UTC model initialization time; a requested archived run may return an error if unavailable."
+    }
+  ]
+}

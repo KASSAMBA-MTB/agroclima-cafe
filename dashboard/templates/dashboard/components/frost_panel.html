@@ -46,7 +46,13 @@
             </div>
 
             <div class="frost-score-value">
-                {{ frost.score|default:"--" }}
+                {% if frost.fri is not None %}
+                    {{ frost.fri }}
+                {% elif frost.score is not None %}
+                    {{ frost.score }}
+                {% else %}
+                    --
+                {% endif %}
             </div>
 
             <div class="frost-score-scale">
@@ -56,7 +62,7 @@
         </div>
 
 
-        <div class="frost-status">
+        <div id="frost-status" class="frost-status">
 
             <span class="frost-status-label">
                 Nível de risco
@@ -102,7 +108,7 @@
 
                 </span>
 
-            {% else %}
+            {% elif frost.severity == "none" %}
 
                 <span class="frost-badge none">
 
@@ -112,6 +118,11 @@
 
                 </span>
 
+            {% else %}
+                <span class="frost-badge unavailable">
+                    <i class="bi bi-dash-circle"></i>
+                    INDISPONÍVEL
+                </span>
             {% endif %}
 
         </div>
@@ -125,18 +136,24 @@
                     Confiança da avaliação
                 </span>
 
-                <strong>
-                    {{ frost.confidence|default:"0" }}
+                <strong id="frost-confidence-value">
+                    {% if frost.confidence is not None %}
+                        {{ frost.confidence }}
+                    {% else %}
+                        --
+                    {% endif %}
                 </strong>
 
             </div>
 
             <div class="frost-progress">
 
-                <div
-                    class="frost-progress-bar"
-                    style="width: {% widthratio frost.confidence 1 100 %}%;">
-                </div>
+                {% if frost.confidence is not None %}
+                    <div
+                        class="frost-progress-bar"
+                        style="width: {% widthratio frost.confidence 1 100 %}%;">
+                    </div>
+                {% endif %}
 
             </div>
 
@@ -158,7 +175,7 @@
             </span>
 
             <span>
-                FRI {{ frost.score|default:"--" }}/100
+                FRI {{ frost.score|default_if_none:"--" }}/100
             </span>
 
         </div>
@@ -239,8 +256,7 @@
         <i class="bi bi-cpu"></i>
 
         <span>
-            Avaliação calculada automaticamente pelo mecanismo
-            especialista de risco de geadas.
+            Resultado apresentado conforme a avaliação fornecida pelo backend.
         </span>
 
     </div>

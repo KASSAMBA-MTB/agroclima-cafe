@@ -1,0 +1,1297 @@
+{
+  "schema": "pvca01_1_pacote_d_compatibilidade_temporal.v1",
+  "identification": {
+    "mission": "MP-01.24 / WP-04",
+    "package": "D",
+    "version": "1.0",
+    "generated_utc": "2026-12-01T14:49:54.908413+00:00",
+    "canonical": "pacote_d_compatibilidade_temporal_v1.json"
+  },
+  "integrity": {
+    "WP02_v3": {
+      "status": "INTEGRIDADE_CONFIRMADA",
+      "manifest": "research_outputs/MP-01.24.1/WP-02/manifesto_integridade_pacote_b_v3.json",
+      "manifest_sha256": "85d34997e0e8d3d5bdca562198b63d39e98bbde4d7e6e63c6902beb358a8677c",
+      "manifest_self_hash": "NAO_APLICAVEL",
+      "checks": [
+        {
+          "path": "research_outputs/MP-01.24.1/WP-02/pacote_b_proveniencia_auditoria_integral_v3.json",
+          "declared_sha256": "b0c345731954adf3063842f984f840295a27f3ec07512d3ef7ddfe2a83d0bdc6",
+          "actual_sha256": "b0c345731954adf3063842f984f840295a27f3ec07512d3ef7ddfe2a83d0bdc6",
+          "status": "CONFERE"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-02/relatorio_pacote_b_proveniencia_auditoria_integral_v3.md",
+          "declared_sha256": "797fb586998a92ac2c5d2c9b97ea706b1c39388e0929c44bb8e020fb67bc3109",
+          "actual_sha256": "797fb586998a92ac2c5d2c9b97ea706b1c39388e0929c44bb8e020fb67bc3109",
+          "status": "CONFERE"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-02/indice_referencias_pacote_b_v3.json",
+          "declared_sha256": "1be4defc47e6e332e5ed26a65d2185dab8528fda4bb3cdc5010c18626e606f6a",
+          "actual_sha256": "1be4defc47e6e332e5ed26a65d2185dab8528fda4bb3cdc5010c18626e606f6a",
+          "status": "CONFERE"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-02/auditar_proveniencia_integral_v3.py",
+          "declared_sha256": "16d042d910369e69ac0b18c518c452da956d47577b271bda9ee280b2c6d3b68b",
+          "actual_sha256": "16d042d910369e69ac0b18c518c452da956d47577b271bda9ee280b2c6d3b68b",
+          "status": "CONFERE"
+        }
+      ]
+    },
+    "WP03_v1": {
+      "status": "VALIDO",
+      "json_validated": true,
+      "markdown_derived": true,
+      "governance_preserved": true,
+      "deliverable_hashes": [
+        {
+          "path": "research_outputs/MP-01.24.1/WP-03/pacote_c_identidade_equivalencia_espacial_v1.json",
+          "status": "CONFERE",
+          "sha256": "2f8d8bba88b933b9ce62dd772a48a3985b7d576c9530b23d77518f7e2a45ab7f"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-03/relatorio_pacote_c_identidade_equivalencia_espacial_v1.md",
+          "status": "CONFERE",
+          "sha256": "f110340159ef2cb57d275ab364f9133744dcc71908b7753d31cc8d6ba70cf7d2"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-03/indice_referencias_pacote_c_v1.json",
+          "status": "CONFERE",
+          "sha256": "3596e2e6db36172318008aa6427ca27bcc1527517b9d027b54ab13f1085f43cd"
+        },
+        {
+          "path": "research_outputs/MP-01.24.1/WP-03/evidencia_execucao_wp03_v1.json",
+          "status": "CONFERE",
+          "sha256": "694b5d2feb8ac9e7191e86a27de3328e4a1fda24582d60b3711a42b77643c824"
+        }
+      ]
+    },
+    "WP03_manifest_sha256": "43632d2f4398a248d8efd742dde27429cac13cee1ec073c29db437a28d9062a0"
+  },
+  "scope": {
+    "candidates": [
+      "P9",
+      "P10",
+      "P11"
+    ],
+    "sources": [
+      {
+        "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+        "status": "PRESENTE",
+        "size_bytes": 281881,
+        "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+      },
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+        "status": "PRESENTE",
+        "size_bytes": 14091,
+        "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+      },
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+        "status": "PRESENTE",
+        "size_bytes": 13961,
+        "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+      },
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+        "status": "PRESENTE",
+        "size_bytes": 14070,
+        "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-01/pacote_a_governanca_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 29010,
+        "sha256": "9891337e8d70ee4572e8a18695370d99c4ba3f33cb1c66248ac31b5f8cd50ee3"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-01/registro_decisoes_metodologicas_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 16823,
+        "sha256": "36230fc5d6a50c4b990aa47f34c9276545f758485bb463ada38607148bced250"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-02/indice_referencias_pacote_b_v3.json",
+        "status": "PRESENTE",
+        "size_bytes": 1374,
+        "sha256": "1be4defc47e6e332e5ed26a65d2185dab8528fda4bb3cdc5010c18626e606f6a"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-02/manifesto_integridade_pacote_b_v3.json",
+        "status": "PRESENTE",
+        "size_bytes": 35981,
+        "sha256": "85d34997e0e8d3d5bdca562198b63d39e98bbde4d7e6e63c6902beb358a8677c"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-02/pacote_b_proveniencia_auditoria_integral_v3.json",
+        "status": "PRESENTE",
+        "size_bytes": 71331,
+        "sha256": "b0c345731954adf3063842f984f840295a27f3ec07512d3ef7ddfe2a83d0bdc6"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-02/relatorio_pacote_b_proveniencia_auditoria_integral_v3.md",
+        "status": "PRESENTE",
+        "size_bytes": 6200,
+        "sha256": "797fb586998a92ac2c5d2c9b97ea706b1c39388e0929c44bb8e020fb67bc3109"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/evidencia_execucao_wp03_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 3287,
+        "sha256": "694b5d2feb8ac9e7191e86a27de3328e4a1fda24582d60b3711a42b77643c824"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/indice_referencias_pacote_c_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 2899,
+        "sha256": "3596e2e6db36172318008aa6427ca27bcc1527517b9d027b54ab13f1085f43cd"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/manifesto_integridade_pacote_c_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 10121,
+        "sha256": "43632d2f4398a248d8efd742dde27429cac13cee1ec073c29db437a28d9062a0"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/pacote_c_identidade_equivalencia_espacial_v1.json",
+        "status": "PRESENTE",
+        "size_bytes": 64170,
+        "sha256": "2f8d8bba88b933b9ce62dd772a48a3985b7d576c9530b23d77518f7e2a45ab7f"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/WP-03/relatorio_pacote_c_identidade_equivalencia_espacial_v1.md",
+        "status": "PRESENTE",
+        "size_bytes": 6508,
+        "sha256": "f110340159ef2cb57d275ab364f9133744dcc71908b7753d31cc8d6ba70cf7d2"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/matriz_compatibilidade_mp0124_2.json",
+        "status": "PRESENTE",
+        "size_bytes": 22841,
+        "sha256": "5e6c776ce6955c0804e0b9fefb4f6f7043a14e542157e04bccb56c9839264242"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/plano_saneamento_mp0124_4.json",
+        "status": "PRESENTE",
+        "size_bytes": 14624,
+        "sha256": "0af236b65e2d35114b02b65ca460a1f04920ba5396ffa2aebb96c427a0bc2cac"
+      },
+      {
+        "path": "research_outputs/MP-01.24.1/registro_pendencias_mp0124_3.json",
+        "status": "PRESENTE",
+        "size_bytes": 10037,
+        "sha256": "23b2889d2033dba5bc9cdc68f9aa30f634b1a790d1a48597109233b0cd2dc3c3"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/MANIFESTO_VINCULACAO_RAW_STAGING_P10_P11_V1_20261128.json",
+        "status": "PRESENTE",
+        "size_bytes": 4903,
+        "sha256": "f8ccdddba455652fbf5148a82ff049d353445b829df56422a6e4a972742222b8"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+        "status": "PRESENTE",
+        "size_bytes": 268615,
+        "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P10/staging_p10_resultado.json",
+        "status": "PRESENTE",
+        "size_bytes": 2792,
+        "sha256": "a5b584b09a4ea731d5b0a6c68fb012e327cbbfc8c34f5247e8aa05795c88163f"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+        "status": "PRESENTE",
+        "size_bytes": 265797,
+        "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/P11/staging_p11_resultado.json",
+        "status": "PRESENTE",
+        "size_bytes": 845,
+        "sha256": "688650bb1f4220d5adda4db250a32e4cd4284d3e72379a9a9ed6ae8a6eb995c3"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/RELATORIO_ELEGIBILIDADE_CIENTIFICA_P10_SUPLEMENTAR_P11_V5_20261128.json",
+        "status": "PRESENTE",
+        "size_bytes": 39900,
+        "sha256": "320970dc4025a76f8e2147921a3cd39c5797e3212803def3ebb1c58486923239"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/RELATORIO_EVIDENCIAS_PRIMARIAS_P10_P11_20261128_190411.json",
+        "status": "PRESENTE",
+        "size_bytes": 21248,
+        "sha256": "438f9ee2d6bf1cb07271d993c92389a28ff993bd15ec16169b153c42de178227"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/RELATORIO_EVIDENCIA_SPACIAL_TEMPORAL_PARES_V4_20261128.json",
+        "status": "PRESENTE",
+        "size_bytes": 38815,
+        "sha256": "56077f0edf00ca446b90d88c4aa0119efe7d54e796304b88c34f17cda8a967b2"
+      },
+      {
+        "path": "research_outputs/PVCA-01.1/staging_p9_resultado.json",
+        "status": "PRESENTE",
+        "size_bytes": 2833,
+        "sha256": "565cb08bee2102cbbf5303b7eb219c7c7860fe6f563ac822f43d868c5255324f"
+      }
+    ],
+    "missing_references": []
+  },
+  "time_contract": {
+    "run_datetime": "model initialization reference; source string preserved",
+    "forecast_datetime": "valid time represented by each hourly output",
+    "timezone_policy": "timestamp with explicit offset is normalized; naive values are normalized only when a timezone is explicitly declared or official run semantics establish UTC",
+    "no_interpolation_or_shifting": true,
+    "official_documentation": [
+      {
+        "title": "Open-Meteo Single Runs API",
+        "url": "https://open-meteo.com/en/docs/single-runs-api",
+        "version": "documentation page; no release number displayed",
+        "accessed_date": "2026-12-01",
+        "claim": "run identifies the UTC initialization datetime; valid forecast outputs are distinct from initialization time."
+      }
+    ]
+  },
+  "candidates": {
+    "P9": {
+      "candidate": "P9",
+      "raw_file": {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+        "field": "run/payload.hourly.time",
+        "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+      },
+      "staging_file": {
+        "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+        "field": "run_datetime/forecast_datetime/timezone",
+        "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+      },
+      "primary_link_status": "COMPROVADO",
+      "raw_staging_temporal_match": "COMPROVADO",
+      "run_datetime": {
+        "raw": {
+          "field": "run",
+          "original": "2026-10-03T00:00",
+          "timezone_declared": null,
+          "state": "COMPROVADO",
+          "parse": {
+            "original": "2026-10-03T00:00",
+            "timezone_declarado": null,
+            "status": "INGENUO_SEM_ORIGEM_DE_FUSO",
+            "utc": "2026-10-03T00:00:00+00:00",
+            "local": null,
+            "normalizacao": "UTC aplicado pela semântica documentada do parâmetro run; o valor RAW não contém offset explícito.",
+            "timestamp_original_ingenuo": true
+          },
+          "documented_semantics": "Single Runs API defines run as the UTC model initialization datetime."
+        },
+        "staging_values": [
+          "2026-10-03T00:00"
+        ],
+        "staging_utc_values": [
+          "2026-10-03T00:00:00+00:00"
+        ],
+        "consistent": true,
+        "time_reference_utc": "Single Runs API run parameter is UTC initialization; source value remains unchanged."
+      },
+      "forecast_datetime": {
+        "raw_samples": [
+          "2026-10-03T00:00",
+          "2026-10-03T01:00"
+        ],
+        "staging_samples": [
+          "2026-10-03T00:00",
+          "2026-10-03T01:00"
+        ],
+        "raw_representation": "sem offset explícito",
+        "declared_timezone": "GMT",
+        "utc_offset_seconds": 0,
+        "raw_distinct_instants": 48,
+        "staging_distinct_instants": 48
+      },
+      "reference_run_utc": "2026-10-03T00:00:00+00:00",
+      "horizon_hours": {
+        "first": 0.0,
+        "last": 47.0,
+        "duration": 47.0
+      },
+      "record_counts": {
+        "staging_rows": 672,
+        "raw_hourly_times": 48,
+        "raw_records_expected": 672,
+        "raw_hourly_variables": {
+          "temperature_2m": 48,
+          "relative_humidity_2m": 48,
+          "dew_point_2m": 48,
+          "precipitation": 48,
+          "wind_speed_10m": 48,
+          "wind_direction_10m": 48,
+          "pressure_msl": 48,
+          "surface_pressure": 48,
+          "cape": 48,
+          "temperature_850hPa": 48,
+          "relative_humidity_850hPa": 48,
+          "geopotential_height_850hPa": 48,
+          "temperature_500hPa": 48,
+          "geopotential_height_500hPa": 48
+        },
+        "forecast_instants_proven": 48
+      },
+      "window_utc": {
+        "start": "2026-10-03T00:00:00+00:00",
+        "end": "2026-10-04T23:00:00+00:00",
+        "instants": [
+          "2026-10-03T00:00:00+00:00",
+          "2026-10-03T01:00:00+00:00",
+          "2026-10-03T02:00:00+00:00",
+          "2026-10-03T03:00:00+00:00",
+          "2026-10-03T04:00:00+00:00",
+          "2026-10-03T05:00:00+00:00",
+          "2026-10-03T06:00:00+00:00",
+          "2026-10-03T07:00:00+00:00",
+          "2026-10-03T08:00:00+00:00",
+          "2026-10-03T09:00:00+00:00",
+          "2026-10-03T10:00:00+00:00",
+          "2026-10-03T11:00:00+00:00",
+          "2026-10-03T12:00:00+00:00",
+          "2026-10-03T13:00:00+00:00",
+          "2026-10-03T14:00:00+00:00",
+          "2026-10-03T15:00:00+00:00",
+          "2026-10-03T16:00:00+00:00",
+          "2026-10-03T17:00:00+00:00",
+          "2026-10-03T18:00:00+00:00",
+          "2026-10-03T19:00:00+00:00",
+          "2026-10-03T20:00:00+00:00",
+          "2026-10-03T21:00:00+00:00",
+          "2026-10-03T22:00:00+00:00",
+          "2026-10-03T23:00:00+00:00",
+          "2026-10-04T00:00:00+00:00",
+          "2026-10-04T01:00:00+00:00",
+          "2026-10-04T02:00:00+00:00",
+          "2026-10-04T03:00:00+00:00",
+          "2026-10-04T04:00:00+00:00",
+          "2026-10-04T05:00:00+00:00",
+          "2026-10-04T06:00:00+00:00",
+          "2026-10-04T07:00:00+00:00",
+          "2026-10-04T08:00:00+00:00",
+          "2026-10-04T09:00:00+00:00",
+          "2026-10-04T10:00:00+00:00",
+          "2026-10-04T11:00:00+00:00",
+          "2026-10-04T12:00:00+00:00",
+          "2026-10-04T13:00:00+00:00",
+          "2026-10-04T14:00:00+00:00",
+          "2026-10-04T15:00:00+00:00",
+          "2026-10-04T16:00:00+00:00",
+          "2026-10-04T17:00:00+00:00",
+          "2026-10-04T18:00:00+00:00",
+          "2026-10-04T19:00:00+00:00",
+          "2026-10-04T20:00:00+00:00",
+          "2026-10-04T21:00:00+00:00",
+          "2026-10-04T22:00:00+00:00",
+          "2026-10-04T23:00:00+00:00"
+        ],
+        "duration_seconds": 169200.0
+      },
+      "cadence": {
+        "frequency_seconds": 3600,
+        "frequency_counts_seconds": {
+          "3600": 47
+        },
+        "gaps": []
+      },
+      "duplicates": {
+        "raw_time_values": 0,
+        "staging_timestamp_variable_keys": 0
+      },
+      "classifications": {
+        "temporal_integrity": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+            },
+            {
+              "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+            }
+          ],
+          "justification": "Integridade temporal exige vínculo RAW/staging, run conciliado e sequência temporal coerente."
+        },
+        "temporal_provenance": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/MANIFESTO_VINCULACAO_RAW_STAGING_P10_P11_V1_20261128.json",
+              "field": "pacotes.P9",
+              "sha256": "f8ccdddba455652fbf5148a82ff049d353445b829df56422a6e4a972742222b8"
+            }
+          ],
+          "justification": "Resposta original e vínculo de proveniência disponíveis; proveniência declarada no RAW permanece separada do endpoint e do manifesto."
+        },
+        "timestamp_validity": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+            },
+            {
+              "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+            },
+            {
+              "title": "Open-Meteo Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "accessed_date": "2026-12-01",
+              "claim": "run identifies the UTC initialization datetime; valid forecast outputs are distinct from initialization time."
+            }
+          ],
+          "justification": "run e forecast_datetime foram analisados separadamente; horários sem offset não foram presumidos sem timezone declarado ou sem semântica UTC documentada."
+        },
+        "timezone_declaration": {
+          "status": "PARCIALMENTE_COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+            },
+            {
+              "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+            }
+          ],
+          "justification": "Timezone e offset registrados no payload e staging; convenções lexicais distintas permanecem visíveis nos valores originais."
+        },
+        "temporal_coverage": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+            },
+            {
+              "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+            }
+          ],
+          "justification": "Cobertura deriva dos instantes horários presentes e conciliados entre resposta original e staging."
+        },
+        "forecast_horizon": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+            },
+            {
+              "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+            },
+            {
+              "title": "Open-Meteo Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "accessed_date": "2026-12-01",
+              "claim": "run identifies the UTC initialization datetime; valid forecast outputs are distinct from initialization time."
+            }
+          ],
+          "justification": "Horizonte calculado como forecast_datetime menos run_datetime UTC, sem deslocar instantes."
+        },
+        "raw_staging_consistency": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+            },
+            {
+              "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+            }
+          ],
+          "justification": "Compara conjuntos de forecast_datetime UTC e run_datetime após parsing; o vínculo de conteúdo/hash existente também é exigido."
+        }
+      }
+    },
+    "P10": {
+      "candidate": "P10",
+      "raw_file": {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+        "field": "run/payload.hourly.time",
+        "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+      },
+      "staging_file": {
+        "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+        "field": "run_datetime/forecast_datetime/timezone",
+        "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+      },
+      "primary_link_status": "COMPROVADO",
+      "raw_staging_temporal_match": "COMPROVADO",
+      "run_datetime": {
+        "raw": {
+          "field": "run",
+          "original": "2026-04-02T00:00",
+          "timezone_declared": null,
+          "state": "COMPROVADO",
+          "parse": {
+            "original": "2026-04-02T00:00",
+            "timezone_declarado": null,
+            "status": "INGENUO_SEM_ORIGEM_DE_FUSO",
+            "utc": "2026-04-02T00:00:00+00:00",
+            "local": null,
+            "normalizacao": "UTC aplicado pela semântica documentada do parâmetro run; o valor RAW não contém offset explícito.",
+            "timestamp_original_ingenuo": true
+          },
+          "documented_semantics": "Single Runs API defines run as the UTC model initialization datetime."
+        },
+        "staging_values": [
+          "2026-04-02T00:00:00+00:00"
+        ],
+        "staging_utc_values": [
+          "2026-04-02T00:00:00+00:00"
+        ],
+        "consistent": true,
+        "time_reference_utc": "Single Runs API run parameter is UTC initialization; source value remains unchanged."
+      },
+      "forecast_datetime": {
+        "raw_samples": [
+          "2026-04-02T00:00",
+          "2026-04-02T01:00"
+        ],
+        "staging_samples": [
+          "2026-04-02T00:00:00Z",
+          "2026-04-02T01:00:00Z"
+        ],
+        "raw_representation": "sem offset explícito",
+        "declared_timezone": "GMT",
+        "utc_offset_seconds": 0,
+        "raw_distinct_instants": 48,
+        "staging_distinct_instants": 48
+      },
+      "reference_run_utc": "2026-04-02T00:00:00+00:00",
+      "horizon_hours": {
+        "first": 0.0,
+        "last": 47.0,
+        "duration": 47.0
+      },
+      "record_counts": {
+        "staging_rows": 672,
+        "raw_hourly_times": 48,
+        "raw_records_expected": 672,
+        "raw_hourly_variables": {
+          "temperature_2m": 48,
+          "relative_humidity_2m": 48,
+          "dew_point_2m": 48,
+          "precipitation": 48,
+          "wind_speed_10m": 48,
+          "wind_direction_10m": 48,
+          "pressure_msl": 48,
+          "surface_pressure": 48,
+          "cape": 48,
+          "temperature_850hPa": 48,
+          "relative_humidity_850hPa": 48,
+          "geopotential_height_850hPa": 48,
+          "temperature_500hPa": 48,
+          "geopotential_height_500hPa": 48
+        },
+        "forecast_instants_proven": 48
+      },
+      "window_utc": {
+        "start": "2026-04-02T00:00:00+00:00",
+        "end": "2026-04-03T23:00:00+00:00",
+        "instants": [
+          "2026-04-02T00:00:00+00:00",
+          "2026-04-02T01:00:00+00:00",
+          "2026-04-02T02:00:00+00:00",
+          "2026-04-02T03:00:00+00:00",
+          "2026-04-02T04:00:00+00:00",
+          "2026-04-02T05:00:00+00:00",
+          "2026-04-02T06:00:00+00:00",
+          "2026-04-02T07:00:00+00:00",
+          "2026-04-02T08:00:00+00:00",
+          "2026-04-02T09:00:00+00:00",
+          "2026-04-02T10:00:00+00:00",
+          "2026-04-02T11:00:00+00:00",
+          "2026-04-02T12:00:00+00:00",
+          "2026-04-02T13:00:00+00:00",
+          "2026-04-02T14:00:00+00:00",
+          "2026-04-02T15:00:00+00:00",
+          "2026-04-02T16:00:00+00:00",
+          "2026-04-02T17:00:00+00:00",
+          "2026-04-02T18:00:00+00:00",
+          "2026-04-02T19:00:00+00:00",
+          "2026-04-02T20:00:00+00:00",
+          "2026-04-02T21:00:00+00:00",
+          "2026-04-02T22:00:00+00:00",
+          "2026-04-02T23:00:00+00:00",
+          "2026-04-03T00:00:00+00:00",
+          "2026-04-03T01:00:00+00:00",
+          "2026-04-03T02:00:00+00:00",
+          "2026-04-03T03:00:00+00:00",
+          "2026-04-03T04:00:00+00:00",
+          "2026-04-03T05:00:00+00:00",
+          "2026-04-03T06:00:00+00:00",
+          "2026-04-03T07:00:00+00:00",
+          "2026-04-03T08:00:00+00:00",
+          "2026-04-03T09:00:00+00:00",
+          "2026-04-03T10:00:00+00:00",
+          "2026-04-03T11:00:00+00:00",
+          "2026-04-03T12:00:00+00:00",
+          "2026-04-03T13:00:00+00:00",
+          "2026-04-03T14:00:00+00:00",
+          "2026-04-03T15:00:00+00:00",
+          "2026-04-03T16:00:00+00:00",
+          "2026-04-03T17:00:00+00:00",
+          "2026-04-03T18:00:00+00:00",
+          "2026-04-03T19:00:00+00:00",
+          "2026-04-03T20:00:00+00:00",
+          "2026-04-03T21:00:00+00:00",
+          "2026-04-03T22:00:00+00:00",
+          "2026-04-03T23:00:00+00:00"
+        ],
+        "duration_seconds": 169200.0
+      },
+      "cadence": {
+        "frequency_seconds": 3600,
+        "frequency_counts_seconds": {
+          "3600": 47
+        },
+        "gaps": []
+      },
+      "duplicates": {
+        "raw_time_values": 0,
+        "staging_timestamp_variable_keys": 0
+      },
+      "classifications": {
+        "temporal_integrity": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+            }
+          ],
+          "justification": "Integridade temporal exige vínculo RAW/staging, run conciliado e sequência temporal coerente."
+        },
+        "temporal_provenance": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/MANIFESTO_VINCULACAO_RAW_STAGING_P10_P11_V1_20261128.json",
+              "field": "pacotes.P10",
+              "sha256": "f8ccdddba455652fbf5148a82ff049d353445b829df56422a6e4a972742222b8"
+            }
+          ],
+          "justification": "Resposta original e vínculo de proveniência disponíveis; proveniência declarada no RAW permanece separada do endpoint e do manifesto."
+        },
+        "timestamp_validity": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+            },
+            {
+              "title": "Open-Meteo Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "accessed_date": "2026-12-01",
+              "claim": "run identifies the UTC initialization datetime; valid forecast outputs are distinct from initialization time."
+            }
+          ],
+          "justification": "run e forecast_datetime foram analisados separadamente; horários sem offset não foram presumidos sem timezone declarado ou sem semântica UTC documentada."
+        },
+        "timezone_declaration": {
+          "status": "PARCIALMENTE_COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+            }
+          ],
+          "justification": "Timezone e offset registrados no payload e staging; convenções lexicais distintas permanecem visíveis nos valores originais."
+        },
+        "temporal_coverage": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+            }
+          ],
+          "justification": "Cobertura deriva dos instantes horários presentes e conciliados entre resposta original e staging."
+        },
+        "forecast_horizon": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+            },
+            {
+              "title": "Open-Meteo Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "accessed_date": "2026-12-01",
+              "claim": "run identifies the UTC initialization datetime; valid forecast outputs are distinct from initialization time."
+            }
+          ],
+          "justification": "Horizonte calculado como forecast_datetime menos run_datetime UTC, sem deslocar instantes."
+        },
+        "raw_staging_consistency": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+            }
+          ],
+          "justification": "Compara conjuntos de forecast_datetime UTC e run_datetime após parsing; o vínculo de conteúdo/hash existente também é exigido."
+        }
+      }
+    },
+    "P11": {
+      "candidate": "P11",
+      "raw_file": {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+        "field": "run/payload.hourly.time",
+        "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+      },
+      "staging_file": {
+        "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+        "field": "run_datetime/forecast_datetime/timezone",
+        "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+      },
+      "primary_link_status": "COMPROVADO",
+      "raw_staging_temporal_match": "COMPROVADO",
+      "run_datetime": {
+        "raw": {
+          "field": "run",
+          "original": "2026-04-15T00:00",
+          "timezone_declared": null,
+          "state": "COMPROVADO",
+          "parse": {
+            "original": "2026-04-15T00:00",
+            "timezone_declarado": null,
+            "status": "INGENUO_SEM_ORIGEM_DE_FUSO",
+            "utc": "2026-04-15T00:00:00+00:00",
+            "local": null,
+            "normalizacao": "UTC aplicado pela semântica documentada do parâmetro run; o valor RAW não contém offset explícito.",
+            "timestamp_original_ingenuo": true
+          },
+          "documented_semantics": "Single Runs API defines run as the UTC model initialization datetime."
+        },
+        "staging_values": [
+          "2026-04-15T00:00:00+00:00"
+        ],
+        "staging_utc_values": [
+          "2026-04-15T00:00:00+00:00"
+        ],
+        "consistent": true,
+        "time_reference_utc": "Single Runs API run parameter is UTC initialization; source value remains unchanged."
+      },
+      "forecast_datetime": {
+        "raw_samples": [
+          "2026-04-15T00:00",
+          "2026-04-15T01:00"
+        ],
+        "staging_samples": [
+          "2026-04-15T00:00:00Z",
+          "2026-04-15T01:00:00Z"
+        ],
+        "raw_representation": "sem offset explícito",
+        "declared_timezone": "GMT",
+        "utc_offset_seconds": 0,
+        "raw_distinct_instants": 48,
+        "staging_distinct_instants": 48
+      },
+      "reference_run_utc": "2026-04-15T00:00:00+00:00",
+      "horizon_hours": {
+        "first": 0.0,
+        "last": 47.0,
+        "duration": 47.0
+      },
+      "record_counts": {
+        "staging_rows": 672,
+        "raw_hourly_times": 48,
+        "raw_records_expected": 672,
+        "raw_hourly_variables": {
+          "temperature_2m": 48,
+          "relative_humidity_2m": 48,
+          "dew_point_2m": 48,
+          "precipitation": 48,
+          "wind_speed_10m": 48,
+          "wind_direction_10m": 48,
+          "pressure_msl": 48,
+          "surface_pressure": 48,
+          "cape": 48,
+          "temperature_850hPa": 48,
+          "relative_humidity_850hPa": 48,
+          "geopotential_height_850hPa": 48,
+          "temperature_500hPa": 48,
+          "geopotential_height_500hPa": 48
+        },
+        "forecast_instants_proven": 48
+      },
+      "window_utc": {
+        "start": "2026-04-15T00:00:00+00:00",
+        "end": "2026-04-16T23:00:00+00:00",
+        "instants": [
+          "2026-04-15T00:00:00+00:00",
+          "2026-04-15T01:00:00+00:00",
+          "2026-04-15T02:00:00+00:00",
+          "2026-04-15T03:00:00+00:00",
+          "2026-04-15T04:00:00+00:00",
+          "2026-04-15T05:00:00+00:00",
+          "2026-04-15T06:00:00+00:00",
+          "2026-04-15T07:00:00+00:00",
+          "2026-04-15T08:00:00+00:00",
+          "2026-04-15T09:00:00+00:00",
+          "2026-04-15T10:00:00+00:00",
+          "2026-04-15T11:00:00+00:00",
+          "2026-04-15T12:00:00+00:00",
+          "2026-04-15T13:00:00+00:00",
+          "2026-04-15T14:00:00+00:00",
+          "2026-04-15T15:00:00+00:00",
+          "2026-04-15T16:00:00+00:00",
+          "2026-04-15T17:00:00+00:00",
+          "2026-04-15T18:00:00+00:00",
+          "2026-04-15T19:00:00+00:00",
+          "2026-04-15T20:00:00+00:00",
+          "2026-04-15T21:00:00+00:00",
+          "2026-04-15T22:00:00+00:00",
+          "2026-04-15T23:00:00+00:00",
+          "2026-04-16T00:00:00+00:00",
+          "2026-04-16T01:00:00+00:00",
+          "2026-04-16T02:00:00+00:00",
+          "2026-04-16T03:00:00+00:00",
+          "2026-04-16T04:00:00+00:00",
+          "2026-04-16T05:00:00+00:00",
+          "2026-04-16T06:00:00+00:00",
+          "2026-04-16T07:00:00+00:00",
+          "2026-04-16T08:00:00+00:00",
+          "2026-04-16T09:00:00+00:00",
+          "2026-04-16T10:00:00+00:00",
+          "2026-04-16T11:00:00+00:00",
+          "2026-04-16T12:00:00+00:00",
+          "2026-04-16T13:00:00+00:00",
+          "2026-04-16T14:00:00+00:00",
+          "2026-04-16T15:00:00+00:00",
+          "2026-04-16T16:00:00+00:00",
+          "2026-04-16T17:00:00+00:00",
+          "2026-04-16T18:00:00+00:00",
+          "2026-04-16T19:00:00+00:00",
+          "2026-04-16T20:00:00+00:00",
+          "2026-04-16T21:00:00+00:00",
+          "2026-04-16T22:00:00+00:00",
+          "2026-04-16T23:00:00+00:00"
+        ],
+        "duration_seconds": 169200.0
+      },
+      "cadence": {
+        "frequency_seconds": 3600,
+        "frequency_counts_seconds": {
+          "3600": 47
+        },
+        "gaps": []
+      },
+      "duplicates": {
+        "raw_time_values": 0,
+        "staging_timestamp_variable_keys": 0
+      },
+      "classifications": {
+        "temporal_integrity": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+            }
+          ],
+          "justification": "Integridade temporal exige vínculo RAW/staging, run conciliado e sequência temporal coerente."
+        },
+        "temporal_provenance": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/MANIFESTO_VINCULACAO_RAW_STAGING_P10_P11_V1_20261128.json",
+              "field": "pacotes.P11",
+              "sha256": "f8ccdddba455652fbf5148a82ff049d353445b829df56422a6e4a972742222b8"
+            }
+          ],
+          "justification": "Resposta original e vínculo de proveniência disponíveis; proveniência declarada no RAW permanece separada do endpoint e do manifesto."
+        },
+        "timestamp_validity": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+            },
+            {
+              "title": "Open-Meteo Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "accessed_date": "2026-12-01",
+              "claim": "run identifies the UTC initialization datetime; valid forecast outputs are distinct from initialization time."
+            }
+          ],
+          "justification": "run e forecast_datetime foram analisados separadamente; horários sem offset não foram presumidos sem timezone declarado ou sem semântica UTC documentada."
+        },
+        "timezone_declaration": {
+          "status": "PARCIALMENTE_COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+            }
+          ],
+          "justification": "Timezone e offset registrados no payload e staging; convenções lexicais distintas permanecem visíveis nos valores originais."
+        },
+        "temporal_coverage": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+            }
+          ],
+          "justification": "Cobertura deriva dos instantes horários presentes e conciliados entre resposta original e staging."
+        },
+        "forecast_horizon": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+            },
+            {
+              "title": "Open-Meteo Single Runs API",
+              "url": "https://open-meteo.com/en/docs/single-runs-api",
+              "accessed_date": "2026-12-01",
+              "claim": "run identifies the UTC initialization datetime; valid forecast outputs are distinct from initialization time."
+            }
+          ],
+          "justification": "Horizonte calculado como forecast_datetime menos run_datetime UTC, sem deslocar instantes."
+        },
+        "raw_staging_consistency": {
+          "status": "COMPROVADO",
+          "evidence": [
+            {
+              "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+              "field": "run/payload.hourly.time",
+              "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+            },
+            {
+              "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+              "field": "run_datetime/forecast_datetime/timezone",
+              "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+            }
+          ],
+          "justification": "Compara conjuntos de forecast_datetime UTC e run_datetime após parsing; o vínculo de conteúdo/hash existente também é exigido."
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "pair": "P9/P10",
+      "classification": "SEM_SOBREPOSICAO_NA_JANELA_DOCUMENTADA",
+      "verified_common_instants_utc": [],
+      "intersection": {
+        "start": null,
+        "end": null,
+        "instant_count": 0,
+        "duration_seconds": null
+      },
+      "window_intersection_is_current_records_only": true,
+      "run_difference_seconds_left_minus_right": 15897600.0,
+      "horizon_difference_hours": {
+        "start_left_minus_right": 0.0,
+        "end_left_minus_right": 0.0
+      },
+      "source_evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "run/payload.hourly.time",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "run_datetime/forecast_datetime/timezone",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "run/payload.hourly.time",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "run_datetime/forecast_datetime/timezone",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        }
+      ],
+      "scientific_pair_decision_preserved": "NAO_APTO",
+      "scientific_eligibility": "NOT_EVALUATED_BY_TEMPORAL_OVERLAP",
+      "quantitative_comparison": "BLOQUEADA",
+      "interpretation_limit": "A ausência nas janelas arquivadas não declara incompatibilidade permanente entre fontes/modelos."
+    },
+    {
+      "pair": "P9/P11",
+      "classification": "SEM_SOBREPOSICAO_NA_JANELA_DOCUMENTADA",
+      "verified_common_instants_utc": [],
+      "intersection": {
+        "start": null,
+        "end": null,
+        "instant_count": 0,
+        "duration_seconds": null
+      },
+      "window_intersection_is_current_records_only": true,
+      "run_difference_seconds_left_minus_right": 14774400.0,
+      "horizon_difference_hours": {
+        "start_left_minus_right": 0.0,
+        "end_left_minus_right": 0.0
+      },
+      "source_evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "run/payload.hourly.time",
+          "sha256": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068"
+        },
+        {
+          "path": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+          "field": "run_datetime/forecast_datetime/timezone",
+          "sha256": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "run/payload.hourly.time",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "run_datetime/forecast_datetime/timezone",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ],
+      "scientific_pair_decision_preserved": "NAO_APTO",
+      "scientific_eligibility": "NOT_EVALUATED_BY_TEMPORAL_OVERLAP",
+      "quantitative_comparison": "BLOQUEADA",
+      "interpretation_limit": "A ausência nas janelas arquivadas não declara incompatibilidade permanente entre fontes/modelos."
+    },
+    {
+      "pair": "P10/P11",
+      "classification": "SEM_SOBREPOSICAO_NA_JANELA_DOCUMENTADA",
+      "verified_common_instants_utc": [],
+      "intersection": {
+        "start": null,
+        "end": null,
+        "instant_count": 0,
+        "duration_seconds": null
+      },
+      "window_intersection_is_current_records_only": true,
+      "run_difference_seconds_left_minus_right": -1123200.0,
+      "horizon_difference_hours": {
+        "start_left_minus_right": 0.0,
+        "end_left_minus_right": 0.0
+      },
+      "source_evidence": [
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+          "field": "run/payload.hourly.time",
+          "sha256": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P10/staging_p10.json",
+          "field": "run_datetime/forecast_datetime/timezone",
+          "sha256": "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+        },
+        {
+          "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+          "field": "run/payload.hourly.time",
+          "sha256": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285"
+        },
+        {
+          "path": "research_outputs/PVCA-01.1/P11/staging_p11.json",
+          "field": "run_datetime/forecast_datetime/timezone",
+          "sha256": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+        }
+      ],
+      "scientific_pair_decision_preserved": "NAO_APTO",
+      "scientific_eligibility": "NOT_EVALUATED_BY_TEMPORAL_OVERLAP",
+      "quantitative_comparison": "BLOQUEADA",
+      "interpretation_limit": "A ausência nas janelas arquivadas não declara incompatibilidade permanente entre fontes/modelos."
+    }
+  ],
+  "governance": {
+    "pair_decisions_preserved": {
+      "P10/P11": "NAO_APTO",
+      "P9/P10": "NAO_APTO",
+      "P9/P11": "NAO_APTO"
+    },
+    "global_decision_preserved": "NENHUM_PAR_APTO",
+    "quantitative_comparison_preserved": "BLOQUEADA",
+    "COND-04": {
+      "plan_status": "PENDENTE_DE_EVIDENCIA",
+      "assessment": "PENDENTE_NAO_SATISFEITA: as três janelas atuais não se intersectam; adequação da janela requer desenho e aprovação metodológica WP-01."
+    },
+    "IMP-01": {
+      "status": "CONFIRMADO_NAS_JANELAS_DOCUMENTADAS",
+      "assessment": "As janelas verificadas não se sobrepõem; esta conclusão é limitada aos registros atuais e não implica incompatibilidade permanente."
+    },
+    "IMP-04": {
+      "status": "PARCIALMENTE_REDUZIDO",
+      "assessment": "run e forecast_datetime são parseáveis e ligados aos registros; representação sem offset no RAW e DM-06 pendente impedem homologar convenção temporal."
+    },
+    "methodological_decisions_DM06_DM07": "PENDENTE_DE_DEFINICAO",
+    "scientific_approval": false,
+    "pair_decisions_not_promoted": true
+  },
+  "reconciler_reference": {
+    "existing_contract_schema": "pvca01_1_elegibilidade_cientifica_p10_suplementar_p11.v1",
+    "prior_temporal_pair_statuses": [
+      {
+        "pair": "P9/P10",
+        "status": "SEM_SOBREPOSICAO_NAS_JANELAS_REGISTRADAS"
+      },
+      {
+        "pair": "P9/P11",
+        "status": "SEM_SOBREPOSICAO_NAS_JANELAS_REGISTRADAS"
+      },
+      {
+        "pair": "P10/P11",
+        "status": "SEM_SOBREPOSICAO_NAS_JANELAS_REGISTRADAS"
+      }
+    ]
+  },
+  "test_results": [
+    {
+      "suite": "wp04_especifica",
+      "command": "C:\\Users\\Walter\\agroclima-cafe\\.venv\\Scripts\\python.exe -m unittest tools.test_pvca01_1_conciliacao_governanca -k wp04",
+      "resultado": "PASSOU",
+      "exit_code": 0,
+      "summary": "Ran 12 tests in 0.389s",
+      "output_sha256": "9cc9265044603599917124b266a198bdfb784e526ffb14846298a738daa3b190",
+      "failure_excerpt": null
+    },
+    {
+      "suite": "focada_reconciliador",
+      "command": "C:\\Users\\Walter\\agroclima-cafe\\.venv\\Scripts\\python.exe -m unittest tools.test_pvca01_1_conciliacao_governanca",
+      "resultado": "PASSOU",
+      "exit_code": 0,
+      "summary": "Ran 97 tests in 30.023s",
+      "output_sha256": "21f2d59eb2914ee44274969eb7fb344cb00602429c8d74af35954f27414666f1",
+      "failure_excerpt": null
+    },
+    {
+      "suite": "regressao_PVCA01_1",
+      "command": "C:\\Users\\Walter\\agroclima-cafe\\.venv\\Scripts\\python.exe -m unittest discover -s tools -p test_pvca01_1*.py",
+      "resultado": "FALHOU",
+      "exit_code": 1,
+      "summary": "Ran 145 tests in 30.129s",
+      "output_sha256": "9da498f6971ebc439db3fabac27403018d0acbb17ba3d3c552266903ceec35ef",
+      "failure_excerpt": "de)\n    ~~~~~~~~^^^^^^^^^^^^\nPermissionError: [WinError 5] Acesso negado: 'C:\\\\Users\\\\Walter\\\\AppData\\\\Local\\\\Temp\\\\tmpkg0n6kq4\\\\research_outputs'\n\n======================================================================\nERROR: test_liberacao_indevida_rejeitada (test_pvca01_1_validar_gate_cape_v2.TestGateCapeV2.test_liberacao_indevida_rejeitada)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<frozen os>\", line 377, in walk\nPermissionError: [WinError 5] Acesso negado: 'C:\\\\Users\\\\Walter\\\\AppData\\\\Local\\\\Temp\\\\tmpkg0n6kq4'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 975, in cleanup\n    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 955, in _rmtree\n    _shutil.rmtree(name, onexc=onexc)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\shutil.py\", line 852, in rmtree\n    _rmtree_impl(path, dir_fd, onexc)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\shutil.py\", line 689, in _rmtree_unsafe\n    for dirpath, dirnames, filenames in results:\n                                        ^^^^^^^\n  File \"<frozen os>\", line 413, in walk\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\shutil.py\", line 687, in onerror\n    onexc(os.scandir, err.filename, err)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 927, in onexc\n    _resetperms(path)\n    ~~~~~~~~~~~^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 287, in _resetperms\n    _dont_follow_symlinks(_os.chmod, path, 0o700)\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 276, in _dont_follow_symlinks\n    func(path, *args, follow_symlinks=False)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nPermissionError: [WinError 5] Acesso negado: 'C:\\\\Users\\\\Walter\\\\AppData\\\\Local\\\\Temp\\\\tmpkg0n6kq4'\n\n----------------------------------------------------------------------\nRan 145 tests in 30.129s\n\nFAILED (errors=8)\n"
+    }
+  ],
+  "limitations": [
+    "Current valid-time windows are only 48 hourly instants per candidate and span 2 days; the report does not generalize beyond these archived runs.",
+    "The RAW stores forecast timestamps without explicit ISO offset and declares GMT with UTC offset zero; run uses the documented UTC run parameter semantics.",
+    "WP-01 DM-06 and DM-07 remain pending, so this audit does not approve the scientific temporal convention or comparison window.",
+    "No interpolation, artificial window, timestamp shift, or comparative metrics were used."
+  ]
+}

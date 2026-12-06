@@ -1,0 +1,32 @@
+{
+  "etapa": "MP-01.24.4",
+  "status": "PLANO_DE_SANEAMENTO_GERADO",
+  "gerado_em_utc": "2026-12-01T11:57:17.983250+00:00",
+  "fontes": [
+    {
+      "arquivo": "registro_pendencias_mp0124_3.json",
+      "caminho": "research_outputs/MP-01.24.1/registro_pendencias_mp0124_3.json",
+      "sha256": "23b2889d2033dba5bc9cdc68f9aa30f634b1a790d1a48597109233b0cd2dc3c3"
+    },
+    {
+      "arquivo": "matriz_compatibilidade_mp0124_2.json",
+      "caminho": "research_outputs/MP-01.24.1/matriz_compatibilidade_mp0124_2.json",
+      "sha256": "5e6c776ce6955c0804e0b9fefb4f6f7043a14e542157e04bccb56c9839264242"
+    }
+  ],
+  "saidas": [
+    {
+      "arquivo": "plano_saneamento_mp0124_4.json",
+      "sha256": "0af236b65e2d35114b02b65ca460a1f04920ba5396ffa2aebb96c427a0bc2cac"
+    },
+    {
+      "arquivo": "plano_saneamento_mp0124_4.md",
+      "sha256": "a4f9b9f7b1ba548e6914cee52f48c7a6efe4b753c6e3244b345f7ee7118ab52a"
+    }
+  ],
+  "quantidade_impedimentos": 8,
+  "quantidade_condicoes": 6,
+  "quantidade_vinculos": 16,
+  "quantidade_pacotes": 6,
+  "decisao_global": "NENHUM_PAR_APTO"
+}

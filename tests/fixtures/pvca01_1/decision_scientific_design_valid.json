@@ -1,0 +1,19 @@
+{
+  "schema": "pvca01_1_decisao_requisito.v1",
+  "resultado": "COMPROVADO",
+  "responsavel": "reviewer-id",
+  "justificativa": "Synthetic review recorded for software test",
+  "conteudo_validado": true,
+  "escopo": ["PVCA-01.1"],
+  "requisitos_associados": ["desenho_cientifico"],
+  "evidencias_referenciadas": [
+    {
+      "arquivo": "evidence_scientific_design.json",
+      "sha256": "aba6ade43c0e5185ef975259532a68a9c13d3036c190ab402ad3d213cd4c334f",
+      "tipo": "PROTOCOLO_CIENTIFICO",
+      "natureza": "EVIDENCIA_DOCUMENTAL",
+      "escopo": "PVCA-01.1",
+      "requisitos_associados": ["desenho_cientifico"]
+    }
+  ]
+}

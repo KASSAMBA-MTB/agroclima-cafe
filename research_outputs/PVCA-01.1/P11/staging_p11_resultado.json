@@ -1,0 +1,28 @@
+{
+  "schema": "pvca01_1_staging_resultado.v1",
+  "resultado": "APROVADO",
+  "total_registros": 672,
+  "total_variaveis": 14,
+  "total_erros": 0,
+  "variaveis": {
+    "cape": {},
+    "dew_point_2m": {},
+    "geopotential_height_500hPa": {},
+    "geopotential_height_850hPa": {},
+    "precipitation": {},
+    "pressure_msl": {},
+    "relative_humidity_2m": {},
+    "relative_humidity_850hPa": {},
+    "surface_pressure": {},
+    "temperature_2m": {},
+    "temperature_500hPa": {},
+    "temperature_850hPa": {},
+    "wind_direction_10m": {},
+    "wind_speed_10m": {}
+  },
+  "erros": [],
+  "homologacao_cientifica": false,
+  "autorizacao_operacional": false,
+  "arquivo_origem": "research_outputs\\PVCA-01.1\\P11\\staging_p11.json",
+  "sha256_origem": "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+}

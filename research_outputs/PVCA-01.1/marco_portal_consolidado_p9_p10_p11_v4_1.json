@@ -1,0 +1,55 @@
+{
+  "schema": "pvca01_1_marco_portal_p9_p10_p11.v4_1",
+  "status": "PORTAL_EXPERIMENTAL_CONSOLIDADO",
+  "gerado_em_utc": "2026-11-27T03:44:31.894430+00:00",
+  "portal_anterior": {
+    "arquivo": "research_outputs\\PVCA-01.1\\portal_analitico_consolidado_p9_p10_p11_v2.html",
+    "sha256": "e3793be729eee7fca107bbdc76426a7500b2d8867625f82efc23d0d6f6afe9f1"
+  },
+  "marco_anterior": {
+    "arquivo": "research_outputs\\PVCA-01.1\\marco_portal_consolidado_p9_p10_p11_v2.json",
+    "sha256": "e5978b978fbe41e9551b333a3e700cc4b13c87223c62463179aaefb64ebef6f3"
+  },
+  "portal": {
+    "arquivo": "research_outputs\\PVCA-01.1\\portal_analitico_consolidado_p9_p10_p11_v4.html",
+    "sha256": "4f59a87317549a6aac602564960ff27dc2d960fe796558e3afe880b66dcec72e"
+  },
+  "relatorios": [
+    {
+      "arquivo": "research_outputs\\PVCA-01.1\\P10\\portal_analitico_p10_v7.html",
+      "sha256": "0ebedaab4b2f16b3b5f5d199d9241348e060ed9ea023f2c24b756b125d9fcb4b"
+    },
+    {
+      "arquivo": "research_outputs\\PVCA-01.1\\P10\\caso_visual_p10_v7.html",
+      "sha256": "4c95a73cf8448b891e08e472863f87ccf9d64138c59cc104ddd858c3aa2ac596"
+    },
+    {
+      "arquivo": "research_outputs\\PVCA-01.1\\P10\\relatorio_visual_p10_v7.html",
+      "sha256": "3385fc60f28da036519c6b49f839fba1487122e7bd985f811996e58704196b7e"
+    },
+    {
+      "arquivo": "research_outputs\\PVCA-01.1\\P10\\explorador_temporal_p10_v2.html",
+      "sha256": "3f5083a0f187c6a4c734aa752c2fa4f3c8e2b1c1b6dc3c889177969e12b7035b"
+    },
+    {
+      "arquivo": "research_outputs\\PVCA-01.1\\comparativo_p9_p10_v1.html",
+      "sha256": "47cf330b4391ad717e542cd63e8764ae6ef8410f59fc1cbd85176ae503c4c407"
+    },
+    {
+      "arquivo": "research_outputs\\PVCA-01.1\\relatorio_temporal_p9_p10_v1.html",
+      "sha256": "9d5686a98fb237638c3b41cf2d42fdd545b7c2eb437cbc9cdafa9ea838e44f93"
+    },
+    {
+      "arquivo": "research_outputs\\PVCA-01.1\\comparativo_p9_p10_p11_v1.html",
+      "sha256": "5d8faabc1f5625568d0127c997adb4f7474a6e398c6df5084a785eab1b7f4805"
+    }
+  ],
+  "total_cartoes": 7,
+  "homologado": false,
+  "uso_operacional": false,
+  "manifesto_anterior": {
+    "arquivo": "research_outputs\\PVCA-01.1\\marco_portal_consolidado_p9_p10_p11_v4.json",
+    "sha256": "25369ec11cb6020044b21b2b7c5ba207a51f6766278dda15f34c6c8817825425"
+  },
+  "correcao": "Referencia do portal normalizada; conteudo validado por SHA-256."
+}

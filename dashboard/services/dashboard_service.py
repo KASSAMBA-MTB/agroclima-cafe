@@ -1,32 +1,34 @@
-"""
+﻿"""
 ===============================================================================
-UNIVERSIDADE VIRTUAL DO ESTADO DE SÃƒO PAULO - UNIVESP
+UNIVERSIDADE VIRTUAL DO ESTADO DE SÃO PAULO - UNIVESP
 
-Curso...........: Bacharelado em CiÃªncia de Dados
-Disciplina......: Trabalho de ConclusÃ£o de Curso (TCC)
-Projeto.........: AgroClima CafÃ©
-MÃ³dulo..........: Dashboard
+Curso...........: Bacharelado em Ciência de Dados
+Disciplina......: Trabalho de Conclusão de Curso (TCC)
+Projeto.........: AgroClima Café
+Módulo..........: Dashboard
 Arquivo.........: dashboard_service.py
 
 Autor...........: Walter Junio Pontes Teixeira
-Polo............: SÃ£o JoÃ£o da Boa Vista - SP
+Polo............: São João da Boa Vista - SP
 Ano.............: 2026
 
-DescriÃ§Ã£o.......:
-ServiÃ§o responsÃ¡vel por consolidar todos os dados estruturados
+Descrição.......:
+Serviço responsável por consolidar todos os dados estruturados
 da Dashboard Principal.
 
 Responsabilidades:
-    â€¢ Consolidar KPIs, grÃ¡ficos, ranking, eventos e mapa.
-    â€¢ Enriquecer os pontos geogrÃ¡ficos com dados meteorolÃ³gicos.
-    â€¢ Disponibilizar ocorrÃªncias histÃ³ricas reais de geada.
-    â€¢ Disponibilizar indicadores histÃ³ricos estruturados para a
-      camada de InteligÃªncia.
-    â€¢ NÃ£o executar regras de InteligÃªncia.
+    • Consolidar KPIs, gráficos, ranking, eventos e mapa.
+    • Enriquecer os pontos geográficos com dados meteorológicos.
+    • Disponibilizar ocorrências históricas reais de geada.
+    • Disponibilizar indicadores históricos estruturados para a
+      camada de Inteligência.
+    • Não executar regras de Inteligência.
 
-VersÃ£o..........: 3.12
+Versão..........: 3.12
 ===============================================================================
 """
+
+from core.intelligence.hail_threshold_classification_service import HailThresholdClassificationService
 
 from datetime import timedelta
 import logging
@@ -72,9 +74,9 @@ class DashboardService:
     Consolida todos os dados estruturados utilizados pela
     Dashboard.
 
-    NÃ£o executa regras de negÃ³cio inteligentes.
+    Não executa regras de negócio inteligentes.
 
-    A camada de InteligÃªncia permanece responsabilidade da
+    A camada de Inteligência permanece responsabilidade da
     DashboardFacade.
     """
 
@@ -94,8 +96,8 @@ class DashboardService:
         # atual antes da montagem dos KPIs e dos pontos do mapa.
         self.weather_service = WeatherService()
 
-        # AvaliaÃ§Ã£o oficial e Ãºnica do FRI por municÃpio.
-        # O resultado Ã© incorporado ao map_point e passa a ser a
+        # Avaliação oficial e única do FRI por município.
+        # O resultado é incorporado ao map_point e passa a ser a
         # fonte autoritativa consumida por mapa, popup, ranking,
         # alerta e insight.
         self.frost_risk_service = FrostRiskService()
@@ -181,7 +183,7 @@ class DashboardService:
         context["kpis"] = kpis
 
         # ======================================================
-        # GRÃFICOS
+        # GRÁFICOS
         # ======================================================
 
         context["chart"] = (
@@ -189,17 +191,17 @@ class DashboardService:
         )
 
         # ======================================================
-        # PERÃODOS DO GRÃFICO
+        # PERÍODOS DO GRÁFICO
         #
         # Disponibiliza separadamente:
         #
         #   Hoje
         #   7 dias
         #   30 dias
-        #   HistÃ³rico
+        #   Histórico
         #
         # O frontend apenas alterna entre os dados
-        # jÃ¡ consolidados pelo ChartService.
+        # já consolidados pelo ChartService.
         # ======================================================
 
         context["chart_periods"] = (
@@ -225,11 +227,11 @@ class DashboardService:
         )
 
         # ======================================================
-        # DADOS CLIMÃTICOS DOS MUNICÃPIOS
+        # DADOS CLIMÁTICOS DOS MUNICÍPIOS
         #
         # Somente dados estruturados.
         #
-        # Nenhuma regra de inteligÃªncia Ã© executada aqui.
+        # Nenhuma regra de inteligência é executada aqui.
         # ======================================================
 
         map_points = self._attach_climate_data(
@@ -237,10 +239,10 @@ class DashboardService:
         )
 
         # ======================================================
-        # AVALIAÃ‡ÃƒO MUNICIPAL ÃšNICA DO FRI
+        # AVALIAÇÃO MUNICIPAL ÚNICA DO FRI
         #
-        # Cada municÃpio Ã© avaliado exatamente uma vez depois
-        # que os dados climÃ¡ticos e histÃ³ricos jÃ¡ foram anexados.
+        # Cada município é avaliado exatamente uma vez depois
+        # que os dados climáticos e históricos já foram anexados.
         # O resultado completo passa a integrar o map_point.
         # Nenhum consumidor posterior deve recalcular o FRI.
         # ======================================================
@@ -252,8 +254,10 @@ class DashboardService:
         # MP-01.12 — contexto global canônico da avaliação de granizo.
         # Reutiliza o resultado municipal já calculado; não reavalia a regra
         # e não mistura potencial meteorológico com evento factual observado.
+        threshold_set = HailThresholdClassificationService().get_latest_provisional()
         context["hail_assessments"] = self._compose_hail_assessments(
-            map_points
+            map_points,
+            threshold_set=threshold_set,
         )
 
         # MP-01.6 e MP-01.7 apenas compõem resultados já calculados.
@@ -360,8 +364,8 @@ class DashboardService:
         # RANKING
         #
         # O Ranking recebe exatamente os mesmos map_points que
-        # foram disponibilizados ao mapa. O FRI jÃ¡ estÃ¡ calculado
-        # nesses objetos e nÃ£o pode ser recalculado pelo Ranking.
+        # foram disponibilizados ao mapa. O FRI já está calculado
+        # nesses objetos e não pode ser recalculado pelo Ranking.
         # ======================================================
 
         context["ranking"] = (
@@ -385,7 +389,7 @@ class DashboardService:
         return context
 
     # ==========================================================
-    # DADOS CLIMÃTICOS DO MAPA
+    # DADOS CLIMÁTICOS DO MAPA
     # ==========================================================
 
 
@@ -464,51 +468,51 @@ class DashboardService:
         map_points,
     ):
         """
-        Adiciona aos pontos geogrÃ¡ficos os dados estruturados
-        disponÃveis para cada municÃpio.
+        Adiciona aos pontos geográficos os dados estruturados
+        disponíveis para cada município.
 
-        Dados meteorolÃ³gicos:
-            â€¢ temperatura;
-            â€¢ umidade;
-            â€¢ vento;
-            â€¢ cobertura de nuvens;
-            â€¢ chuva ocorrendo agora;
-            â€¢ precipitaÃ§Ã£o da Ãºltima hora;
-            â€¢ precipitaÃ§Ã£o acumulada em 24 horas;
-            â€¢ horÃ¡rio da observaÃ§Ã£o.
+        Dados meteorológicos:
+            • temperatura;
+            • umidade;
+            • vento;
+            • cobertura de nuvens;
+            • chuva ocorrendo agora;
+            • precipitação da última hora;
+            • precipitação acumulada em 24 horas;
+            • horário da observação.
 
-        Contrato canÃ´nico:
-            â€¢ chuva_agora;
-            â€¢ precipitacao_1h;
-            â€¢ precipitacao_24h.
+        Contrato canônico:
+            • chuva_agora;
+            • precipitacao_1h;
+            • precipitacao_24h.
 
-        O campo legado ``precipitation`` Ã© preservado no map_point
-        para compatibilidade, mas seu valor corresponde Ã 
-        precipitaÃ§Ã£o da Ãºltima hora nesta etapa da migraÃ§Ã£o.
+        O campo legado ``precipitation`` é preservado no map_point
+        para compatibilidade, mas seu valor corresponde à
+        precipitação da última hora nesta etapa da migração.
 
-        Dados histÃ³ricos de geada:
-            â€¢ ocorrÃªncia;
-            â€¢ quantidade de ocorrÃªncias;
-            â€¢ quantidade total de registros histÃ³ricos;
-            â€¢ frequÃªncia histÃ³rica de geada;
-            â€¢ quantidade de episÃ³dios de geada;
-            â€¢ Ãºltima data de ocorrÃªncia;
-            â€¢ temperatura mÃnima da Ãºltima ocorrÃªncia;
-            â€¢ menor temperatura registrada em ocorrÃªncia de geada.
+        Dados históricos de geada:
+            • ocorrência;
+            • quantidade de ocorrências;
+            • quantidade total de registros históricos;
+            • frequência histórica de geada;
+            • quantidade de episódios de geada;
+            • última data de ocorrência;
+            • temperatura mínima da última ocorrência;
+            • menor temperatura registrada em ocorrência de geada.
 
-        CritÃ©rio objetivo para ocorrÃªncia histÃ³rica de geada:
+        Critério objetivo para ocorrência histórica de geada:
 
-            temperatura_minima <= 0 Â°C
+            temperatura_minima <= 0 °C
 
-        Este mÃ©todo NÃƒO:
-            â€¢ calcula FRI;
-            â€¢ classifica risco;
-            â€¢ calcula confianÃ§a;
-            â€¢ gera alertas;
-            â€¢ gera recomendaÃ§Ãµes;
-            â€¢ executa regras de InteligÃªncia.
+        Este método NÃO:
+            • calcula FRI;
+            • classifica risco;
+            • calcula confiança;
+            • gera alertas;
+            • gera recomendações;
+            • executa regras de Inteligência.
 
-        Os indicadores histÃ³ricos adicionados aqui constituem
+        Os indicadores históricos adicionados aqui constituem
         Os indicadores históricos adicionados aqui constituem
         evidência estruturada para a etapa posterior da FrostRule.
         O cálculo é delegado ao HistoricalClimateIndicatorService.
@@ -529,7 +533,7 @@ class DashboardService:
             return map_points
 
         # ======================================================
-        # ÃšLTIMA OBSERVAÃ‡ÃƒO METEOROLÃ“GICA
+        # ÚLTIMA OBSERVAÇÃO METEOROLÓGICA
         # ======================================================
 
         observations = (
@@ -570,13 +574,13 @@ class DashboardService:
             ] = observation
 
         # ======================================================
-        # HISTÃ“RICO REAL DE GEADAS
+        # HISTÓRICO REAL DE GEADAS
         #
         # Fonte:
         # HistoricalWeatherDaily
         #
-        # Somente registros persistidos sÃ£o considerados.
-        # NÃ£o utiliza previsÃ£o.
+        # Somente registros persistidos são considerados.
+        # Não utiliza previsão.
         # ======================================================
 
         historical_records = (
@@ -634,7 +638,7 @@ class DashboardService:
             ):
                 summary["minimum_temperature"] = minimum
 
-            # CritÃ©rio real de geada.
+            # Critério real de geada.
             if minimum <= 0:
 
                 summary["frost_records"] += 1
@@ -644,8 +648,8 @@ class DashboardService:
                         record.data
                     )
 
-                # O queryset estÃ¡ em ordem crescente; portanto,
-                # o Ãºltimo registro de geada Ã© o mais recente.
+                # O queryset está em ordem crescente; portanto,
+                # o último registro de geada é o mais recente.
                 summary["last_date"] = (
                     record.data.isoformat()
                     if record.data
@@ -760,7 +764,7 @@ class DashboardService:
             )
 
             # ==================================================
-            # PADRÃƒO SEM DADO
+            # PADRÃO SEM DADO
             # ==================================================
 
             enriched["temperature"] = None
@@ -784,18 +788,18 @@ class DashboardService:
             enriched["cloud_cover"] = None
 
             # ==================================================
-            # CONTRATO METEOROLÃ“GICO CANÃ”NICO â€” FASE 1
+            # CONTRATO METEOROL?GICO CAN?NICO ? FASE 1
             # ==================================================
 
             # Chuva ocorrendo agora.
             enriched["rain_now"] = None
             enriched["chuva_agora"] = None
 
-            # PrecipitaÃ§Ã£o da Ãºltima hora.
+            # Precipitação da última hora.
             enriched["precipitation_1h_mm"] = None
             enriched["precipitacao_1h"] = None
 
-            # PrecipitaÃ§Ã£o acumulada em 24 horas.
+            # Precipitação acumulada em 24 horas.
             enriched["precipitation_24h_mm"] = None
             enriched["precipitacao_24h"] = None
 
@@ -819,7 +823,7 @@ class DashboardService:
 
 
             # ==================================================
-            # DADOS DA OBSERVAÃ‡ÃƒO
+            # DADOS DA OBSERVAÇÃO
             # ==================================================
 
             if observation:
@@ -849,7 +853,7 @@ class DashboardService:
                 )
 
                 # --------------------------------------------------
-                # CONTRATO METEOROLÃ“GICO CANÃ”NICO
+                # CONTRATO METEOROL?GICO CAN?NICO
                 # --------------------------------------------------
 
                 rain_now = getattr(
@@ -874,7 +878,7 @@ class DashboardService:
                     )
                 )
 
-                # VariÃ¡veis canÃ´nicas.
+                # Variáveis canônicas.
                 enriched["rain_now"] = rain_now
                 enriched["chuva_agora"] = rain_now
 
@@ -885,11 +889,11 @@ class DashboardService:
                 enriched["precipitacao_24h"] = precipitation_24h
 
                 # Compatibilidade com consumidores legados.
-                # O campo genÃ©rico passa a representar explicitamente
-                # a precipitaÃ§Ã£o da Ãºltima hora.
+                # O campo genérico passa a representar explicitamente
+                # a precipitação da última hora.
                 enriched["precipitation"] = precipitation_1h
 
-                # CondiÃ§Ã£o meteorolÃ³gica canÃ´nica, quando disponÃvel.
+                # Condição meteorológica canônica, quando disponível.
                 enriched["weather_condition"] = getattr(
                     observation,
                     "condicao_tempo",
@@ -1044,7 +1048,7 @@ class DashboardService:
             enriched["precipitation"] = agroclimate_indicators["precipitation_1h_mm"]
 
             # ==================================================
-            # HISTÃ“RICO REAL DE GEADA
+            # HISTÓRICO REAL DE GEADA
             # ==================================================
 
             historical = (
@@ -1055,17 +1059,18 @@ class DashboardService:
 
             if historical is None:
 
-                enriched["frost"] = False
-                enriched["frost_occurrences"] = 0
+                enriched["frost"] = None
+                enriched["frost_occurrences"] = None
                 enriched["frost_last_date"] = None
                 enriched["frost_temperature_minimum"] = None
-                enriched["historical_frost"] = False
+                enriched["historical_frost"] = None
 
-                # EvidÃªncia histÃ³rica estruturada.
-                enriched["historical_total_days"] = 0
-                enriched["historical_frost_days"] = 0
-                enriched["historical_frost_frequency"] = 0.0
-                enriched["historical_frost_episodes"] = 0
+                # Sem mínimas válidas, o estado histórico é desconhecido;
+                # zeros afirmariam ausência observada de geada.
+                enriched["historical_total_days"] = None
+                enriched["historical_frost_days"] = None
+                enriched["historical_frost_frequency"] = None
+                enriched["historical_frost_episodes"] = None
                 enriched["historical_min_temperature"] = None
 
             else:
@@ -1117,7 +1122,7 @@ class DashboardService:
         return enriched_points
 
     # ==========================================================
-    # AVALIAÃ‡ÃƒO MUNICIPAL ÃšNICA DO FRI
+    # AVALIAÇÃO MUNICIPAL ÚNICA DO FRI
     # ==========================================================
 
     def _attach_frost_intelligence(
@@ -1143,9 +1148,9 @@ class DashboardService:
         if not map_points:
             return []
 
-        # MP-01.12: uma aquisição em lote para todos os municípios, fora do
-        # loop de inteligência. A falha da fonte não interrompe o dashboard;
-        # o avaliador recebe dados ausentes e mantém INSUFFICIENT_DATA.
+        # MP-01.12: uma chamada à interface pública do serviço coleta cada
+        # município em uma solicitação Open-Meteo individual, fora do loop de
+        # inteligência. Falha individual não interrompe o dashboard.
         hail_inputs_by_id = {}
         try:
             hail_inputs_by_id = HailMeteorologicalInputService().fetch_for_points(
@@ -1165,9 +1170,69 @@ class DashboardService:
                 point.get("historical_indicators") or {}
             )
 
-            hail_input = hail_inputs_by_id.get(
-                point.get("municipio_id") or point.get("id")
+            # HailMeteorologicalInputService indexa a saída pelo id
+            # original de cada map_point. Esse é o identificador primário
+            # do contrato de MapService; municipio_id é apenas alias de
+            # compatibilidade e não deve sombrear a chave canônica.
+            point_id = point.get("id")
+            municipio_id = point.get("municipio_id")
+            hail_input = hail_inputs_by_id.get(point_id)
+            if hail_input is None and municipio_id != point_id:
+                hail_input = hail_inputs_by_id.get(municipio_id)
+
+            # Recuperação isolada de série parcial. Ausência e falha são
+            # representadas como dados ausentes após os retries do serviço;
+            # a regra de granizo continua executada uma única vez pelo motor.
+            required_hail_variables = (
+                "cape",
+                "wind_speed_925hPa",
+                "wind_direction_925hPa",
+                "wind_speed_500hPa",
+                "wind_direction_500hPa",
             )
+            hail_series = (
+                hail_input.get("series")
+                if isinstance(hail_input, dict)
+                else None
+            )
+            hail_input_incomplete = (
+                not isinstance(hail_series, dict)
+                or not hail_series
+                or any(
+                    hail_series.get(variable) is None
+                    for variable in required_hail_variables
+                )
+            )
+
+            # A ausência indica que a aquisição individual já falhou ou que
+            # não havia coordenadas utilizáveis. O serviço já aplicou seu
+            # retry HTTP; repetir aqui multiplicaria as tentativas. Reconsulta
+            # somente séries parciais efetivamente recebidas, que não entram
+            # no cache e podem ser recuperadas nesta chamada isolada.
+            has_partial_hail_input = (
+                isinstance(hail_input, dict)
+                and isinstance(hail_series, dict)
+                and bool(hail_series)
+                and hail_input_incomplete
+            )
+            if has_partial_hail_input:
+                try:
+                    individual_inputs = HailMeteorologicalInputService().fetch_for_points(
+                        [point]
+                    )
+                    individual_input = individual_inputs.get(point_id)
+                    if individual_input is None and municipio_id != point_id:
+                        individual_input = individual_inputs.get(municipio_id)
+                    if isinstance(individual_input, dict) and individual_input.get("series"):
+                        hail_input = individual_input
+                except Exception:
+                    logger.exception(
+                        "Falha na recuperação meteorológica individual de granizo "
+                        "para município id=%s nome=%s.",
+                        point_id,
+                        point.get("nome") or point.get("municipio_nome"),
+                    )
+
             if not isinstance(hail_input, dict):
                 hail_input = {}
 
@@ -1218,7 +1283,7 @@ class DashboardService:
                 ),
 
                 # ==================================================
-                # BALANÇO HÍDRICO CANÔNICO — MP-01.6
+                # BALAN?O H?DRICO CAN?NICO ? MP-01.6
                 #
                 # Estes campos são somente transportados do resultado
                 # já calculado por HistoricalClimateIndicatorService.
@@ -1276,49 +1341,97 @@ class DashboardService:
             }
 
             # --------------------------------------------------
-            # API CANÔNICA DO FRI
+            # RESULTADO INTEGRAL DA AVALIAÇÃO MUNICIPAL
             # --------------------------------------------------
-            # O FRI é obtido pela API pública evaluate_frost().
-            # O resultado completo da mesma execução permanece
-            # disponível em FrostRiskService.last_result.
+            # O retorno vinculado à chamada contém o FRI e o resultado
+            # integral do IntelligenceEngine desta avaliação municipal.
             #
             # Isso evita:
             #   - segunda execução do IntelligenceEngine;
             #   - divergência entre FRI e demais resultados;
-            #   - dependência direta do DashboardService sobre a
-            #     estrutura interna do motor.
+            #   - leitura posterior de estado mutável compartilhado.
+            intelligence = {}
+
             try:
-                frost = self.frost_risk_service.evaluate_frost(
-                    context
+                evaluate_with_result = getattr(
+                    type(self.frost_risk_service),
+                    "evaluate_frost_with_result",
+                    None,
                 )
+                if callable(evaluate_with_result):
+                    intelligence = self.frost_risk_service.evaluate_frost_with_result(
+                        context
+                    )
+                else:
+                    # Compatibilidade com adapters legados que só expõem
+                    # evaluate_frost(): preserva o FRI sem consultar estado
+                    # compartilhado ou executar o motor uma segunda vez.
+                    frost = self.frost_risk_service.evaluate_frost(context)
+                    intelligence = {"frost": frost}
             except Exception:
-                frost = {}
-
-            if not isinstance(frost, dict):
-                frost = {}
-
-            intelligence = getattr(
-                self.frost_risk_service,
-                "last_result",
-                {},
-            )
+                intelligence = {}
 
             if not isinstance(intelligence, dict):
                 intelligence = {}
 
-            # Compatibilidade defensiva com testes/adapters que
-            # implementam apenas evaluate_frost(). Em produção,
-            # FrostRiskService V1.1/V1.2 sempre fornece last_result
-            # com o resultado completo da mesma avaliação.
-            if not intelligence:
-                intelligence = {
-                    "frost": frost,
-                }
+            frost = intelligence.get("frost", {})
             if not isinstance(frost, dict):
                 frost = {}
 
             rule_results = intelligence.get("rule_results", [])
+            if not isinstance(rule_results, list):
+                rule_results = []
+
+            # Contrato de granizo: comparar todos os resultados da mesma
+            # execução e escolher o payload com maior completude estrutural.
+            # derived + drivers não bastam se complementary_values se perdeu.
+            # Nenhuma regra é reexecutada e nenhum indicador é recalculado aqui.
             hail = intelligence.get("hail", {})
+            if not isinstance(hail, dict):
+                hail = {}
+
+            hail_candidates = [
+                result for result in rule_results
+                if isinstance(result, dict)
+                and (
+                    result.get("rule_id") == "HAIL_POTENTIAL_001"
+                    or result.get("id") == "HAIL_POTENTIAL_001"
+                )
+            ]
+
+            def _hail_completeness(result):
+                if not isinstance(result, dict):
+                    return (0, 0, 0, 0, 0, 0)
+                derived = result.get("derived")
+                drivers = result.get("drivers")
+                complementary = result.get("complementary_values")
+                if not isinstance(complementary, dict):
+                    complementary = (
+                        (result.get("municipal_result") or {}).get(
+                            "complementary_values"
+                        )
+                        if isinstance(result.get("municipal_result"), dict)
+                        else {}
+                    )
+                provenance = result.get("provenance")
+                data_quality = result.get("data_quality")
+                return (
+                    int(isinstance(derived, dict) and bool(derived)),
+                    int(isinstance(drivers, (list, tuple)) and bool(drivers)),
+                    int(isinstance(complementary, dict) and bool(complementary)),
+                    int(result.get("assessment_status") == "ASSESSED"),
+                    int(isinstance(provenance, dict) and bool(provenance)),
+                    int(isinstance(data_quality, dict) and bool(data_quality)),
+                )
+
+            if hail_candidates:
+                best_candidate = max(
+                    [hail, *hail_candidates],
+                    key=_hail_completeness,
+                )
+                if _hail_completeness(best_candidate) > _hail_completeness(hail):
+                    hail = best_candidate
+
             if not isinstance(hail, dict):
                 hail = {}
             insights = intelligence.get("insights", [])
@@ -1415,12 +1528,13 @@ class DashboardService:
         return evaluated_points
 
     @staticmethod
-    def _compose_hail_assessments(map_points):
+    def _compose_hail_assessments(map_points, threshold_set=None):
         """
         Publica o contrato global a partir das avaliações municipais já
         produzidas pela execução única de Inteligência.
         """
         assessments = []
+        classification_service = HailThresholdClassificationService()
 
         for point in map_points or []:
             if not isinstance(point, dict):
@@ -1431,19 +1545,78 @@ class DashboardService:
                 intelligence = {}
 
             hail = intelligence.get("hail")
-            if not isinstance(hail, dict):
-                hail = point.get("hail_potential_evaluation")
+            fallback_candidates = [
+                point.get("hail_potential_evaluation"),
+            ]
+            rule_results = point.get("rule_results", [])
+            if isinstance(rule_results, list):
+                fallback_candidates.extend(
+                    result for result in rule_results
+                    if isinstance(result, dict)
+                    and (
+                        result.get("rule_id") == "HAIL_POTENTIAL_001"
+                        or result.get("id") == "HAIL_POTENTIAL_001"
+                    )
+                )
 
-            if not isinstance(hail, dict):
+            # Não aceitar um dicionário vazio/incompleto como autoridade
+            # quando a mesma avaliação já contém o resultado canônico completo.
+            candidates = [
+                candidate
+                for candidate in [hail, *fallback_candidates]
+                if isinstance(candidate, dict)
+                and any(
+                    key in candidate
+                    for key in (
+                        "assessment_status",
+                        "rule_id",
+                        "id",
+                        "derived",
+                        "drivers",
+                    )
+                )
+            ]
+            if not candidates:
                 continue
 
-            assessments.append(
+            def _project_hail_completeness(candidate):
+                derived = candidate.get("derived")
+                drivers = candidate.get("drivers")
+                complementary = candidate.get("complementary_values")
+                if not isinstance(complementary, dict):
+                    municipal_result = candidate.get("municipal_result")
+                    complementary = (
+                        municipal_result.get("complementary_values", {})
+                        if isinstance(municipal_result, dict)
+                        else {}
+                    )
+                provenance = candidate.get("provenance")
+                data_quality = candidate.get("data_quality")
+                return (
+                    int(isinstance(derived, dict) and bool(derived)),
+                    int(isinstance(drivers, (list, tuple)) and bool(drivers)),
+                    int(isinstance(complementary, dict) and bool(complementary)),
+                    int(candidate.get("assessment_status") == "ASSESSED"),
+                    int(isinstance(provenance, dict) and bool(provenance)),
+                    int(isinstance(data_quality, dict) and bool(data_quality)),
+                )
+
+            hail = max(candidates, key=_project_hail_completeness)
+
+            assessment = (
                 HailProjectContextContract.from_municipal_result(
-                    hail=hail,
-                    municipio_id=point.get("id", point.get("municipio_id")),
-                    municipio_nome=point.get("nome", point.get("municipio_nome")),
-                ).as_dict()
+                                    hail=hail,
+                                    municipio_id=point.get("id", point.get("municipio_id")),
+                                    municipio_nome=point.get("nome", point.get("municipio_nome")),
+                                ).as_dict()
             )
+            assessment["experimental_threshold_classification"] = (
+                classification_service.evaluate(
+                    hail,
+                    threshold_set=threshold_set,
+                )
+            )
+            assessments.append(assessment)
 
         return assessments
 
@@ -1580,7 +1753,7 @@ class DashboardService:
         return normalized
 
 
-    # EPISÃ“DIOS HISTÃ“RICOS DE GEADA
+    # EPISÓDIOS HISTÓRICOS DE GEADA
     # ==========================================================
 
     @staticmethod
@@ -1588,14 +1761,14 @@ class DashboardService:
         frost_dates,
     ):
         """
-        Conta episÃ³dios distintos de geada.
+        Conta episódios distintos de geada.
 
-        Dias consecutivos pertencem ao mesmo episÃ³dio.
+        Dias consecutivos pertencem ao mesmo episódio.
         Dias separados por pelo menos um dia sem geada
-        iniciam novo episÃ³dio.
+        iniciam novo episódio.
 
-        NÃ£o calcula risco. Apenas estrutura a evidÃªncia
-        histÃ³rica para a camada de InteligÃªncia.
+        Não calcula risco. Apenas estrutura a evidência
+        histórica para a camada de Inteligência.
         """
 
         if not frost_dates:
@@ -1637,7 +1810,7 @@ class DashboardService:
         return str(value)
 
     # ==========================================================
-    # CONVERSÃƒO NUMÃ‰RICA
+    # CONVERSÃO NUMÉRICA
     # ==========================================================
 
     # ==========================================================
@@ -2072,7 +2245,7 @@ class DashboardService:
 #     - a nova versão deve possuir número de linhas igual ou superior ao
 #       arquivo-base auditado.
 #
-# REJEIÇÃO AUTOMÁTICA:
+# REJEI??O AUTOM?TICA:
 #     - temperatura regional voltar a depender do primeiro município;
 #     - precipitation_24h_mm deixar de ser média regional no contexto KPI;
 #     - dado ausente virar zero sem regra explícita;
@@ -2084,7 +2257,7 @@ class DashboardService:
 # ============================================================================
 
 # ============================================================================
-# REGISTRO DE AUDITORIA — VERSÃO 3.12 — INTEGRAÇÃO MP-01.6 — PRESSÃO HÍDRICA REGIONAL
+# REGISTRO DE AUDITORIA ? VERS?O 3.12 ? INTEGRA??O MP-01.6 ? PRESS?O H?DRICA REGIONAL
 # ============================================================================
 #
 # Base real:
@@ -2096,17 +2269,18 @@ class DashboardService:
 #     FrostRiskService.evaluate_frost().
 #
 # Correção:
-#     1. evaluate_frost(context) tornou-se a API canônica para obter o FRI.
-#     2. last_result transporta o resultado completo da mesma execução.
+#     1. evaluate_frost_with_result(context) retorna o resultado completo.
+#     2. evaluate_frost(context) permanece compatível e retorna somente FRI.
 #     3. rule_results, insights, recommendations, alerts e explainability
 #        continuam provenientes da mesma avaliação.
-#     4. Nenhum cálculo de FRI foi introduzido no DashboardService.
+#     4. O transporte não usa estado compartilhado mutável.
+#     5. Nenhum cálculo de FRI foi introduzido no DashboardService.
 #
 # Garantia arquitetural:
 #     contexto municipal
-#         -> FrostRiskService.evaluate_frost()
+#         -> FrostRiskService.evaluate_frost_with_result()
 #         -> IntelligenceEngine (uma execução)
-#         -> last_result
+#         -> retorno vinculado à chamada
 #         -> FRI + demais resultados
 #         -> map_point
 #

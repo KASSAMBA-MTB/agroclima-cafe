@@ -1,0 +1,93 @@
+{
+  "schema": "pvca01_1_relatorio_execucao_real_run_cape.v1",
+  "stage": "PRIMEIRO_RUN_CAPE_REAL",
+  "run_id": "PVCA011-RUN-CAPE-20261003T000000Z",
+  "run_utc": "2026-10-03T00:00:00Z",
+  "received_at_utc": "2026-12-01T01:04:41Z",
+  "municipality": "Andradas",
+  "ibge_code": "3102605",
+  "requested_coordinates": {
+    "latitude": -21.7874,
+    "longitude": -46.5614
+  },
+  "returned_coordinates": {
+    "latitude": -21.75,
+    "longitude": -46.5
+  },
+  "http_status": 200,
+  "response_sha256": "24c9d18193dda53bffad6506908ab1d266984e34180f5852fc77ddd4e35fe3fd",
+  "coverage": {
+    "timestamps": 48,
+    "variables": 14,
+    "hourly_arrays": {
+      "cape": 48,
+      "temperature_2m": 48,
+      "relative_humidity_2m": 48,
+      "dew_point_2m": 48,
+      "precipitation": 48,
+      "wind_speed_10m": 48,
+      "wind_direction_10m": 48,
+      "pressure_msl": 48,
+      "surface_pressure": 48,
+      "temperature_850hPa": 48,
+      "relative_humidity_850hPa": 48,
+      "geopotential_height_850hPa": 48,
+      "temperature_500hPa": 48,
+      "geopotential_height_500hPa": 48
+    }
+  },
+  "hash_verification": [
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/open_meteo_original_response.json",
+      "sha256": "24c9d18193dda53bffad6506908ab1d266984e34180f5852fc77ddd4e35fe3fd",
+      "verified": true
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/contrato_candidato_run_real_v1.json",
+      "sha256": "82f4d6ea3ce072e6aa924f88a88a94502d6b8a2fe40608a0f61d82f80f621038",
+      "verified": true
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/evidencia_disponibilidade_run_real.json",
+      "sha256": "d7f362a04eb9f62ce3d17ec699e8d1a7b60a37fff1082aac8b55c53ffd50f015",
+      "verified": true
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/evidencia_identidade_celula_run_real.json",
+      "sha256": "96c83fd43836f2208fe1de6554dcef07096035791fff1b97c757b39273dc7346",
+      "verified": true
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/evidencia_proveniencia_run_real.json",
+      "sha256": "d92a0aa032fa84e596bc2491306e39ba5000c84ba3c8a3803b57f25d900bc8fd",
+      "verified": true
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/registro_execucao_real_run_cape.json",
+      "sha256": "e73593f52d517f1baa512a4c45b6ef59bb8276fa128a69e30cf42e038c8b27a2",
+      "verified": true
+    }
+  ],
+  "contracts": {
+    "A_DISPONIBILIDADE_REAL": "DISPONIBILIDADE_EFETIVAMENTE_DEMONSTRADA",
+    "B_IDENTIDADE_FISICA_CELULA": "IDENTIDADE_FISICA_NAO_COMPROVADA",
+    "C_PROVENIENCIA_AUTENTICADA": "PROVENIENCIA_DOCUMENTAL_COM_INTEGRIDADE",
+    "D_DECISAO_CIENTIFICA": "DECISAO_CIENTIFICA_PENDENTE"
+  },
+  "provenance": {
+    "source": "Open-Meteo Single Runs API",
+    "endpoint": "https://single-runs-api.open-meteo.com/v1/forecast",
+    "model": "ecmwf_ifs025",
+    "model_version": "ecmwf_ifs025",
+    "method": "land",
+    "origin_authenticity_confirmed": false
+  },
+  "gate": {
+    "state": "BLOQUEADO",
+    "acquisition_enabled": false,
+    "scientific_homologation_granted": false
+  },
+  "scientific_decision": "PENDENTE",
+  "errors": [],
+  "status": "APROVADO_PARA_REGISTRO_EVIDENCIAL_SEM_HOMOLOGACAO"
+}

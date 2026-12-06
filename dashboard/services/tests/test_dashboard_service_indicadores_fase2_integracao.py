@@ -361,6 +361,46 @@ class DashboardServiceFase2IntegracaoTests(TestCase):
         self.assertIsNone(enriched["precipitacao_24h"])
         self.assertIsNone(enriched["precipitation"])
 
+    def test_missing_valid_frost_history_remains_unavailable_in_map_point(self):
+        service = self._build_service()
+        service.history_service = MagicMock()
+        service.history_service.chart_data.return_value = {}
+        service.historical_climate_indicator_service = MagicMock()
+        service.historical_climate_indicator_service.calculate.return_value = {}
+        service.agroclimate_indicator_service.calculate.return_value = {
+            "temperature": None,
+            "temperature_class": "unavailable",
+            "temperature_class_label": "Sem dado",
+            "precipitation_1h_mm": None,
+            "precipitation_24h_mm": None,
+        }
+        point = {"id": 1, "nome": "Município sem histórico"}
+        observation_manager, historical_manager = self._configure_weather_queries()
+
+        with patch.object(
+            dashboard_service_module, "WeatherObservation"
+        ) as weather_model, patch.object(
+            dashboard_service_module, "HistoricalWeatherDaily"
+        ) as historical_model, patch.object(
+            dashboard_service_module.Municipio.objects,
+            "filter",
+            return_value=[],
+        ):
+            weather_model.objects = observation_manager
+            historical_model.objects = historical_manager
+            result = service._attach_climate_data([point])[0]
+
+        for field in (
+            "frost",
+            "frost_occurrences",
+            "historical_frost",
+            "historical_total_days",
+            "historical_frost_days",
+            "historical_frost_frequency",
+            "historical_frost_episodes",
+        ):
+            self.assertIsNone(result[field], field)
+
 
 if __name__ == "__main__":
     import unittest

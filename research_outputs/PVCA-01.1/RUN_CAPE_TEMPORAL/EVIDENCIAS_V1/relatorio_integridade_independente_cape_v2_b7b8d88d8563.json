@@ -1,0 +1,125 @@
+{
+  "chain": {
+    "five_additions_verified": true,
+    "inventory_complete": true,
+    "v1_manifest_hash_verified": true,
+    "v1_report_binds_v1_manifest": true,
+    "v1_report_hash_verified": true,
+    "v1_report_status_expected": true,
+    "v2_supersedes_v1": true
+  },
+  "constraints": {
+    "acquisition_authorized": false,
+    "acquisition_enabled": false,
+    "frozen_artifacts_modified": false,
+    "scientific_homologation_granted": false
+  },
+  "controls_safe": true,
+  "decision": "CADEIA_V1_V2_INTEGRAL_E_CONTROLES_PRESERVADOS",
+  "errors": [],
+  "gate_preserved": true,
+  "generated_at_utc": "2026-11-30T22:49:33Z",
+  "manifest_v2": {
+    "components_declared": 15,
+    "components_hashes_verified": 15,
+    "frozen_declared": 5,
+    "frozen_hashes_verified": 5,
+    "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EVIDENCIAS_V1/manifesto_governanca_cape_v2_fc6748b24915.json",
+    "sha256": "fc6748b24915834918d08bdae176d324da47187339b5d7eb58fd541cf981eed2"
+  },
+  "missing_components": [],
+  "missing_frozen_artifacts": [],
+  "schema": "pvca01_1_relatorio_verificacao_independente_cape.v2",
+  "scientific_evidence_pending": true,
+  "status": "APROVADO",
+  "unexpected_components": [],
+  "unexpected_frozen_artifacts": [],
+  "verified_components": [
+    {
+      "path": "tools/pvca01_1_validar_evidencias_run_cape.py",
+      "sha256": "1791f5b2ecf8cf0e6acd31aeba3b4b1e41bfd8ee02b143b5b85b4d6e61911df4"
+    },
+    {
+      "path": "tools/pvca01_1_criar_candidato_run_cape_v1.py",
+      "sha256": "3e58d7249e5c66a5abb325d9412202d182bcbb0386b4f4f03c03b9efb52c21fb"
+    },
+    {
+      "path": "tools/pvca01_1_conciliar_evidencias_gate_cape_v1.py",
+      "sha256": "47ac88ff9c090a4368f8d6e663a436cecc851566d1a35649f333ec2f6e5645b1"
+    },
+    {
+      "path": "tools/pvca01_1_conciliar_evidencias_gate_cape_v2.py",
+      "sha256": "f1f1d9cf6578a120702c88314e47a9dae8f68f649d5e22e8e2398e4eadc01cdd"
+    },
+    {
+      "path": "tests/test_pvca01_1_validar_evidencias_run_cape.py",
+      "sha256": "40ae4836db613e556c604493dde6c593b8e8032ebe6cd3fd1d91a83d6696a691"
+    },
+    {
+      "path": "tests/test_pvca01_1_criar_candidato_run_cape_v1.py",
+      "sha256": "5231a17a0fb9c4aaccffd61eafb0eb5296a4987a13d130eca60dea0caa2d8d00"
+    },
+    {
+      "path": "tests/test_pvca01_1_conciliar_evidencias_gate_cape_v1.py",
+      "sha256": "009c71f306dc1491de85d6f1af716d49edfaab29ea148836b698b824d3e0e3f4"
+    },
+    {
+      "path": "tests/test_pvca01_1_governanca_cape_v1.py",
+      "sha256": "2ee4b210f342c25cff98da1be794538215d578b6548527b462756a772243e94a"
+    },
+    {
+      "path": "tests/test_pvca01_1_conciliar_evidencias_gate_cape_v2.py",
+      "sha256": "cd610effb7dbd69a92cdd0a499abae0b2dd39e3fbcb41f119a654cb3f876304d"
+    },
+    {
+      "path": "docs/IMPLEMENTACAO_EVIDENCIAS_RUN_CAPE_V1.md",
+      "sha256": "51d11c9a7ffe96b2587f3afbb66f11486cebd80b61027bb83afb6448025847ef"
+    },
+    {
+      "path": "tools/pvca01_1_gerar_manifesto_governanca_cape_v1.py",
+      "sha256": "22bb0f30315b1c411bc822e4501a3ea3a11f79d3efa314ab1e7f9f01ce6c9f9d"
+    },
+    {
+      "path": "tools/pvca01_1_verificar_integridade_governanca_cape_v1.py",
+      "sha256": "b267f6e7be2b6e1f1712ac40f70423f8bec9a2d9f377ce9d598f9522bc2b81c8"
+    },
+    {
+      "path": "tools/pvca01_1_consolidar_manifesto_governanca_cape_v2.py",
+      "sha256": "520a2cb619363a7432b2b5f46127bde0cc4b693bdcc89d84bc826ce7257c102f"
+    },
+    {
+      "path": "tests/test_pvca01_1_consolidar_manifesto_governanca_cape_v2.py",
+      "sha256": "b9de524058745f95e1ed10a93ed540e602ab564701a1ee0bc637fbaf9d380846"
+    },
+    {
+      "path": "docs/CONSOLIDACAO_MANIFESTO_GOVERNANCA_CAPE_V2.md",
+      "sha256": "912cecd17bc32827427817e20293f82f2f699f3f8023aa6561e704068e343e72"
+    }
+  ],
+  "verified_frozen_artifacts": [
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/manifesto_planejamento_cape_v1.json",
+      "sha256": "cbb12a1f2823115b4e79a20dbc77c8daa2c48e56012275d22e478d552e24d476"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/contrato_candidato_run_cape_v1.json",
+      "sha256": "f51bdd54dab3fc3e270c838eb39302707248769c58ea76809cc1b9ae86bab5d0"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/decisao_gate_run_cape_v1.json",
+      "sha256": "88df3fef29d058b75efaedc8152139965315e35275a28d3020fc6679ca982f49"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/conciliacao_gate_run_cape_v2.json",
+      "sha256": "ee352bbba2ea474fbff8bfbd702e4feb704515ea1bf766dbbb69c3b3f853e6fb"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/decisao_gate_run_cape_v2.json",
+      "sha256": "e2ef7104eb1f7270636fcea29ce34bf6ef8e7c42cafa3e3ed70b2ae499dfc973"
+    }
+  ],
+  "verifier_self_sha256": {
+    "path": "tools/pvca01_1_verificar_integridade_governanca_cape_v2.py",
+    "sha256": "ff984a9c96318593947f0c7fdc28d60aae3eb56c03064e5a18ab695d0a5c8b1d"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": "pvca01_1_relatorio_verificacao_independente_cape.v1",
+  "generated_at_utc": "2026-11-30T22:38:26Z",
+  "manifest": {
+    "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EVIDENCIAS_V1/manifesto_governanca_cape_v1_f49d7728a7da.json",
+    "sha256": "b385c3544d09d8b10282770ed6a114cfd299a5dd11f09d01e189eab66304ed88"
+  },
+  "status": "APROVADO_COM_PENDENCIA_DE_INVENTARIO",
+  "checks": {
+    "components_declared": 10,
+    "components_hashes_verified": 10,
+    "frozen_declared": 5,
+    "frozen_hashes_verified": 5,
+    "gate_preserved": true,
+    "controls_safe": true,
+    "inventory_complete": false
+  },
+  "missing_components": [
+    "tools/pvca01_1_gerar_manifesto_governanca_cape_v1.py"
+  ],
+  "unexpected_components": [],
+  "missing_frozen_artifacts": [],
+  "unexpected_frozen_artifacts": [],
+  "verified_components": [
+    {
+      "path": "tools/pvca01_1_validar_evidencias_run_cape.py",
+      "sha256": "1791f5b2ecf8cf0e6acd31aeba3b4b1e41bfd8ee02b143b5b85b4d6e61911df4"
+    },
+    {
+      "path": "tools/pvca01_1_criar_candidato_run_cape_v1.py",
+      "sha256": "3e58d7249e5c66a5abb325d9412202d182bcbb0386b4f4f03c03b9efb52c21fb"
+    },
+    {
+      "path": "tools/pvca01_1_conciliar_evidencias_gate_cape_v1.py",
+      "sha256": "47ac88ff9c090a4368f8d6e663a436cecc851566d1a35649f333ec2f6e5645b1"
+    },
+    {
+      "path": "tools/pvca01_1_conciliar_evidencias_gate_cape_v2.py",
+      "sha256": "f1f1d9cf6578a120702c88314e47a9dae8f68f649d5e22e8e2398e4eadc01cdd"
+    },
+    {
+      "path": "tests/test_pvca01_1_validar_evidencias_run_cape.py",
+      "sha256": "40ae4836db613e556c604493dde6c593b8e8032ebe6cd3fd1d91a83d6696a691"
+    },
+    {
+      "path": "tests/test_pvca01_1_criar_candidato_run_cape_v1.py",
+      "sha256": "5231a17a0fb9c4aaccffd61eafb0eb5296a4987a13d130eca60dea0caa2d8d00"
+    },
+    {
+      "path": "tests/test_pvca01_1_conciliar_evidencias_gate_cape_v1.py",
+      "sha256": "009c71f306dc1491de85d6f1af716d49edfaab29ea148836b698b824d3e0e3f4"
+    },
+    {
+      "path": "tests/test_pvca01_1_governanca_cape_v1.py",
+      "sha256": "2ee4b210f342c25cff98da1be794538215d578b6548527b462756a772243e94a"
+    },
+    {
+      "path": "tests/test_pvca01_1_conciliar_evidencias_gate_cape_v2.py",
+      "sha256": "cd610effb7dbd69a92cdd0a499abae0b2dd39e3fbcb41f119a654cb3f876304d"
+    },
+    {
+      "path": "docs/IMPLEMENTACAO_EVIDENCIAS_RUN_CAPE_V1.md",
+      "sha256": "51d11c9a7ffe96b2587f3afbb66f11486cebd80b61027bb83afb6448025847ef"
+    }
+  ],
+  "verified_frozen_artifacts": [
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/manifesto_planejamento_cape_v1.json",
+      "sha256": "cbb12a1f2823115b4e79a20dbc77c8daa2c48e56012275d22e478d552e24d476"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/contrato_candidato_run_cape_v1.json",
+      "sha256": "f51bdd54dab3fc3e270c838eb39302707248769c58ea76809cc1b9ae86bab5d0"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/decisao_gate_run_cape_v1.json",
+      "sha256": "88df3fef29d058b75efaedc8152139965315e35275a28d3020fc6679ca982f49"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/conciliacao_gate_run_cape_v2.json",
+      "sha256": "ee352bbba2ea474fbff8bfbd702e4feb704515ea1bf766dbbb69c3b3f853e6fb"
+    },
+    {
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/decisao_gate_run_cape_v2.json",
+      "sha256": "e2ef7104eb1f7270636fcea29ce34bf6ef8e7c42cafa3e3ed70b2ae499dfc973"
+    }
+  ],
+  "verifier_self_sha256": {
+    "path": "tools/pvca01_1_verificar_integridade_governanca_cape_v1.py",
+    "sha256": "b267f6e7be2b6e1f1712ac40f70423f8bec9a2d9f377ce9d598f9522bc2b81c8"
+  },
+  "errors": [],
+  "decision": "INTEGRIDADE_CONFIRMADA_COM_PENDENCIA_DE_INVENTARIO",
+  "constraints": {
+    "acquisition_enabled": false,
+    "acquisition_authorized": false,
+    "scientific_homologation_granted": false,
+    "frozen_artifacts_modified": false
+  }
+}

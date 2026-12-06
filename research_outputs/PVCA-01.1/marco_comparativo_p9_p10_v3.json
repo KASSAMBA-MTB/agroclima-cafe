@@ -1,0 +1,39 @@
+﻿{
+    "schema":  "pvca01_1_comparativo_p9_p10.v3",
+    "data_utc":  "2026-11-27T12:30:25.8396053Z",
+    "origem":  ".\\research_outputs\\PVCA-01.1\\comparativo_semantico_p9_p10_v2.json",
+    "origem_sha256":  "38E5952A4371250FCD33B841EA153E65EA967C48F02FC85E57BE6B9137DB5E43",
+    "resultado":  "COMPATIBILIDADE_PARCIAL_RASTREABILIDADE_NAO_DEMONSTRADA",
+    "total_candidatos":  2,
+    "correspondencias":  [
+                             {
+                                 "tipo":  "UNIDADE",
+                                 "valor":  "J/kg",
+                                 "caminho_p10":  "$.pico_cape.unidade",
+                                 "caminhos_p9":  [
+                                                     "$.consumidor_p9.cobertura.variaveis.cape.unidades[0]"
+                                                 ],
+                                 "classificacao":  "CORRESPONDENCIA_CANDIDATA"
+                             },
+                             {
+                                 "tipo":  "TEMPO",
+                                 "valor":  "48",
+                                 "caminho_p10":  "$.pacote_completo.total_horas",
+                                 "caminhos_p9":  [
+                                                     "$.consumidor_p9.cobertura.total_horarios"
+                                                 ],
+                                 "classificacao":  "CORRESPONDENCIA_CANDIDATA"
+                             }
+                         ],
+    "conclusao":  [
+                      "Unidade CAPE compativel; derivacao nao demonstrada.",
+                      "Quantidade temporal igual; cobertura equivalente nao demonstrada.",
+                      "Nenhuma correspondencia candidata no P10_CASO."
+                  ],
+    "homologacao_cientifica":  false,
+    "autorizacao_operacional":  false,
+    "confirmacao_granizo":  false,
+    "reexecucao_de_gates":  false,
+    "alteracao_de_codigo_protegido":  false,
+    "proxima_etapa":  "PLANEJAMENTO_VALIDACAO_ESTABILIDADE"
+}

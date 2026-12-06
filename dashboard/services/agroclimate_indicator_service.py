@@ -85,6 +85,7 @@ class AgroClimateIndicatorService:
     # Critérios operacionais adotados pelo AgroClima Café.
     # Não representam uma classificação oficial do INMET ou da Embrapa.
     PRECIPITATION_CLASS_NONE = "none"
+    PRECIPITATION_CLASS_UNAVAILABLE = "unavailable"
     PRECIPITATION_CLASS_LOW = "low"
     PRECIPITATION_CLASS_MODERATE = "moderate"
     PRECIPITATION_CLASS_HIGH = "high"
@@ -211,7 +212,7 @@ class AgroClimateIndicatorService:
         value = cls._finite_number(precipitation)
 
         if value is None:
-            return cls.PRECIPITATION_CLASS_NONE
+            return cls.PRECIPITATION_CLASS_UNAVAILABLE
 
         if value <= 0:
             return cls.PRECIPITATION_CLASS_NONE
@@ -320,7 +321,7 @@ class AgroClimateIndicatorService:
             ),
             "precipitation_1h_mm": None,
             "precipitation_24h_mm": None,
-            "precipitation_24h_class": cls.PRECIPITATION_CLASS_NONE,
+            "precipitation_24h_class": cls.PRECIPITATION_CLASS_UNAVAILABLE,
             "precipitation_24h_class_label": "Sem dado",
         }
 

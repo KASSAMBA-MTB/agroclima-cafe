@@ -1,0 +1,41 @@
+{
+  "schema": "pvca01_1_evidencia_execucao_wp06.v1",
+  "generated_utc": "2026-12-01T15:49:58.556715+00:00",
+  "test_runs": [
+    {
+      "suite": "wp06_especifica",
+      "command": "C:\\Users\\Walter\\agroclima-cafe\\.venv\\Scripts\\python.exe -m unittest tools.test_pvca01_1_conciliacao_governanca -k wp06",
+      "resultado": "PASSOU",
+      "exit_code": 0,
+      "summary": "Ran 15 tests in 0.067s",
+      "output_sha256": "27184a1578a6b869791470fa2316719ce82fdecb38eb238b876c14120e227f25",
+      "failure_excerpt": null
+    },
+    {
+      "suite": "focada_reconciliador",
+      "command": "C:\\Users\\Walter\\agroclima-cafe\\.venv\\Scripts\\python.exe -m unittest tools.test_pvca01_1_conciliacao_governanca",
+      "resultado": "PASSOU",
+      "exit_code": 0,
+      "summary": "Ran 131 tests in 30.077s",
+      "output_sha256": "c538bb890596ae83d0a687394910ad3731a8237dce3a8530a50479a6176befb0",
+      "failure_excerpt": null
+    },
+    {
+      "suite": "regressao_PVCA01_1",
+      "command": "C:\\Users\\Walter\\agroclima-cafe\\.venv\\Scripts\\python.exe -m unittest discover -s tools -p test_pvca01_1*.py",
+      "resultado": "FALHOU",
+      "exit_code": 1,
+      "summary": "Ran 179 tests in 30.141s",
+      "output_sha256": "bdbd031c2165bd054c760c324c339c83654800814be616a300e54586f0b998d0",
+      "failure_excerpt": "de)\n    ~~~~~~~~^^^^^^^^^^^^\nPermissionError: [WinError 5] Acesso negado: 'C:\\\\Users\\\\Walter\\\\AppData\\\\Local\\\\Temp\\\\tmpl5hrmt9s\\\\research_outputs'\n\n======================================================================\nERROR: test_liberacao_indevida_rejeitada (test_pvca01_1_validar_gate_cape_v2.TestGateCapeV2.test_liberacao_indevida_rejeitada)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<frozen os>\", line 377, in walk\nPermissionError: [WinError 5] Acesso negado: 'C:\\\\Users\\\\Walter\\\\AppData\\\\Local\\\\Temp\\\\tmpl5hrmt9s'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 975, in cleanup\n    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 955, in _rmtree\n    _shutil.rmtree(name, onexc=onexc)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\shutil.py\", line 852, in rmtree\n    _rmtree_impl(path, dir_fd, onexc)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\shutil.py\", line 689, in _rmtree_unsafe\n    for dirpath, dirnames, filenames in results:\n                                        ^^^^^^^\n  File \"<frozen os>\", line 413, in walk\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\shutil.py\", line 687, in onerror\n    onexc(os.scandir, err.filename, err)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 927, in onexc\n    _resetperms(path)\n    ~~~~~~~~~~~^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 287, in _resetperms\n    _dont_follow_symlinks(_os.chmod, path, 0o700)\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Walter\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\tempfile.py\", line 276, in _dont_follow_symlinks\n    func(path, *args, follow_symlinks=False)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nPermissionError: [WinError 5] Acesso negado: 'C:\\\\Users\\\\Walter\\\\AppData\\\\Local\\\\Temp\\\\tmpl5hrmt9s'\n\n----------------------------------------------------------------------\nRan 179 tests in 30.141s\n\nFAILED (errors=8)\n"
+    }
+  ],
+  "database_accessed": false,
+  "migrations_executed": false,
+  "dependencies_installed": false,
+  "prior_packages_modified": false,
+  "source_artifacts_modified": false,
+  "scientific_decisions_modified": false,
+  "branch": "fix/hail-municipal-last-result-isolation",
+  "commit": "4f3a77ae2c8585a454ed6f72f4322c8fb9fc2125"
+}

@@ -1,0 +1,40 @@
+{
+  "etapa": "MP-01.24.2",
+  "status": "CONSOLIDACAO_DOCUMENTAL_CONCLUIDA",
+  "gerado_em_utc": "2026-12-01T11:52:00.304103+00:00",
+  "fontes": [
+    {
+      "identificador": "parecer",
+      "caminho": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/PARECER_ELEGIBILIDADE_P9_P10_P11_V2.json",
+      "sha256": "5a2c0535fa2e3a773bbb5ff02bdad4099851d82c8820c2148fd5253770409cf0"
+    },
+    {
+      "identificador": "congelamento",
+      "caminho": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/MARCO_CONGELAMENTO_PARECER_V2.json",
+      "sha256": "641db04a7c802829bea5e08b7af3a80acac985008ef6d60fd543c390ba4a2db5"
+    },
+    {
+      "identificador": "elegibilidade_v1_1",
+      "caminho": "research_outputs/MP-01.24.1/resultado_elegibilidade_v1_1.json",
+      "sha256": "7d00844bcbd827c028db614b6c1ade217dc8b2144c13c8b91246ef35d7805df6"
+    }
+  ],
+  "saidas": [
+    {
+      "arquivo": "matriz_compatibilidade_mp0124_2.json",
+      "sha256": "5e6c776ce6955c0804e0b9fefb4f6f7043a14e542157e04bccb56c9839264242"
+    },
+    {
+      "arquivo": "relatorio_matriz_compatibilidade_mp0124_2.md",
+      "sha256": "e8154fc8a192c3a76c9341bf01e747494f71acc8e8372a5f03c89641f909530f"
+    }
+  ],
+  "quantidade_pares": 3,
+  "pares": [
+    "P10/P11",
+    "P9/P10",
+    "P9/P11"
+  ],
+  "decisao_global": "NENHUM_PAR_APTO",
+  "comparacao_quantitativa_autorizada": false
+}

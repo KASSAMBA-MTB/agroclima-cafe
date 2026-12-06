@@ -1,0 +1,225 @@
+{
+    "identificador":  "PVCA-01.1",
+    "versao":  "V2",
+    "tipo":  "SANEAMENTO_DOCUMENTAL",
+    "criado_em":  "2026-11-28T17:09:09.0548083-03:00",
+    "branch":  "fix/hail-municipal-last-result-isolation",
+    "head":  "4f3a77ae2c8585a454ed6f72f4322c8fb9fc2125",
+    "proveniencia":  {
+                         "marco":  "research_outputs\\PVCA-01.1\\avaliacao_elegibilidade\\MARCO_CONGELAMENTO_PARECER_V2.json",
+                         "sha256_marco":  "641DB04A7C802829BEA5E08B7AF3A80ACAC985008EF6D60FD543C390BA4A2DB5",
+                         "protocolo_v1":  "research_outputs\\PVCA-01.1\\avaliacao_elegibilidade\\PROTOCOLO_REQUISITOS_CIENTIFICOS_V1.json",
+                         "sha256_v1":  "C394AA62815F0361BF3271DBEE214C59F0A5746670D70BBDD5D640DBB9A07B7F"
+                     },
+    "protocolo_v1_preservado":  {
+                                    "identificacao":  {
+                                                          "projeto":  "PVCA-01.1",
+                                                          "documento":  "PROTOCOLO_REQUISITOS_CIENTIFICOS",
+                                                          "versao":  "V1",
+                                                          "tipo":  "formalizacao_documental_de_requisitos"
+                                                      },
+                                    "data_hora_com_offset":  "2026-11-27T14:25:03-03:00",
+                                    "branch":  "fix/hail-municipal-last-result-isolation",
+                                    "HEAD":  "4f3a77ae2c8585a454ed6f72f4322c8fb9fc2125",
+                                    "base_congelada":  {
+                                                           "marco":  "research_outputs/PVCA-01.1/avaliacao_elegibilidade/MARCO_CONGELAMENTO_PARECER_V2.json",
+                                                           "sha256_esperado":  "641db04a7c802829bea5e08b7af3a80acac985008ef6d60fd543c390ba4a2db5",
+                                                           "resultado_parecer":  "NENHUM_PAR_APTO",
+                                                           "decisoes_por_par":  [
+                                                                                    {
+                                                                                        "par":  "P9/P10",
+                                                                                        "decisao":  "NAO_APTO"
+                                                                                    },
+                                                                                    {
+                                                                                        "par":  "P9/P11",
+                                                                                        "decisao":  "NAO_APTO"
+                                                                                    },
+                                                                                    {
+                                                                                        "par":  "P10/P11",
+                                                                                        "decisao":  "NAO_APTO"
+                                                                                    }
+                                                                                ]
+                                                       },
+                                    "referencias_documentais":  [
+                                                                    {
+                                                                        "caminho":  "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+                                                                        "sha256":  "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6"
+                                                                    },
+                                                                    {
+                                                                        "caminho":  "research_outputs/PVCA-01.1/P10/caso_analitico_p10.json",
+                                                                        "sha256":  "fe625cbac284357a51ebf2142f0fe478d66e927ef41dd365178dc626f300acdb"
+                                                                    },
+                                                                    {
+                                                                        "caminho":  "research_outputs/PVCA-01.1/P10/staging_p10.json",
+                                                                        "sha256":  "92db6b35d8c64b5117ebbf65182897d7950979da4cb38e46126113742d60f2fc"
+                                                                    },
+                                                                    {
+                                                                        "caminho":  "research_outputs/PVCA-01.1/P11/caso_analitico_p11.json",
+                                                                        "sha256":  "5eadb557a826d119299c68497c1ee486e4e896bf99ff7118ae7826532d3ff8c7"
+                                                                    },
+                                                                    {
+                                                                        "caminho":  "research_outputs/PVCA-01.1/P11/staging_p11.json",
+                                                                        "sha256":  "5c7972f9cf9f4e7f467bdfebfd40d2472169b0571c1aaa5008278cf0473b40a4"
+                                                                    },
+                                                                    {
+                                                                        "caminho":  "research_outputs/PVCA-01.1/avaliacao_elegibilidade/PARECER_ELEGIBILIDADE_P9_P10_P11_V1.json",
+                                                                        "sha256":  "65cf000bcbecc153fd5b928218ce46092a3c7af78204ef5fe7643e908d8252f1"
+                                                                    },
+                                                                    {
+                                                                        "caminho":  "research_outputs/PVCA-01.1/avaliacao_elegibilidade/PARECER_ELEGIBILIDADE_P9_P10_P11_V2.json",
+                                                                        "sha256":  "5a2c0535fa2e3a773bbb5ff02bdad4099851d82c8820c2148fd5253770409cf0"
+                                                                    },
+                                                                    {
+                                                                        "caminho":  "research_outputs/PVCA-01.1/caso_analitico_p9.json",
+                                                                        "sha256":  "d2e480097b8de65ac59b816ba114dbca9c06db4675d54f21a6588cdd89048a87"
+                                                                    },
+                                                                    {
+                                                                        "caminho":  "research_outputs/PVCA-01.1/conciliacao_governanca_v8.json",
+                                                                        "sha256":  "80f3c8a1304e6065298ec09463a4fc602465804f7aa536a88ba35ead946b4e75"
+                                                                    },
+                                                                    {
+                                                                        "caminho":  "research_outputs/PVCA-01.1/conciliacao_governanca_v8.sha256",
+                                                                        "sha256":  "b42c2a05b2c4e4bc93862a8c066e6cfe12c9ecb449583d14c45679ad911031b2"
+                                                                    },
+                                                                    {
+                                                                        "caminho":  "research_outputs/PVCA-01.1/marco_congelamento_experimental_p9_p10_p11_v1.json",
+                                                                        "sha256":  "3629d3f92703581234da125fb88f64d0a175e93ef5d127afdff73d723f9666f6"
+                                                                    },
+                                                                    {
+                                                                        "caminho":  "research_outputs/PVCA-01.1/modo_c/MARCO_MODO_C_V3.json",
+                                                                        "sha256":  "0fe3c06aa30b8329a5dd175dd91358d29a6e3d6296658420df4367ffce4f2fbb"
+                                                                    },
+                                                                    {
+                                                                        "caminho":  "research_outputs/PVCA-01.1/modo_c/resultados/caracterizacao_individual_v2.json",
+                                                                        "sha256":  "edda2f82a7e999291416e2d858f2adbfa584d3fde6048d5568523f319add1d42"
+                                                                    }
+                                                                ],
+                                    "matriz_de_requisitos":  [
+                                                                 {
+                                                                     "id":  "desenho_cientifico",
+                                                                     "requisito":  "Definir previamente o desenho e o crit?rio cient?fico de compara??o.",
+                                                                     "evidencia_comprovada":  [
+                                                                                                  "O parecer V2 registra tr?s pares como NAO_APTO e nenhuma compara??o propriamente dita realizada.",
+                                                                                                  "A caracteriza??o Modo C V3 ? estrutural/descritiva e n?o promove casos a APTO."
+                                                                                              ],
+                                                                     "declaracao_existente":  [
+                                                                                                  "O parecer condiciona desbloqueio ? defini??o pr?via do desenho e crit?rio e ? revis?o/homologa??o respons?vel."
+                                                                                              ],
+                                                                     "lacuna":  [
+                                                                                    "Desenho e crit?rio cient?fico n?o est?o definidos nos documentos congelados; respons?vel pela revis?o/homologa??o n?o identificado."
+                                                                                ],
+                                                                     "condicao_documental_de_atendimento":  "Documentar previamente desenho e crit?rio cient?fico aplic?veis e registrar revis?o/homologa??o respons?vel, sem inferir crit?rio ausente.",
+                                                                     "responsavel_pela_validacao":  "A_DEFINIR"
+                                                                 },
+                                                                 {
+                                                                     "id":  "proveniencia",
+                                                                     "requisito":  "Demonstrar proveni?ncia rastre?vel e cadeia de aquisi??o e integridade de cada caso.",
+                                                                     "evidencia_comprovada":  [
+                                                                                                  "H? artefatos locais e identificadores de fonte/modelo transcritos nos registros; hashes dos artefatos referenciados foram conferidos."
+                                                                                              ],
+                                                                     "declaracao_existente":  [
+                                                                                                  "P9 indica Open-Meteo Single Runs API; P10/P11 indicam fonte Open-Meteo nos respectivos registros.",
+                                                                                                  "Modo C V3 classifica a proveni?ncia dos tr?s casos como INDETERMINADA."
+                                                                                              ],
+                                                                     "lacuna":  [
+                                                                                    "Cadeia completa de aquisi??o externa n?o comprovada; par?metros e respostas arquivadas da origem n?o demonstrados integralmente."
+                                                                                ],
+                                                                     "condicao_documental_de_atendimento":  "Apresentar para cada caso evid?ncia rastre?vel da cadeia de aquisi??o e integridade, incluindo par?metros e respostas arquivadas da origem.",
+                                                                     "responsavel_pela_validacao":  "A_DEFINIR"
+                                                                 },
+                                                                 {
+                                                                     "id":  "espacialidade",
+                                                                     "requisito":  "Documentar georreferenciamento verific?vel e demonstrar equival?ncia espacial pertinente ao desenho.",
+                                                                     "evidencia_comprovada":  [
+                                                                                                  "Coordenadas s?o declaradas nos registros; a caracteriza??o descreve consist?ncia estrutural, sem comprovar equival?ncia geogr?fica."
+                                                                                              ],
+                                                                     "declaracao_existente":  [
+                                                                                                  "P9/P10/P11 declaram coordenadas e sele??o/condi??o land; parecer registra CRS, resolu??o verific?vel e identidade/?ndice da c?lula ausentes."
+                                                                                              ],
+                                                                     "lacuna":  [
+                                                                                    "CRS, resolu??o verific?vel, identificador/?ndice de c?lula e equival?ncia geogr?fica n?o demonstrados; igualdade de coordenadas armazenadas n?o ? prova suficiente."
+                                                                                ],
+                                                                     "condicao_documental_de_atendimento":  "Fornecer metadados verific?veis de CRS, coordenadas geod?sicas, resolu??o e identifica??o da c?lula; documentar demonstra??o de equival?ncia espacial sem depender apenas da igualdade das coordenadas armazenadas.",
+                                                                     "responsavel_pela_validacao":  "A_DEFINIR"
+                                                                 },
+                                                                 {
+                                                                     "id":  "temporalidade",
+                                                                     "requisito":  "Documentar janela comum adequada ao desenho e conven??o temporal consistente para execu??o e validade.",
+                                                                     "evidencia_comprovada":  [
+                                                                                                  "As janelas congeladas s?o P9 2026-10-03 a 2026-10-04, P10 2026-04-02 a 2026-04-03 e P11 2026-04-15 a 2026-04-16; n?o h? interse??o temporal entre pares nas janelas examinadas."
+                                                                                              ],
+                                                                     "declaracao_existente":  [
+                                                                                                  "P9 tem timestamps sem offset uniforme; P10/P11 declaram offset. O parecer requer comprova??o de run_datetime, forecast_datetime, horizonte e fuso em conven??o consistente."
+                                                                                              ],
+                                                                     "lacuna":  [
+                                                                                    "N?o existe janela comum de validade nas janelas congeladas; identidade de execu??o/fuso n?o tem evid?ncia uniforme suficiente."
+                                                                                ],
+                                                                     "condicao_documental_de_atendimento":  "Disponibilizar janela comum adequada ao desenho e comprovar run_datetime, forecast_datetime, horizonte e fuso com conven??o consistente.",
+                                                                     "responsavel_pela_validacao":  "A_DEFINIR"
+                                                                 },
+                                                                 {
+                                                                     "id":  "variaveis_unidades_ausencias",
+                                                                     "requisito":  "Documentar defini??es, unidades e disponibilidade das vari?veis requeridas e tratar explicitamente aus?ncias sob protocolo aprovado.",
+                                                                     "evidencia_comprovada":  [
+                                                                                                  "A caracteriza??o registra 14 vari?veis estruturadas e precipita??o com 47 valores num?ricos e 1 ausente em 48 para cada caso; unidade de precipita??o declarada como mm."
+                                                                                              ],
+                                                                     "declaracao_existente":  [
+                                                                                                  "Parecer informa unidades declaradas e condiciona desbloqueio ? documenta??o das vari?veis requeridas e tratamento de aus?ncias segundo protocolo aprovado.",
+                                                                                                  "Modo C V3 reporta propriedades estruturais e ressalva que isso n?o demonstra validade cient?fica."
+                                                                                              ],
+                                                                     "lacuna":  [
+                                                                                    "Adequa??o cient?fica das vari?veis e unidades n?o homologada; tratamento/adequa??o da aus?ncia n?o aprovado por protocolo documentado."
+                                                                                ],
+                                                                     "condicao_documental_de_atendimento":  "Documentar defini??es, unidades e disponibilidade das vari?veis requeridas pelo desenho e registrar tratamento expl?cito das aus?ncias conforme protocolo aprovado.",
+                                                                     "responsavel_pela_validacao":  "A_DEFINIR"
+                                                                 },
+                                                                 {
+                                                                     "id":  "reavaliacao",
+                                                                     "requisito":  "Reavaliar documentalmente a elegibilidade depois de atendidas as condi??es precedentes.",
+                                                                     "evidencia_comprovada":  [
+                                                                                                  "Parecer V2 decide NENHUM_PAR_APTO; P9/P10, P9/P11 e P10/P11 s?o NAO_APTO para as janelas atualmente congeladas."
+                                                                                              ],
+                                                                     "declaracao_existente":  [
+                                                                                                  "O parecer estabelece reavalia??o ap?s atendimento das condi??es e declara que isso n?o implica aprova??o autom?tica."
+                                                                                              ],
+                                                                     "lacuna":  [
+                                                                                    "Condi??es de desbloqueio ainda n?o demonstradas como atendidas; n?o h? reavalia??o subsequente registrada."
+                                                                                ],
+                                                                     "condicao_documental_de_atendimento":  "Ap?s documentar as condi??es aplic?veis, emitir nova reavalia??o de elegibilidade com escopo, evid?ncias e decis?o expl?citos; a decis?o permanece sujeita ? valida??o respons?vel e n?o ? autom?tica.",
+                                                                     "responsavel_pela_validacao":  "A_DEFINIR"
+                                                                 }
+                                                             ],
+                                    "decisoes_vigentes":  {
+                                                              "resultado":  "NENHUM_PAR_APTO",
+                                                              "pares":  [
+                                                                            "P9/P10: NAO_APTO",
+                                                                            "P9/P11: NAO_APTO",
+                                                                            "P10/P11: NAO_APTO"
+                                                                        ],
+                                                              "comparacao_propriamente_dita":  "NAO_REALIZADA",
+                                                              "metricas_comparativas":  "NAO_CALCULADAS",
+                                                              "promocao_a_APTO":  false,
+                                                              "homologacao":  "NAO_CONFERIDA",
+                                                              "autorizacao_operacional":  "NAO_CONFERIDA"
+                                                          },
+                                    "limitacoes_de_escopo":  [
+                                                                 "Restrito aos artefatos locais e ?s janelas congeladas examinadas no parecer V2.",
+                                                                 "N?o avalia outras extra??es, per?odos ou desenhos de estudo.",
+                                                                 "Caracteriza??o estrutural/descritiva n?o prova validade cient?fica, proveni?ncia, equival?ncia espacial nem aptid?o para compara??o.",
+                                                                 "Declara??es de fonte, modelo, coordenadas, sele??o espacial e unidades n?o s?o tratadas como comprova??o independente al?m do que os documentos expressamente confirmam.",
+                                                                 "Este protocolo formaliza condi??es documentais existentes no parecer; n?o cria crit?rios cient?ficos, limiares, fontes ou respons?veis nominais."
+                                                             ],
+                                    "clausula_de_nao_promocao":  "O atendimento documental dos requisitos deste protocolo, isoladamente, n?o concede APTO, n?o constitui homologa??o e n?o autoriza uso operacional. A elegibilidade depende de reavalia??o expl?cita e valida??o respons?vel; n?o h? aprova??o autom?tica."
+                                },
+    "ressalvas_documentais":  [
+                                  "226 interrogacoes literais registradas no marco",
+                                  "Origem do timestamp V1 nao comprovada",
+                                  "Correcao textual depende de confronto com as fontes"
+                              ],
+    "decisao":  "SANEAMENTO_COM_RESSALVAS",
+    "auditoria_v2":  "PENDENTE",
+    "elegibilidade":  "NENHUM_PAR_APTO",
+    "metricas_comparativas":  "NAO_CALCULADAS",
+    "homologacao":  false,
+    "autorizacao_operacional":  false
+}

@@ -1,0 +1,1327 @@
+{
+  "identification": {
+    "mission": "MP-01.24 / WP-02",
+    "package": "B",
+    "version": "3.0",
+    "generated_utc": "2026-12-01T13:16:40.597419+00:00",
+    "audit_script": "research_outputs/MP-01.24.1/WP-02/auditar_proveniencia_integral_v3.py"
+  },
+  "scope": {
+    "prior_index": "research_outputs/MP-01.24.1/WP-02/pacote_b_proveniencia_qualificado_v2.json",
+    "prior_inspected_file_count": 60,
+    "audited_files": 63,
+    "expanded_to": "60 archivos indexados por v2 + artefactos relacionados das duas execuções; sem varredura genérica do repositório."
+  },
+  "files": [
+    {
+      "caminho": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+      "tamanho_bytes": 281903,
+      "sha256_auditoria": "37e6b90deb0af4ff3ccd1dab07910931516ec0fe740e78dd793d77bf4652aab4",
+      "sha256_referencia": "37e6b90deb0af4ff3ccd1dab07910931516ec0fe740e78dd793d77bf4652aab4",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+      "tamanho_bytes": 281773,
+      "sha256_auditoria": "5c527dcca4916a9aa73e16db8922e7b355c9c699cf3c5f008ee97b7915aa81c7",
+      "sha256_referencia": "5c527dcca4916a9aa73e16db8922e7b355c9c699cf3c5f008ee97b7915aa81c7",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "raw/g74_p0/canonical_staging/regression_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+      "tamanho_bytes": 281881,
+      "sha256_auditoria": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6",
+      "sha256_referencia": "4b245ddf0c223de2b2de6077605b94a675c3cd83078fdd1a6c1dc68c84dd87a6",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "raw/g74_p0/hail_evidence/hail_evidence_ecmwf_ifs025_20260402T0000_20261010T202557125036Z.json",
+      "tamanho_bytes": 9002,
+      "sha256_auditoria": "683f01a7f6b97dceee2c2cd82447b09dfb0f82d1d306b4a53313839becfa9398",
+      "sha256_referencia": "683f01a7f6b97dceee2c2cd82447b09dfb0f82d1d306b4a53313839becfa9398",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "raw/g74_p0/hail_evidence/hail_evidence_ecmwf_ifs025_20260415T0000_20261010T202558289727Z.json",
+      "tamanho_bytes": 8867,
+      "sha256_auditoria": "673dacdb0cd10eafbf17a85ef72af28dffee190703cf53fa08051416ea70ed90",
+      "sha256_referencia": "673dacdb0cd10eafbf17a85ef72af28dffee190703cf53fa08051416ea70ed90",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "raw/g74_p0/hail_evidence/hail_evidence_ecmwf_ifs025_20261003T0000_20261010T202559134099Z.json",
+      "tamanho_bytes": 8987,
+      "sha256_auditoria": "19deee875c9e4d1210e695de9453db990560b12a8fb45daf4e6d6ffe600daca4",
+      "sha256_referencia": "19deee875c9e4d1210e695de9453db990560b12a8fb45daf4e6d6ffe600daca4",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+      "tamanho_bytes": 14091,
+      "sha256_auditoria": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314",
+      "sha256_referencia": "554d6e40954bb684b368319b1c55d50aba4ca753788af32d2eef4fcc1ba2a314",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+      "tamanho_bytes": 13961,
+      "sha256_auditoria": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285",
+      "sha256_referencia": "aa1be4dfd2c4bbd8b61c0fa6ce9d15f64f3eb6440423276a0b604802ff70d285",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261007T131010Z.json",
+      "tamanho_bytes": 14069,
+      "sha256_auditoria": "9ee52c207f6b6f8cf4f780ce5176fc4a0d3a6c16d990e201499b5a9aa5d5c245",
+      "sha256_referencia": "9ee52c207f6b6f8cf4f780ce5176fc4a0d3a6c16d990e201499b5a9aa5d5c245",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "raw/g74_p0/p9_ecmwf_ifs025_20261003T0000_20261015T172716Z.json",
+      "tamanho_bytes": 14070,
+      "sha256_auditoria": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068",
+      "sha256_referencia": "d06871b6e3221bc993aded15f340ffe9cf5a35552326d7b5408b3b05fcd1b068",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "raw/g74_p0/p9_ecmwf_ifs_20260402T0000_20261015T172717Z.json",
+      "tamanho_bytes": 14023,
+      "sha256_auditoria": "6d02f86b8093472d29fed978b1e25888a8c5e09dc56a91455bf2bc134dfc7054",
+      "sha256_referencia": "6d02f86b8093472d29fed978b1e25888a8c5e09dc56a91455bf2bc134dfc7054",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "raw/g74_p0/p9_ecmwf_ifs_20260415T0000_20261015T172718Z.json",
+      "tamanho_bytes": 13904,
+      "sha256_auditoria": "bf830a9439cce988950fdad04cd99976ac5595f031021e8583e696b0a7984c24",
+      "sha256_referencia": "bf830a9439cce988950fdad04cd99976ac5595f031021e8583e696b0a7984c24",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "raw/g74_p0/p9_ecmwf_ifs_20261003T0000_20261015T172719Z.json",
+      "tamanho_bytes": 13993,
+      "sha256_auditoria": "3f6519d3a61cd2aaf36d3c6509a5ee4245d3e6fe7c20bc10a3e2d4b9f8dc9f8d",
+      "sha256_referencia": "3f6519d3a61cd2aaf36d3c6509a5ee4245d3e6fe7c20bc10a3e2d4b9f8dc9f8d",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "raw/g74_p0/temporal_overlap_p10_ecmwf_ifs025_20260414T0000.json",
+      "tamanho_bytes": 6196,
+      "sha256_auditoria": "d288c55b2c5e939c6a4ae5b6ff240c0c2da0690111956250a1da45ddf65c5d5a",
+      "sha256_referencia": "d288c55b2c5e939c6a4ae5b6ff240c0c2da0690111956250a1da45ddf65c5d5a",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RAW_FONTE_CANDIDATA"
+    },
+    {
+      "caminho": "reports/g74_p0/MP0112_P9_REEXECUCAO_20261015_142510.txt",
+      "tamanho_bytes": 1027,
+      "sha256_auditoria": "31c58a7efea1ce4226adbb844bd0ccec86fb515a19091686cfeba3760e24819f",
+      "sha256_referencia": "31c58a7efea1ce4226adbb844bd0ccec86fb515a19091686cfeba3760e24819f",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/P9_CORRECAO_GATE_20261015_142713.txt",
+      "tamanho_bytes": 2142,
+      "sha256_auditoria": "667f9797cbe1651865b88b61c3ccd1fd87fc7389607b5baeb7e7959f545a920c",
+      "sha256_referencia": "667f9797cbe1651865b88b61c3ccd1fd87fc7389607b5baeb7e7959f545a920c",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/hail_evidence_ecmwf_ifs025_20260402T0000_20261010T202557126068Z.json",
+      "tamanho_bytes": 4409,
+      "sha256_auditoria": "f5f8589c909311b334491d52b0e2f923770aa31bc3e45f67e7c6b2d4e7232d85",
+      "sha256_referencia": "f5f8589c909311b334491d52b0e2f923770aa31bc3e45f67e7c6b2d4e7232d85",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/hail_evidence_ecmwf_ifs025_20260402T0000_20261010T202557126068Z.txt",
+      "tamanho_bytes": 2908,
+      "sha256_auditoria": "b86b9067a4cd1edc9cf383ec250c6853c960c64d803cacaf1f607d29200a76a9",
+      "sha256_referencia": "b86b9067a4cd1edc9cf383ec250c6853c960c64d803cacaf1f607d29200a76a9",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/hail_evidence_ecmwf_ifs025_20260415T0000_20261010T202558290731Z.json",
+      "tamanho_bytes": 4397,
+      "sha256_auditoria": "8d4557b9c905ee0d4382ed6cb55ddbc9ae62d808a79fb5410a7dd6c175f18680",
+      "sha256_referencia": "8d4557b9c905ee0d4382ed6cb55ddbc9ae62d808a79fb5410a7dd6c175f18680",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/hail_evidence_ecmwf_ifs025_20260415T0000_20261010T202558290731Z.txt",
+      "tamanho_bytes": 2896,
+      "sha256_auditoria": "8129ad71da967f94482d6ac17525165b83f21d206438504536bf5673f756e5bb",
+      "sha256_referencia": "8129ad71da967f94482d6ac17525165b83f21d206438504536bf5673f756e5bb",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/hail_evidence_ecmwf_ifs025_20261003T0000_20261010T202559135119Z.json",
+      "tamanho_bytes": 4403,
+      "sha256_auditoria": "1405cd18243d7be7803330ff1d8c16b938a3a90a13a260f1dc0c0f00efab32cd",
+      "sha256_referencia": "1405cd18243d7be7803330ff1d8c16b938a3a90a13a260f1dc0c0f00efab32cd",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/hail_evidence_ecmwf_ifs025_20261003T0000_20261010T202559135119Z.txt",
+      "tamanho_bytes": 2902,
+      "sha256_auditoria": "c36cdb4d6c3c47c626e1d76732505112a7db22d668dc7ca84ab808fb99a72211",
+      "sha256_referencia": "c36cdb4d6c3c47c626e1d76732505112a7db22d668dc7ca84ab808fb99a72211",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/mp011_mp012_raw_integration_20261003.json",
+      "tamanho_bytes": 27756,
+      "sha256_auditoria": "c78ca581e734abbf86ee272737575b26d9533423d21416848b19301d3a7c6227",
+      "sha256_referencia": "c78ca581e734abbf86ee272737575b26d9533423d21416848b19301d3a7c6227",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/mp011_mp012_raw_integration_20261003_20261013T195222Z.json",
+      "tamanho_bytes": 17742,
+      "sha256_auditoria": "ccb7b0ed57e4d3c7e2be57f268d97de11d2993dfa92f09ec09f1050f1aa14a98",
+      "sha256_referencia": "ccb7b0ed57e4d3c7e2be57f268d97de11d2993dfa92f09ec09f1050f1aa14a98",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/mp011_mp012_raw_integration_20261003_20261015T142034Z.json",
+      "tamanho_bytes": 17742,
+      "sha256_auditoria": "ccb7b0ed57e4d3c7e2be57f268d97de11d2993dfa92f09ec09f1050f1aa14a98",
+      "sha256_referencia": "ccb7b0ed57e4d3c7e2be57f268d97de11d2993dfa92f09ec09f1050f1aa14a98",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/mp011_mp012_raw_integration_20261003_20261015T142225Z.json",
+      "tamanho_bytes": 17777,
+      "sha256_auditoria": "6ee0b97f4affa18938316154301f37e1279840be0b64470f48798972d25ce31c",
+      "sha256_referencia": "6ee0b97f4affa18938316154301f37e1279840be0b64470f48798972d25ce31c",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/mp011_mp012_raw_integration_20261003_20261015T142313Z.json",
+      "tamanho_bytes": 17742,
+      "sha256_auditoria": "ccb7b0ed57e4d3c7e2be57f268d97de11d2993dfa92f09ec09f1050f1aa14a98",
+      "sha256_referencia": "ccb7b0ed57e4d3c7e2be57f268d97de11d2993dfa92f09ec09f1050f1aa14a98",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/mp011_mp012_raw_integration_20261003_20261015T142622Z.json",
+      "tamanho_bytes": 17742,
+      "sha256_auditoria": "ccb7b0ed57e4d3c7e2be57f268d97de11d2993dfa92f09ec09f1050f1aa14a98",
+      "sha256_referencia": "ccb7b0ed57e4d3c7e2be57f268d97de11d2993dfa92f09ec09f1050f1aa14a98",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/mp011_mp012_raw_integration_20261013.json",
+      "tamanho_bytes": 17686,
+      "sha256_auditoria": "304288f2088e15fbfc01601fca8fbc2a55f018edf9e324ab3a319ee23d018881",
+      "sha256_referencia": "304288f2088e15fbfc01601fca8fbc2a55f018edf9e324ab3a319ee23d018881",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_evidence/mp011_mp012_raw_inventory_20261015T142328Z.json",
+      "tamanho_bytes": 3822,
+      "sha256_auditoria": "96a1a5a04cd8b07fa297e317072c46099d9e255538bae4f933563fd35939178a",
+      "sha256_referencia": "96a1a5a04cd8b07fa297e317072c46099d9e255538bae4f933563fd35939178a",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/hail_scientific_reference_manifest.example.csv",
+      "tamanho_bytes": 97,
+      "sha256_auditoria": "6433f089dbef3419f0335211dde0a3c55486efdd50c6ab3c860bb69bca7d3244",
+      "sha256_referencia": "6433f089dbef3419f0335211dde0a3c55486efdd50c6ab3c860bb69bca7d3244",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "MANIFESTO_CANDIDATO"
+    },
+    {
+      "caminho": "reports/g74_p0/p7_contract_validation_20261007T125629Z.json",
+      "tamanho_bytes": 1099023,
+      "sha256_auditoria": "65e74da19c2b23c2616f318c4d9c04022f6dec396d2847cd62f795f62aad073c",
+      "sha256_referencia": "65e74da19c2b23c2616f318c4d9c04022f6dec396d2847cd62f795f62aad073c",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/p7_contract_validation_recovery_20261013.json",
+      "tamanho_bytes": 2378,
+      "sha256_auditoria": "e90c216e7fec03f8c63ed7f1f1b7148060732e854ff8441c57433b283a130858",
+      "sha256_referencia": "e90c216e7fec03f8c63ed7f1f1b7148060732e854ff8441c57433b283a130858",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/p8_controlled_integration_20261007T130339Z.json",
+      "tamanho_bytes": 4940,
+      "sha256_auditoria": "aede6e4af625f5e228e8dcba8d8ef638b821f06fc2ba4c733a00d24f4e9fa775",
+      "sha256_referencia": "aede6e4af625f5e228e8dcba8d8ef638b821f06fc2ba4c733a00d24f4e9fa775",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/p8_controlled_integration_recovery_20261013.json",
+      "tamanho_bytes": 2160,
+      "sha256_auditoria": "4564a282c080fb3f94161093283aa33ea8acb50997a5ebdac4989cb7d63a1985",
+      "sha256_referencia": "4564a282c080fb3f94161093283aa33ea8acb50997a5ebdac4989cb7d63a1985",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/p9_gate_recovery_20261013.json",
+      "tamanho_bytes": 2302,
+      "sha256_auditoria": "8485b1980dceb884f7f178a12a9d868d481bfa708442988501512fab2f7fd073",
+      "sha256_referencia": "8485b1980dceb884f7f178a12a9d868d481bfa708442988501512fab2f7fd073",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/p9_regression_validation_20261007T131012Z.json",
+      "tamanho_bytes": 3710,
+      "sha256_auditoria": "4de588d6b34573d3a05acc45fa222d25daf55c341a7e8a1cb9fb72fef4d30745",
+      "sha256_referencia": "4de588d6b34573d3a05acc45fa222d25daf55c341a7e8a1cb9fb72fef4d30745",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/p9_regression_validation_20261010T201314Z.json",
+      "tamanho_bytes": 3592,
+      "sha256_auditoria": "37d9f2cdefab5eccc9b576aa16498e0c19c197e3f6c65d4b6d7e786616eabe31",
+      "sha256_referencia": "37d9f2cdefab5eccc9b576aa16498e0c19c197e3f6c65d4b6d7e786616eabe31",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "reports/g74_p0/p9_regression_validation_20261015T172719Z.json",
+      "tamanho_bytes": 3864,
+      "sha256_auditoria": "9d456df06f9cbd011545423d6b0cf46b54a5bc6700d9770fec31faa618597e16",
+      "sha256_referencia": "9d456df06f9cbd011545423d6b0cf46b54a5bc6700d9770fec31faa618597e16",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RELATORIO_OPERACIONAL"
+    },
+    {
+      "caminho": "research_outputs/MP-01.24.1/manifesto_pendencias_mp0124_3.json",
+      "tamanho_bytes": 1290,
+      "sha256_auditoria": "ed77dd080c6ab5af2f55e2520a2ed07683e4e4f9c10db1dc4b78e4df846d3c68",
+      "sha256_referencia": null,
+      "tipo_referencia_hash": null,
+      "confronto_v2": "SEM_HASH_DECLARADO",
+      "classe_v2": "ARTEFATO_EXECUCAO_RELACIONADO"
+    },
+    {
+      "caminho": "research_outputs/MP-01.24.1/matriz_compatibilidade_mp0124_2.json",
+      "tamanho_bytes": 22841,
+      "sha256_auditoria": "5e6c776ce6955c0804e0b9fefb4f6f7043a14e542157e04bccb56c9839264242",
+      "sha256_referencia": "5e6c776ce6955c0804e0b9fefb4f6f7043a14e542157e04bccb56c9839264242",
+      "tipo_referencia_hash": "MANIFESTO_PENDENCIAS_MP0124_3",
+      "confronto_v2": "HASH_CONFIRMADO_NO_MANIFESTO",
+      "classe_v2": "ARTEFATO_EXECUCAO_RELACIONADO"
+    },
+    {
+      "caminho": "research_outputs/MP-01.24.1/registro_pendencias_mp0124_3.json",
+      "tamanho_bytes": 10037,
+      "sha256_auditoria": "23b2889d2033dba5bc9cdc68f9aa30f634b1a790d1a48597109233b0cd2dc3c3",
+      "sha256_referencia": null,
+      "tipo_referencia_hash": null,
+      "confronto_v2": "SEM_HASH_DECLARADO",
+      "classe_v2": "ARTEFATO_EXECUCAO_RELACIONADO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EVIDENCIAS_V1/manifesto_governanca_cape_v1_f49d7728a7da.json",
+      "tamanho_bytes": 3683,
+      "sha256_auditoria": "b385c3544d09d8b10282770ed6a114cfd299a5dd11f09d01e189eab66304ed88",
+      "sha256_referencia": "b385c3544d09d8b10282770ed6a114cfd299a5dd11f09d01e189eab66304ed88",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "MANIFESTO_CANDIDATO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EVIDENCIAS_V1/manifesto_governanca_cape_v2_fc6748b24915.json",
+      "tamanho_bytes": 5508,
+      "sha256_auditoria": "fc6748b24915834918d08bdae176d324da47187339b5d7eb58fd541cf981eed2",
+      "sha256_referencia": "fc6748b24915834918d08bdae176d324da47187339b5d7eb58fd541cf981eed2",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "MANIFESTO_CANDIDATO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EVIDENCIAS_V1/relatorio_integridade_independente_cape_v1_cd2bf397ac67.json",
+      "tamanho_bytes": 3922,
+      "sha256_auditoria": "cd2bf397ac673c4e6b97a29693f87e576e0308dce7910949a37197b789235fab",
+      "sha256_referencia": "cd2bf397ac673c4e6b97a29693f87e576e0308dce7910949a37197b789235fab",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "ARTEFATO_DOCUMENTAL_OU_DERIVADO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EVIDENCIAS_V1/relatorio_integridade_independente_cape_v2_b7b8d88d8563.json",
+      "tamanho_bytes": 4934,
+      "sha256_auditoria": "b7b8d88d856356a157badccd2fc9886e9523192e30541796d26c68c21af4035c",
+      "sha256_referencia": "b7b8d88d856356a157badccd2fc9886e9523192e30541796d26c68c21af4035c",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "ARTEFATO_DOCUMENTAL_OU_DERIVADO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/contrato_candidato_run_real_v1.json",
+      "tamanho_bytes": 594,
+      "sha256_auditoria": "82f4d6ea3ce072e6aa924f88a88a94502d6b8a2fe40608a0f61d82f80f621038",
+      "sha256_referencia": "82f4d6ea3ce072e6aa924f88a88a94502d6b8a2fe40608a0f61d82f80f621038",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "CONTRATO_EXECUCAO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/evidencia_disponibilidade_run_real.json",
+      "tamanho_bytes": 677,
+      "sha256_auditoria": "d7f362a04eb9f62ce3d17ec699e8d1a7b60a37fff1082aac8b55c53ffd50f015",
+      "sha256_referencia": "d7f362a04eb9f62ce3d17ec699e8d1a7b60a37fff1082aac8b55c53ffd50f015",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "EVIDENCIA_DISPONIBILIDADE"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/evidencia_identidade_celula_run_real.json",
+      "tamanho_bytes": 621,
+      "sha256_auditoria": "96c83fd43836f2208fe1de6554dcef07096035791fff1b97c757b39273dc7346",
+      "sha256_referencia": "96c83fd43836f2208fe1de6554dcef07096035791fff1b97c757b39273dc7346",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "EVIDENCIA_IDENTIDADE_ESPACIAL"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/evidencia_proveniencia_run_real.json",
+      "tamanho_bytes": 2074,
+      "sha256_auditoria": "d92a0aa032fa84e596bc2491306e39ba5000c84ba3c8a3803b57f25d900bc8fd",
+      "sha256_referencia": "d92a0aa032fa84e596bc2491306e39ba5000c84ba3c8a3803b57f25d900bc8fd",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "EVIDENCIA_PROVENIENCIA_EXECUCAO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape.json",
+      "tamanho_bytes": 1834,
+      "sha256_auditoria": "20803f95376e2854b593d0e8a18f700a7419f90b775344f0df9a1d86b09797d1",
+      "sha256_referencia": "20803f95376e2854b593d0e8a18f700a7419f90b775344f0df9a1d86b09797d1",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "REGISTRO_MANIFESTO_EXECUCAO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape_v2.json",
+      "tamanho_bytes": 2398,
+      "sha256_auditoria": "129be1466e920f56cc5403f37ebbcce0a403c5e8d9291df78ccdb749209c6caa",
+      "sha256_referencia": "129be1466e920f56cc5403f37ebbcce0a403c5e8d9291df78ccdb749209c6caa",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "REGISTRO_MANIFESTO_EXECUCAO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/open_meteo_original_response.json",
+      "tamanho_bytes": 5319,
+      "sha256_auditoria": "24c9d18193dda53bffad6506908ab1d266984e34180f5852fc77ddd4e35fe3fd",
+      "sha256_referencia": "24c9d18193dda53bffad6506908ab1d266984e34180f5852fc77ddd4e35fe3fd",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RESPOSTA_ORIGINAL_EXECUCAO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/registro_execucao_real_run_cape.json",
+      "tamanho_bytes": 3690,
+      "sha256_auditoria": "e73593f52d517f1baa512a4c45b6ef59bb8276fa128a69e30cf42e038c8b27a2",
+      "sha256_referencia": "e73593f52d517f1baa512a4c45b6ef59bb8276fa128a69e30cf42e038c8b27a2",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "REGISTRO_MANIFESTO_EXECUCAO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/relatorio_execucao_real_run_cape.json",
+      "tamanho_bytes": 3546,
+      "sha256_auditoria": "97ddcccecc4a15d609f2731767129c4de531ef1d134266ef0a5a547f7c9cf5da",
+      "sha256_referencia": "97ddcccecc4a15d609f2731767129c4de531ef1d134266ef0a5a547f7c9cf5da",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "ARTEFATO_EXECUCAO_REAL"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/relatorio_execucao_real_run_cape.md",
+      "tamanho_bytes": 937,
+      "sha256_auditoria": "00e0bb22ebaa8c421bbe84b7e10edd0eb4f0f975b2b73d1684d294e50beca73e",
+      "sha256_referencia": "00e0bb22ebaa8c421bbe84b7e10edd0eb4f0f975b2b73d1684d294e50beca73e",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "ARTEFATO_EXECUCAO_REAL"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/contrato_candidato_run_real_v1.json",
+      "tamanho_bytes": 595,
+      "sha256_auditoria": "25aa5104b5b009d7ab2a794414fa27471929fca7840e177167cbae3918e0d87c",
+      "sha256_referencia": "25aa5104b5b009d7ab2a794414fa27471929fca7840e177167cbae3918e0d87c",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "CONTRATO_EXECUCAO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/evidencia_disponibilidade_run_real.json",
+      "tamanho_bytes": 678,
+      "sha256_auditoria": "3113b76b06104448277644687f4b89cf1ba5777b65596766be55624d1af09779",
+      "sha256_referencia": "3113b76b06104448277644687f4b89cf1ba5777b65596766be55624d1af09779",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "EVIDENCIA_DISPONIBILIDADE"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/evidencia_identidade_celula_run_real.json",
+      "tamanho_bytes": 570,
+      "sha256_auditoria": "5a5bbee84e1b0a96e1c48a0825d30a1f71fa74b702d1a607c862f9b072e5681a",
+      "sha256_referencia": "5a5bbee84e1b0a96e1c48a0825d30a1f71fa74b702d1a607c862f9b072e5681a",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "EVIDENCIA_IDENTIDADE_ESPACIAL"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/evidencia_proveniencia_run_real.json",
+      "tamanho_bytes": 2034,
+      "sha256_auditoria": "a0b1eed23feb93545e9205dab1c46727d9041a917b2e859bdc4e54c728c6b051",
+      "sha256_referencia": "a0b1eed23feb93545e9205dab1c46727d9041a917b2e859bdc4e54c728c6b051",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "EVIDENCIA_PROVENIENCIA_EXECUCAO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/manifesto_execucao_real_run_cape.json",
+      "tamanho_bytes": 1845,
+      "sha256_auditoria": "724b540dca6de6e5781eecb0ecca9ec88c9eddde088f41ae3fe48f72dd93d8dc",
+      "sha256_referencia": "724b540dca6de6e5781eecb0ecca9ec88c9eddde088f41ae3fe48f72dd93d8dc",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "REGISTRO_MANIFESTO_EXECUCAO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/open_meteo_original_response.json",
+      "tamanho_bytes": 111,
+      "sha256_auditoria": "a7c92cb9c4a38ea06b14de3860198a75cce1287dd8e96a8d2bedb6057dfec85a",
+      "sha256_referencia": "a7c92cb9c4a38ea06b14de3860198a75cce1287dd8e96a8d2bedb6057dfec85a",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "RESPOSTA_ORIGINAL_EXECUCAO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/registro_execucao_real_run_cape.json",
+      "tamanho_bytes": 3640,
+      "sha256_auditoria": "8a74a073f88a9f30b93fd1ebb84f379b9301704f4ecae906f4f0807be85a8098",
+      "sha256_referencia": "8a74a073f88a9f30b93fd1ebb84f379b9301704f4ecae906f4f0807be85a8098",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "REGISTRO_MANIFESTO_EXECUCAO"
+    }
+  ],
+  "manifest_comparisons": [
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/open_meteo_original_response.json",
+      "declared_sha256": "24c9d18193dda53bffad6506908ab1d266984e34180f5852fc77ddd4e35fe3fd",
+      "actual_sha256": "24c9d18193dda53bffad6506908ab1d266984e34180f5852fc77ddd4e35fe3fd",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/contrato_candidato_run_real_v1.json",
+      "declared_sha256": "82f4d6ea3ce072e6aa924f88a88a94502d6b8a2fe40608a0f61d82f80f621038",
+      "actual_sha256": "82f4d6ea3ce072e6aa924f88a88a94502d6b8a2fe40608a0f61d82f80f621038",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/evidencia_disponibilidade_run_real.json",
+      "declared_sha256": "d7f362a04eb9f62ce3d17ec699e8d1a7b60a37fff1082aac8b55c53ffd50f015",
+      "actual_sha256": "d7f362a04eb9f62ce3d17ec699e8d1a7b60a37fff1082aac8b55c53ffd50f015",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/evidencia_identidade_celula_run_real.json",
+      "declared_sha256": "96c83fd43836f2208fe1de6554dcef07096035791fff1b97c757b39273dc7346",
+      "actual_sha256": "96c83fd43836f2208fe1de6554dcef07096035791fff1b97c757b39273dc7346",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/evidencia_proveniencia_run_real.json",
+      "declared_sha256": "d92a0aa032fa84e596bc2491306e39ba5000c84ba3c8a3803b57f25d900bc8fd",
+      "actual_sha256": "d92a0aa032fa84e596bc2491306e39ba5000c84ba3c8a3803b57f25d900bc8fd",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/registro_execucao_real_run_cape.json",
+      "declared_sha256": "e73593f52d517f1baa512a4c45b6ef59bb8276fa128a69e30cf42e038c8b27a2",
+      "actual_sha256": "e73593f52d517f1baa512a4c45b6ef59bb8276fa128a69e30cf42e038c8b27a2",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape_v2.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/contrato_candidato_run_real_v1.json",
+      "declared_sha256": "82f4d6ea3ce072e6aa924f88a88a94502d6b8a2fe40608a0f61d82f80f621038",
+      "actual_sha256": "82f4d6ea3ce072e6aa924f88a88a94502d6b8a2fe40608a0f61d82f80f621038",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape_v2.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/evidencia_disponibilidade_run_real.json",
+      "declared_sha256": "d7f362a04eb9f62ce3d17ec699e8d1a7b60a37fff1082aac8b55c53ffd50f015",
+      "actual_sha256": "d7f362a04eb9f62ce3d17ec699e8d1a7b60a37fff1082aac8b55c53ffd50f015",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape_v2.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/evidencia_identidade_celula_run_real.json",
+      "declared_sha256": "96c83fd43836f2208fe1de6554dcef07096035791fff1b97c757b39273dc7346",
+      "actual_sha256": "96c83fd43836f2208fe1de6554dcef07096035791fff1b97c757b39273dc7346",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape_v2.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/evidencia_proveniencia_run_real.json",
+      "declared_sha256": "d92a0aa032fa84e596bc2491306e39ba5000c84ba3c8a3803b57f25d900bc8fd",
+      "actual_sha256": "d92a0aa032fa84e596bc2491306e39ba5000c84ba3c8a3803b57f25d900bc8fd",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape_v2.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/open_meteo_original_response.json",
+      "declared_sha256": "24c9d18193dda53bffad6506908ab1d266984e34180f5852fc77ddd4e35fe3fd",
+      "actual_sha256": "24c9d18193dda53bffad6506908ab1d266984e34180f5852fc77ddd4e35fe3fd",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape_v2.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/registro_execucao_real_run_cape.json",
+      "declared_sha256": "e73593f52d517f1baa512a4c45b6ef59bb8276fa128a69e30cf42e038c8b27a2",
+      "actual_sha256": "e73593f52d517f1baa512a4c45b6ef59bb8276fa128a69e30cf42e038c8b27a2",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape_v2.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/relatorio_execucao_real_run_cape.json",
+      "declared_sha256": "97ddcccecc4a15d609f2731767129c4de531ef1d134266ef0a5a547f7c9cf5da",
+      "actual_sha256": "97ddcccecc4a15d609f2731767129c4de531ef1d134266ef0a5a547f7c9cf5da",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape_v2.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/relatorio_execucao_real_run_cape.md",
+      "declared_sha256": "00e0bb22ebaa8c421bbe84b7e10edd0eb4f0f975b2b73d1684d294e50beca73e",
+      "actual_sha256": "00e0bb22ebaa8c421bbe84b7e10edd0eb4f0f975b2b73d1684d294e50beca73e",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape_v2.json",
+      "supersedes": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/manifesto_execucao_real_run_cape.json",
+      "declared_sha256": "20803f95376e2854b593d0e8a18f700a7419f90b775344f0df9a1d86b09797d1",
+      "actual_sha256": "20803f95376e2854b593d0e8a18f700a7419f90b775344f0df9a1d86b09797d1",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/manifesto_execucao_real_run_cape.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/open_meteo_original_response.json",
+      "declared_sha256": "a7c92cb9c4a38ea06b14de3860198a75cce1287dd8e96a8d2bedb6057dfec85a",
+      "actual_sha256": "a7c92cb9c4a38ea06b14de3860198a75cce1287dd8e96a8d2bedb6057dfec85a",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/manifesto_execucao_real_run_cape.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/contrato_candidato_run_real_v1.json",
+      "declared_sha256": "25aa5104b5b009d7ab2a794414fa27471929fca7840e177167cbae3918e0d87c",
+      "actual_sha256": "25aa5104b5b009d7ab2a794414fa27471929fca7840e177167cbae3918e0d87c",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/manifesto_execucao_real_run_cape.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/evidencia_disponibilidade_run_real.json",
+      "declared_sha256": "3113b76b06104448277644687f4b89cf1ba5777b65596766be55624d1af09779",
+      "actual_sha256": "3113b76b06104448277644687f4b89cf1ba5777b65596766be55624d1af09779",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/manifesto_execucao_real_run_cape.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/evidencia_identidade_celula_run_real.json",
+      "declared_sha256": "5a5bbee84e1b0a96e1c48a0825d30a1f71fa74b702d1a607c862f9b072e5681a",
+      "actual_sha256": "5a5bbee84e1b0a96e1c48a0825d30a1f71fa74b702d1a607c862f9b072e5681a",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/manifesto_execucao_real_run_cape.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/evidencia_proveniencia_run_real.json",
+      "declared_sha256": "a0b1eed23feb93545e9205dab1c46727d9041a917b2e859bdc4e54c728c6b051",
+      "actual_sha256": "a0b1eed23feb93545e9205dab1c46727d9041a917b2e859bdc4e54c728c6b051",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    },
+    {
+      "manifest": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/manifesto_execucao_real_run_cape.json",
+      "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/registro_execucao_real_run_cape.json",
+      "declared_sha256": "8a74a073f88a9f30b93fd1ebb84f379b9301704f4ecae906f4f0807be85a8098",
+      "actual_sha256": "8a74a073f88a9f30b93fd1ebb84f379b9301704f4ecae906f4f0807be85a8098",
+      "status": "HASH_CONFIRMADO_NO_MANIFESTO"
+    }
+  ],
+  "executions": [
+    {
+      "execution_id": "20261003T000000Z",
+      "run_id": "PVCA011-RUN-CAPE-20261003T000000Z",
+      "run_utc": "2026-10-03T00:00:00Z",
+      "run_valid": true,
+      "provider": "Open-Meteo Single Runs API",
+      "endpoint": "https://single-runs-api.open-meteo.com/v1/forecast",
+      "request_id": "PVCA011-RUN-CAPE-20261003T000000Z-REQUEST",
+      "response_id": "PVCA011-RUN-CAPE-20261003T000000Z-RESPONSE",
+      "request": {
+        "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-21.7874&longitude=-46.5614&timezone=GMT&cell_selection=land&models=ecmwf_ifs025&hourly=cape%2Ctemperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cprecipitation%2Cwind_speed_10m%2Cwind_direction_10m%2Cpressure_msl%2Csurface_pressure%2Ctemperature_850hPa%2Crelative_humidity_850hPa%2Cgeopotential_height_850hPa%2Ctemperature_500hPa%2Cgeopotential_height_500hPa&forecast_days=2&run=2026-10-03T00%3A00",
+        "query_parameters_recorded": {
+          "latitude": "-21.7874",
+          "longitude": "-46.5614",
+          "timezone": "GMT",
+          "cell_selection": "land",
+          "models": "ecmwf_ifs025",
+          "hourly": "cape,temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,wind_speed_10m,wind_direction_10m,pressure_msl,surface_pressure,temperature_850hPa,relative_humidity_850hPa,geopotential_height_850hPa,temperature_500hPa,geopotential_height_500hPa",
+          "forecast_days": "2",
+          "run": "2026-10-03T00:00"
+        },
+        "query_parameters_parsed_from_url": {
+          "latitude": "-21.7874",
+          "longitude": "-46.5614",
+          "timezone": "GMT",
+          "cell_selection": "land",
+          "models": "ecmwf_ifs025",
+          "hourly": "cape,temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,wind_speed_10m,wind_direction_10m,pressure_msl,surface_pressure,temperature_850hPa,relative_humidity_850hPa,geopotential_height_850hPa,temperature_500hPa,geopotential_height_500hPa",
+          "forecast_days": "2",
+          "run": "2026-10-03T00:00"
+        },
+        "url_parameter_mismatches": {},
+        "requested_coordinates": {
+          "latitude": -21.7874,
+          "longitude": -46.5614
+        },
+        "requested_model": "ecmwf_ifs025",
+        "requested_variables": [
+          "cape",
+          "temperature_2m",
+          "relative_humidity_2m",
+          "dew_point_2m",
+          "precipitation",
+          "wind_speed_10m",
+          "wind_direction_10m",
+          "pressure_msl",
+          "surface_pressure",
+          "temperature_850hPa",
+          "relative_humidity_850hPa",
+          "geopotential_height_850hPa",
+          "temperature_500hPa",
+          "geopotential_height_500hPa"
+        ],
+        "http_status_recorded": 200,
+        "retrieved_at_utc": "2026-12-01T01:04:41Z"
+      },
+      "response": {
+        "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/open_meteo_original_response.json",
+        "bytes": 5319,
+        "sha256": "24c9d18193dda53bffad6506908ab1d266984e34180f5852fc77ddd4e35fe3fd",
+        "json_valid": true,
+        "parse_error": null,
+        "top_level_fields": [
+          "latitude",
+          "longitude",
+          "generationtime_ms",
+          "utc_offset_seconds",
+          "timezone",
+          "timezone_abbreviation",
+          "elevation",
+          "hourly_units",
+          "hourly"
+        ],
+        "api_error": null,
+        "latitude": -21.75,
+        "longitude": -46.5,
+        "timezone": "GMT",
+        "hourly_variables": [
+          "cape",
+          "temperature_2m",
+          "relative_humidity_2m",
+          "dew_point_2m",
+          "precipitation",
+          "wind_speed_10m",
+          "wind_direction_10m",
+          "pressure_msl",
+          "surface_pressure",
+          "temperature_850hPa",
+          "relative_humidity_850hPa",
+          "geopotential_height_850hPa",
+          "temperature_500hPa",
+          "geopotential_height_500hPa"
+        ],
+        "hourly_units": {
+          "time": "iso8601",
+          "cape": "J/kg",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "dew_point_2m": "°C",
+          "precipitation": "mm",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "pressure_msl": "hPa",
+          "surface_pressure": "hPa",
+          "temperature_850hPa": "°C",
+          "relative_humidity_850hPa": "%",
+          "geopotential_height_850hPa": "m",
+          "temperature_500hPa": "°C",
+          "geopotential_height_500hPa": "m"
+        },
+        "record_count_by_field": {
+          "time": 48,
+          "cape": 48,
+          "temperature_2m": 48,
+          "relative_humidity_2m": 48,
+          "dew_point_2m": 48,
+          "precipitation": 48,
+          "wind_speed_10m": 48,
+          "wind_direction_10m": 48,
+          "pressure_msl": 48,
+          "surface_pressure": 48,
+          "temperature_850hPa": 48,
+          "relative_humidity_850hPa": 48,
+          "geopotential_height_850hPa": 48,
+          "temperature_500hPa": 48,
+          "geopotential_height_500hPa": 48
+        },
+        "time_count": 48,
+        "null_count_by_variable": {
+          "cape": 0,
+          "temperature_2m": 0,
+          "relative_humidity_2m": 0,
+          "dew_point_2m": 0,
+          "precipitation": 1,
+          "wind_speed_10m": 0,
+          "wind_direction_10m": 0,
+          "pressure_msl": 0,
+          "surface_pressure": 0,
+          "temperature_850hPa": 0,
+          "relative_humidity_850hPa": 0,
+          "geopotential_height_850hPa": 0,
+          "temperature_500hPa": 0,
+          "geopotential_height_500hPa": 0
+        },
+        "time_step_minutes": [
+          60
+        ],
+        "time_step_count": 47,
+        "first_valid_time": "2026-10-03T00:00",
+        "last_valid_time": "2026-10-04T23:00"
+      },
+      "availability": true,
+      "cell_identity": {
+        "status": "NAO_COMPROVADA",
+        "physical_cell_id": "PENDENTE_DOCUMENTACAO_DA_GRADE",
+        "returned_center": {
+          "latitude": -21.75,
+          "longitude": -46.5
+        },
+        "crs": null,
+        "resolution": null
+      },
+      "execution_record": {
+        "http_status": 200,
+        "acquisition_authorized": true,
+        "acquisition_enabled": false,
+        "scientific_homologation_granted": false,
+        "variables_declared": [
+          "cape",
+          "temperature_2m",
+          "relative_humidity_2m",
+          "dew_point_2m",
+          "precipitation",
+          "wind_speed_10m",
+          "wind_direction_10m",
+          "pressure_msl",
+          "surface_pressure",
+          "temperature_850hPa",
+          "relative_humidity_850hPa",
+          "geopotential_height_850hPa",
+          "temperature_500hPa",
+          "geopotential_height_500hPa"
+        ],
+        "reference_period": [
+          "2026-10-03T00:00:00Z"
+        ]
+      },
+      "chain": {
+        "authorization": "COMPROVADA_COMO_DECLARACAO",
+        "operational_enablement": "DECLARADA_FALSE; EVIDENCIA_DE_REQUISICAO/RESPOSTA_EXISTE; RELACAO_COM_GATE_NAO_EXPLICADA",
+        "request": "PARCIALMENTE_COMPROVADA_POR_URL_E_REGISTRO",
+        "response_storage": "COMPROVADA",
+        "validation": "COMPROVADA_PARA_STATUS_DECLARADO; IDENTIDADE_CELULAR_NAO_COMPROVADA",
+        "manifest": "DECLARADO; VERIFICACAO_SHA256_REAL_APRESENTADA_NESTA_AUDITORIA"
+      },
+      "candidate_links": [
+        {
+          "candidate": "P9",
+          "classification": "VINCULO_PARCIAL",
+          "evidence": [
+            "filename prefix p9 in raw/g74_p0 records",
+            "same 2026-10-03 run date, model and requested coordinates/variables in located raw candidates"
+          ],
+          "limitation": "No explicit P9 candidate ID or cross-reference in execution contract/record; semantic/date match does not establish scientific identity."
+        }
+      ],
+      "parse_errors": []
+    },
+    {
+      "execution_id": "20261201T010000Z",
+      "run_id": "PVCA011-RUN-CAPE-20261201T010000Z",
+      "run_utc": "2026-12-01T01:00:00Z",
+      "run_valid": false,
+      "provider": "Open-Meteo Single Runs API",
+      "endpoint": "https://single-runs-api.open-meteo.com/v1/forecast",
+      "request_id": "PVCA011-RUN-CAPE-20261201T010000Z-REQUEST",
+      "response_id": "PVCA011-RUN-CAPE-20261201T010000Z-RESPONSE",
+      "request": {
+        "url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=-21.7874&longitude=-46.5614&timezone=GMT&cell_selection=land&models=ecmwf_ifs025&hourly=cape%2Ctemperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cprecipitation%2Cwind_speed_10m%2Cwind_direction_10m%2Cpressure_msl%2Csurface_pressure%2Ctemperature_850hPa%2Crelative_humidity_850hPa%2Cgeopotential_height_850hPa%2Ctemperature_500hPa%2Cgeopotential_height_500hPa&forecast_days=2&run=2026-12-01T01%3A00",
+        "query_parameters_recorded": {
+          "latitude": "-21.7874",
+          "longitude": "-46.5614",
+          "timezone": "GMT",
+          "cell_selection": "land",
+          "models": "ecmwf_ifs025",
+          "hourly": "cape,temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,wind_speed_10m,wind_direction_10m,pressure_msl,surface_pressure,temperature_850hPa,relative_humidity_850hPa,geopotential_height_850hPa,temperature_500hPa,geopotential_height_500hPa",
+          "forecast_days": "2",
+          "run": "2026-12-01T01:00"
+        },
+        "query_parameters_parsed_from_url": {
+          "latitude": "-21.7874",
+          "longitude": "-46.5614",
+          "timezone": "GMT",
+          "cell_selection": "land",
+          "models": "ecmwf_ifs025",
+          "hourly": "cape,temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,wind_speed_10m,wind_direction_10m,pressure_msl,surface_pressure,temperature_850hPa,relative_humidity_850hPa,geopotential_height_850hPa,temperature_500hPa,geopotential_height_500hPa",
+          "forecast_days": "2",
+          "run": "2026-12-01T01:00"
+        },
+        "url_parameter_mismatches": {},
+        "requested_coordinates": {
+          "latitude": -21.7874,
+          "longitude": -46.5614
+        },
+        "requested_model": "ecmwf_ifs025",
+        "requested_variables": [
+          "cape",
+          "temperature_2m",
+          "relative_humidity_2m",
+          "dew_point_2m",
+          "precipitation",
+          "wind_speed_10m",
+          "wind_direction_10m",
+          "pressure_msl",
+          "surface_pressure",
+          "temperature_850hPa",
+          "relative_humidity_850hPa",
+          "geopotential_height_850hPa",
+          "temperature_500hPa",
+          "geopotential_height_500hPa"
+        ],
+        "http_status_recorded": 400,
+        "retrieved_at_utc": "2026-12-01T01:03:35Z"
+      },
+      "response": {
+        "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261201T010000Z/open_meteo_original_response.json",
+        "bytes": 111,
+        "sha256": "a7c92cb9c4a38ea06b14de3860198a75cce1287dd8e96a8d2bedb6057dfec85a",
+        "json_valid": true,
+        "parse_error": null,
+        "top_level_fields": [
+          "error",
+          "reason"
+        ],
+        "api_error": "The requested model run is not available. Model: ecmwf_ifs025, run: 2026-12-01T01:00Z",
+        "latitude": null,
+        "longitude": null,
+        "timezone": null,
+        "hourly_variables": [],
+        "hourly_units": null,
+        "record_count_by_field": {},
+        "time_count": 0,
+        "null_count_by_variable": {},
+        "time_step_minutes": [],
+        "time_step_count": 0,
+        "first_valid_time": null,
+        "last_valid_time": null
+      },
+      "availability": false,
+      "cell_identity": {
+        "status": "NAO_COMPROVADA",
+        "physical_cell_id": "PENDENTE_DOCUMENTACAO_DA_GRADE",
+        "returned_center": null,
+        "crs": null,
+        "resolution": null
+      },
+      "execution_record": {
+        "http_status": 400,
+        "acquisition_authorized": true,
+        "acquisition_enabled": false,
+        "scientific_homologation_granted": false,
+        "variables_declared": [
+          "cape",
+          "temperature_2m",
+          "relative_humidity_2m",
+          "dew_point_2m",
+          "precipitation",
+          "wind_speed_10m",
+          "wind_direction_10m",
+          "pressure_msl",
+          "surface_pressure",
+          "temperature_850hPa",
+          "relative_humidity_850hPa",
+          "geopotential_height_850hPa",
+          "temperature_500hPa",
+          "geopotential_height_500hPa"
+        ],
+        "reference_period": [
+          "2026-12-01T01:00:00Z"
+        ]
+      },
+      "chain": {
+        "authorization": "COMPROVADA_COMO_DECLARACAO",
+        "operational_enablement": "DECLARADA_FALSE; EVIDENCIA_DE_REQUISICAO/RESPOSTA_EXISTE; RELACAO_COM_GATE_NAO_EXPLICADA",
+        "request": "PARCIALMENTE_COMPROVADA_POR_URL_E_REGISTRO",
+        "response_storage": "COMPROVADA",
+        "validation": "COMPROVADA_PARA_STATUS_DECLARADO; IDENTIDADE_CELULAR_NAO_COMPROVADA",
+        "manifest": "DECLARADO; VERIFICACAO_SHA256_REAL_APRESENTADA_NESTA_AUDITORIA"
+      },
+      "candidate_links": [
+        {
+          "candidate": "P9",
+          "classification": "SEM_EVIDENCIA_LOCALIZADA",
+          "evidence": [],
+          "limitation": "No direct candidate reference located for this failed run."
+        },
+        {
+          "candidate": "P10",
+          "classification": "SEM_EVIDENCIA_LOCALIZADA",
+          "evidence": [],
+          "limitation": "No direct candidate reference located for this failed run."
+        },
+        {
+          "candidate": "P11",
+          "classification": "SEM_EVIDENCIA_LOCALIZADA",
+          "evidence": [],
+          "limitation": "No direct candidate reference located for this failed run."
+        }
+      ],
+      "parse_errors": []
+    }
+  ],
+  "candidate_manifest_evidence": [
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EVIDENCIAS_V1/manifesto_governanca_cape_v1_f49d7728a7da.json",
+      "tamanho_bytes": 3683,
+      "sha256_auditoria": "b385c3544d09d8b10282770ed6a114cfd299a5dd11f09d01e189eab66304ed88",
+      "sha256_referencia": "b385c3544d09d8b10282770ed6a114cfd299a5dd11f09d01e189eab66304ed88",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "MANIFESTO_CANDIDATO"
+    },
+    {
+      "caminho": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EVIDENCIAS_V1/manifesto_governanca_cape_v2_fc6748b24915.json",
+      "tamanho_bytes": 5508,
+      "sha256_auditoria": "fc6748b24915834918d08bdae176d324da47187339b5d7eb58fd541cf981eed2",
+      "sha256_referencia": "fc6748b24915834918d08bdae176d324da47187339b5d7eb58fd541cf981eed2",
+      "tipo_referencia_hash": "INDICE_V2",
+      "confronto_v2": "HASH_CONFIRMADO_NO_INDICE_V2",
+      "classe_v2": "MANIFESTO_CANDIDATO"
+    }
+  ],
+  "candidate_link_assessment": {
+    "P9": "VINCULO_PARCIAL para 20261003T000000Z; sem prova explícita no contrato.",
+    "P10": "SEM_EVIDENCIA_LOCALIZADA de vínculo com as duas execuções.",
+    "P11": "SEM_EVIDENCIA_LOCALIZADA de vínculo com as duas execuções."
+  },
+  "classifier_findings": {
+    "v2_declared_case_criterion": "Somente identificação explícita no caminho do arquivo",
+    "v2_path_case_counts": {
+      "P9": 13,
+      "P10": 1,
+      "P11": 0
+    },
+    "raw_filename_ambiguity": [
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260402T0000_20261015T172714Z.json",
+        "filename_case": "P9",
+        "run_date": "2026-04-02",
+        "frozen_matrix_case_for_date": "P10"
+      },
+      {
+        "path": "raw/g74_p0/p9_ecmwf_ifs025_20260415T0000_20261015T172715Z.json",
+        "filename_case": "P9",
+        "run_date": "2026-04-15",
+        "frozen_matrix_case_for_date": "P11"
+      },
+      {
+        "path": "raw/g74_p0/temporal_overlap_p10_ecmwf_ifs025_20260414T0000.json",
+        "filename_case": "P10",
+        "run_date": "2026-04-14",
+        "frozen_matrix_P10_run_date": "2026-04-02",
+        "assessment": "Distinct dated artifact; no cross-reference establishes whether it is the same candidate, an intermediate, or another run."
+      }
+    ],
+    "interpretation": "Filename labels conflict with frozen matrix run dates for April records. Candidate attribution needs internal IDs and record content; path totals alone are insufficient."
+  },
+  "process_review": {
+    "v2_generator_source": "Not located in the WP-02 output directories examined; the v2 package itself declares path-only case identification.",
+    "reviewed_v1_source": "The available v1 builder classifies by regex over path and full text, but has no schema-aware semantic attribution, original-response validation, or systematic manifest reconciliation.",
+    "v3_correction": "New auditor resolves run IDs, manifest references, request URLs, original response content and frozen matrix dates, preserving partial/indeterminate assignments."
+  },
+  "temporal_compatibility": {
+    "execution_20261003": "Resposta horária de 2026-10-03T00:00 a 2026-10-04T23:00 UTC (48 pontos); run date coincide com um registro RAW P9 de mesmo modelo, mas janela de previsão/candidato e semântica temporal completa não demonstradas.",
+    "execution_20261201": "run 2026-12-01T01:00Z recebeu erro de indisponibilidade; sem valid_time/observações para sobreposição.",
+    "candidate_comparison": "MP-01.24 matriz: P9=03-04/10/2026; P10=02-03/04/2026; P11=15-16/04/2026. Nenhum par tem janela comum documentada; nenhum cálculo quantitativo autorizado.",
+    "candidate_pairs_from_frozen_matrix": [
+      {
+        "pair": "P10/P11",
+        "decision_frozen": "NAO_APTO",
+        "forecast_overlap": "Nenhuma nas janelas documentadas",
+        "reason": "As janelas de validade observadas não se sobrepõem: P10 = 02–03/04/2026; P11 = 15–16/04/2026. Coordenadas e identificador de modelo repetidos são declarações dos registros e não provam equivalência de célula, CRS ou cadeia de aquisição.",
+        "cases": {
+          "P10": {
+            "run_datetime": "2026-04-02T00:00:00+00:00",
+            "forecast_datetime": "2026-04-02T00:00:00Z a 2026-04-03T23:00:00Z",
+            "horizon": "0 a 47, conforme caracterização",
+            "timezone": "UTC/offset explícito nos timestamps; timezone GMT declarado",
+            "spatial": {
+              "latitude_declarada": -21.75,
+              "longitude_declarada": -46.5,
+              "CRS": "Ausente",
+              "celula": "land declarada; identificador/índice da célula ausente",
+              "equivalencia_geografica": "Não comprovada"
+            },
+            "variables": "14 variáveis estruturadas; unidades declaradas. Precipitação 47 numéricas e 1 ausente em 48",
+            "source_assessment": {
+              "declarada": "Open-Meteo Single Runs API",
+              "comprovada": "Somente indicação em staging; cadeia completa de aquisição não comprovada"
+            }
+          },
+          "P11": {
+            "run_datetime": "2026-04-15T00:00:00+00:00",
+            "forecast_datetime": "2026-04-15T00:00:00Z a 2026-04-16T23:00:00Z",
+            "horizon": "0 a 47, conforme caracterização",
+            "timezone": "UTC/offset explícito nos timestamps; timezone GMT declarado",
+            "spatial": {
+              "latitude_declarada": -21.75,
+              "longitude_declarada": -46.5,
+              "CRS": "Ausente",
+              "celula": "land declarada; identificador/índice da célula ausente",
+              "equivalencia_geografica": "Não comprovada, inclusive em relação a P10"
+            },
+            "variables": "14 variáveis estruturadas; unidades declaradas. Precipitação 47 numéricas e 1 ausente em 48; caso analítico relata CAPE constante em 48 horas Evidência CAPE: staging P11 contém 48/48 registros CAPE iguais a zero; separadamente, o caso analítico selecionado contém 4/4 registros CAPE iguais a zero. A contagem do staging não representa a janela selecionada.",
+            "source_assessment": {
+              "declarada": "open_meteo_single_runs",
+              "comprovada": "Somente indicação em staging; cadeia completa de aquisição não comprovada"
+            }
+          }
+        }
+      },
+      {
+        "pair": "P9/P10",
+        "decision_frozen": "NAO_APTO",
+        "forecast_overlap": "Nenhuma nas janelas documentadas",
+        "reason": "As janelas de validade observadas não se sobrepõem (outubro/2026 versus abril/2026). As coordenadas armazenadas também diferem. Fonte/modelo declarados não comprovam cadeia de aquisição, CRS, resolução ou equivalência geográfica.",
+        "cases": {
+          "P9": {
+            "run_datetime": "2026-10-03T00:00",
+            "forecast_datetime": "2026-10-03T00:00 a 2026-10-04T23:00",
+            "horizon": "0 a 47, conforme caracterização",
+            "timezone": "GMT declarado nos registros; timestamps do resumo sem offset; governança marca identidade de execução indeterminada",
+            "spatial": {
+              "latitude_declarada": -21.7874,
+              "longitude_declarada": -46.5614,
+              "CRS": "Ausente",
+              "celula": "Seleção land declarada; identificador/índice da célula ausente",
+              "equivalencia_geografica": "Não comprovada"
+            },
+            "variables": "14 variáveis estruturadas; unidades declaradas. Precipitação 47 numéricas e 1 ausente em 48",
+            "source_assessment": {
+              "declarada": "Open-Meteo Single Runs API",
+              "comprovada": "O envelope local identifica fonte e modelo; cadeia completa de aquisição externa não comprovada"
+            }
+          },
+          "P10": {
+            "run_datetime": "2026-04-02T00:00:00+00:00",
+            "forecast_datetime": "2026-04-02T00:00:00Z a 2026-04-03T23:00:00Z",
+            "horizon": "0 a 47, conforme caracterização",
+            "timezone": "UTC/offset explícito nos timestamps; timezone GMT declarado",
+            "spatial": {
+              "latitude_declarada": -21.75,
+              "longitude_declarada": -46.5,
+              "CRS": "Ausente",
+              "celula": "land declarada; identificador/índice da célula ausente",
+              "equivalencia_geografica": "Não comprovada"
+            },
+            "variables": "14 variáveis estruturadas; unidades declaradas. Precipitação 47 numéricas e 1 ausente em 48",
+            "source_assessment": {
+              "declarada": "Open-Meteo Single Runs API",
+              "comprovada": "Somente indicação em staging; cadeia completa de aquisição não comprovada"
+            }
+          }
+        }
+      },
+      {
+        "pair": "P9/P11",
+        "decision_frozen": "NAO_APTO",
+        "forecast_overlap": "Nenhuma nas janelas documentadas",
+        "reason": "As janelas de validade observadas não se sobrepõem (outubro/2026 versus abril/2026). As coordenadas armazenadas diferem. A proveniência e a equivalência geográfica não estão comprovadas.",
+        "cases": {
+          "P9": {
+            "run_datetime": "2026-10-03T00:00",
+            "forecast_datetime": "2026-10-03T00:00 a 2026-10-04T23:00",
+            "horizon": "0 a 47, conforme caracterização",
+            "timezone": "GMT declarado nos registros; timestamps do resumo sem offset; governança marca identidade de execução indeterminada",
+            "spatial": {
+              "latitude_declarada": -21.7874,
+              "longitude_declarada": -46.5614,
+              "CRS": "Ausente",
+              "celula": "Seleção land declarada; identificador/índice da célula ausente",
+              "equivalencia_geografica": "Não comprovada"
+            },
+            "variables": "14 variáveis estruturadas; unidades declaradas. Precipitação 47 numéricas e 1 ausente em 48",
+            "source_assessment": {
+              "declarada": "Open-Meteo Single Runs API",
+              "comprovada": "O envelope local identifica fonte e modelo; cadeia completa de aquisição externa não comprovada"
+            }
+          },
+          "P11": {
+            "run_datetime": "2026-04-15T00:00:00+00:00",
+            "forecast_datetime": "2026-04-15T00:00:00Z a 2026-04-16T23:00:00Z",
+            "horizon": "0 a 47, conforme caracterização",
+            "timezone": "UTC/offset explícito nos timestamps; timezone GMT declarado",
+            "spatial": {
+              "latitude_declarada": -21.75,
+              "longitude_declarada": -46.5,
+              "CRS": "Ausente",
+              "celula": "land declarada; identificador/índice da célula ausente",
+              "equivalencia_geografica": "Não comprovada, inclusive em relação a P10"
+            },
+            "variables": "14 variáveis estruturadas; unidades declaradas. Precipitação 47 numéricas e 1 ausente em 48; caso analítico relata CAPE constante em 48 horas Evidência CAPE: staging P11 contém 48/48 registros CAPE iguais a zero; separadamente, o caso analítico selecionado contém 4/4 registros CAPE iguais a zero. A contagem do staging não representa a janela selecionada.",
+            "source_assessment": {
+              "declarada": "open_meteo_single_runs",
+              "comprovada": "Somente indicação em staging; cadeia completa de aquisição não comprovada"
+            }
+          }
+        }
+      }
+    ],
+    "matrix_reference": "research_outputs/MP-01.24.1/matriz_compatibilidade_mp0124_2.json"
+  },
+  "spatial_compatibility": {
+    "requested": {
+      "latitude": -21.7874,
+      "longitude": -46.5614
+    },
+    "returned_20261003": {
+      "latitude": -21.75,
+      "longitude": -46.5
+    },
+    "identity": "Não confirmada: CRS, resolução, grade e physical_cell_id ausentes. Coordenadas próximas/iguais não provam identidade física.",
+    "external_evidence_needed": "Documentação versionada da grade do modelo Open-Meteo/ECMWF que defina CRS, grade/resolução, arredondamento e regra land, mais identificador ou método reprodutível que vincule a célula à resposta."
+  },
+  "variables": {
+    "20261003": "14 variáveis horárias declaradas; 48 valores por campo, unidades na resposta original; missing-value statistics requerem inspeção adicional dos valores.",
+    "candidate_matrix_summary": "14 variáveis estruturadas por caso; precipitation 47 numéricos e 1 ausente em 48 nos três casos. A matriz relata CAPE=0 em 48/48 pontos do staging P11 e, separadamente, 4/4 no recorte analítico; não reproduzido por reprocessamento nesta auditoria.",
+    "20261201": "Nenhuma variável meteorológica: corpo JSON contém apenas error/reason; variáveis do URL são parâmetros solicitados, não dados retornados."
+  },
+  "contradictions": [
+    "Ambos os contratos declaram acquisition_authorized=true e acquisition_enabled=false; 03/10 preserva resposta e registro HTTP 200, portanto uma resposta foi armazenada apesar da habilitação falsa. A sequência operacional exata e o mecanismo de aquisição não são demonstrados.",
+    "Para 01/12, availability=false, contrato run_valid=false, provenance/registro HTTP 400 e corpo de erro concordam; manifesto ainda o classifica como execução real, mas é tentativa falha, não execução meteorológica válida.",
+    "Manifesto v2 de 03/10 diz supersedes manifesto v1; confronto de hashes abaixo determina se referência bate."
+  ],
+  "governance": {
+    "pair_decisions": {
+      "P9xP10": "NAO_APTO",
+      "P9xP11": "NAO_APTO",
+      "P10xP11": "NAO_APTO"
+    },
+    "global": "NENHUM_PAR_APTO",
+    "quantitative_comparison": "BLOQUEADA",
+    "eligibility_changed": false,
+    "scientific_homologation": false
+  },
+  "limitations": [
+    "Hash local só confirma igualdade com a referência declarada; não autentica a origem HTTP.",
+    "O registro contém URL/IDs e status declarados, mas sem logs de transporte, headers, recibo assinado ou captura de processo.",
+    "Nenhuma fonte externa da grade foi anexada; CRS/resolução/célula não inferidos.",
+    "O vínculo P9 é parcial baseado em referência RAW nomeada P9 com data/modelo/parâmetros coincidentes, sem referência interna explícita do candidato.",
+    "Índice anterior v2 inspecionou 60 arquivos; esta auditoria recalcula hashes desses caminhos que permanecem disponíveis."
+  ],
+  "audit_errors": []
+}

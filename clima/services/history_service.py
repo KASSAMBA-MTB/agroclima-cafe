@@ -523,14 +523,11 @@ class HistoryService:
                 )
             )
 
-            frost = False
+            frost = None
 
             if temperatura_minima is not None:
-
                 frost = (
-                    float(
-                        temperatura_minima
-                    )
+                    float(temperatura_minima)
                     <= self.FROST_THRESHOLD
                 )
 
@@ -604,7 +601,6 @@ class HistoryService:
                 .values(
                     "observation_time",
                     "temperatura",
-                    "precipitacao",
                     "umidade",
                     "velocidade_vento",
                 )
@@ -634,7 +630,6 @@ class HistoryService:
                     observation_date,
                     {
                         "temperaturas": [],
-                        "precipitacoes": [],
                         "umidades": [],
                         "ventos": [],
                     },
@@ -643,19 +638,12 @@ class HistoryService:
                 temperatura_observada = observation.get(
                     "temperatura",
                 )
-                precipitacao_observada = observation.get(
-                    "precipitacao",
-                )
 
                 if temperatura_observada is not None:
                     entry["temperaturas"].append(
                         float(temperatura_observada)
                     )
 
-                if precipitacao_observada is not None:
-                    entry["precipitacoes"].append(
-                        float(precipitacao_observada)
-                    )
 
                 umidade_observada = observation.get(
                     "umidade",
@@ -696,12 +684,6 @@ class HistoryService:
                         1,
                     )
 
-                precipitacao_fallback = None
-                if values["precipitacoes"]:
-                    precipitacao_fallback = round(
-                        sum(values["precipitacoes"]),
-                        1,
-                    )
 
                 umidade_fallback = None
                 if values["umidades"]:
@@ -725,11 +707,7 @@ class HistoryService:
                         if temperatura_historica is not None
                         else temperatura_fallback
                     ),
-                    "precipitacao": (
-                        precipitacao_historica
-                        if precipitacao_historica is not None
-                        else precipitacao_fallback
-                    ),
+                    "precipitacao": precipitacao_historica,
                     "umidade": umidade_fallback,
                     "vento": vento_fallback,
                     "temperatura_minima": existing.get(
@@ -743,7 +721,7 @@ class HistoryService:
                     ),
                     "geada": existing.get(
                         "geada",
-                        False,
+                        None,
                     ),
                 }
 
@@ -770,6 +748,7 @@ class HistoryService:
         indice_agroclima = []
 
         geadas = 0
+        frost_data_days = 0
 
         if days is None:
 
@@ -791,7 +770,9 @@ class HistoryService:
                     indice_agroclima,
                 )
 
-                if frost:
+                if frost is not None:
+                    frost_data_days += 1
+                if frost is True:
 
                     geadas += 1
 
@@ -824,7 +805,9 @@ class HistoryService:
                     indice_agroclima,
                 )
 
-                if frost:
+                if frost is not None:
+                    frost_data_days += 1
+                if frost is True:
 
                     geadas += 1
 
@@ -858,7 +841,7 @@ class HistoryService:
 
             "indice_agroclima": indice_agroclima,
 
-            "geadas": geadas,
+            "geadas": geadas if frost_data_days else None,
         }
 
     # ==========================================================
@@ -1107,7 +1090,7 @@ class HistoryService:
                 None
             )
 
-            return False
+            return None
 
         temperatura.append(
             record.get(
@@ -1160,12 +1143,8 @@ class HistoryService:
             None
         )
 
-        return bool(
-            record.get(
-                "geada",
-                False,
-            )
-        )
+        frost = record.get("geada")
+        return None if frost is None else bool(frost)
 
     # ==========================================================
     # RETORNO VAZIO
@@ -1194,7 +1173,7 @@ class HistoryService:
 
             "indice_agroclima": [],
 
-            "geadas": 0,
+            "geadas": None,
         }
 
 # ============================================================================

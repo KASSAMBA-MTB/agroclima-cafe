@@ -1,0 +1,35 @@
+{
+  "etapa": "MP-01.24.3",
+  "status": "REGISTRO_DOCUMENTAL_GERADO",
+  "gerado_em_utc": "2026-12-01T11:54:42.994008+00:00",
+  "fontes": [
+    {
+      "identificador": "parecer",
+      "caminho": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/PARECER_ELEGIBILIDADE_P9_P10_P11_V2.json",
+      "sha256": "5a2c0535fa2e3a773bbb5ff02bdad4099851d82c8820c2148fd5253770409cf0"
+    },
+    {
+      "identificador": "congelamento",
+      "caminho": "research_outputs/PVCA-01.1/avaliacao_elegibilidade/MARCO_CONGELAMENTO_PARECER_V2.json",
+      "sha256": "641db04a7c802829bea5e08b7af3a80acac985008ef6d60fd543c390ba4a2db5"
+    },
+    {
+      "identificador": "matriz",
+      "caminho": "research_outputs/MP-01.24.1/matriz_compatibilidade_mp0124_2.json",
+      "sha256": "5e6c776ce6955c0804e0b9fefb4f6f7043a14e542157e04bccb56c9839264242"
+    }
+  ],
+  "saidas": [
+    {
+      "arquivo": "registro_pendencias_mp0124_3.json",
+      "sha256": "23b2889d2033dba5bc9cdc68f9aa30f634b1a790d1a48597109233b0cd2dc3c3"
+    },
+    {
+      "arquivo": "relatorio_pendencias_mp0124_3.md",
+      "sha256": "f1eae72fb84624572d941a43f624bf9370934c28379336579d8e83b1d860b8f3"
+    }
+  ],
+  "quantidade_impedimentos": 8,
+  "quantidade_condicoes": 6,
+  "decisao_global": "NENHUM_PAR_APTO"
+}

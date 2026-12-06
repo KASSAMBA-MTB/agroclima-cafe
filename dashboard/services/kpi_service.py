@@ -92,7 +92,11 @@ class KPIService:
         )
 
         if not municipios:
-            return self._empty()
+            return self._empty(
+                municipality_count=0,
+                status="offline",
+                message="Nenhum município cadastrado.",
+            )
 
         # ======================================================
         # MUNICÍPIO DE REFERÊNCIA
@@ -112,7 +116,11 @@ class KPIService:
         # ======================================================
 
         if canonical_context is None:
-            return self._empty()
+            return self._empty(
+                municipality_count=len(municipios),
+                status="unavailable",
+                message="Dados meteorológicos indisponíveis.",
+            )
 
         observation = canonical_context.get("observation")
 
@@ -531,14 +539,16 @@ class KPIService:
         minimum_temperature = None
 
         for record in records:
-            total_days += 1
-
             minimum = self._to_float(
                 record.temperatura_minima
             )
 
             if minimum is None:
                 continue
+
+            # A frequência usa somente dias com temperatura mínima válida.
+            # Registros sem essa variável não comprovam ausência de geada.
+            total_days += 1
 
             if (
                 minimum_temperature is None
@@ -554,33 +564,22 @@ class KPIService:
                         record.data
                     )
 
-        frequency = (
-            frost_days / total_days
-            if total_days > 0
-            else 0.0
-        )
+        has_frost_evidence = total_days > 0
+        frequency = frost_days / total_days if has_frost_evidence else None
 
         return {
-            "historical_frost": (
-                frost_days > 0
-            ),
+            "historical_frost": frost_days > 0 if has_frost_evidence else None,
 
-            "historical_total_days": (
-                total_days
-            ),
+            "historical_total_days": total_days if has_frost_evidence else None,
 
-            "historical_frost_days": (
-                frost_days
-            ),
+            "historical_frost_days": frost_days if has_frost_evidence else None,
 
-            "historical_frost_frequency": (
-                frequency
-            ),
+            "historical_frost_frequency": frequency,
 
             "historical_frost_episodes": (
-                self._count_frost_episodes(
-                    frost_dates
-                )
+                self._count_frost_episodes(frost_dates)
+                if has_frost_evidence
+                else None
             ),
 
             "historical_min_temperature": (
@@ -683,12 +682,11 @@ class KPIService:
     # RETORNO PADRÃO
     # ==========================================================
 
-    def _empty(self):
+    def _empty(self, *, municipality_count, status, message):
         """
-        Retorno padrão quando não existem municípios cadastrados.
+        Retorno sem dados meteorológicos sem confundir indisponibilidade
+        da fonte com ausência de municípios ou ausência confirmada de risco.
         """
-
-        now = timezone.localtime()
 
         return {
             # ==================================================
@@ -725,11 +723,11 @@ class KPIService:
 
             "precipitacao_30d": None,
 
-            "geadas": 0,
+            "geadas": None,
 
-            "granizo": 0,
+            "granizo": None,
 
-            "municipios": 0,
+            "municipios": municipality_count,
 
             # ==================================================
             # ÍNDICE AGROCLIMA
@@ -749,23 +747,17 @@ class KPIService:
             # ATUALIZAÇÃO
             # ==================================================
 
-            "ultima_atualizacao": now,
+            "ultima_atualizacao": None,
 
-            "ultima_atualizacao_str": (
-                now.strftime(
-                    "%d/%m/%Y %H:%M"
-                )
-            ),
+            "ultima_atualizacao_str": None,
 
             # ==================================================
             # STATUS
             # ==================================================
 
             "status_dashboard": {
-                "status": "offline",
-                "mensagem": (
-                    "Nenhum município cadastrado."
-                ),
+                "status": status,
+                "mensagem": message,
             },
 
             # ==================================================
@@ -794,21 +786,21 @@ class KPIService:
 
             "precipitation_30d_mm": None,
 
-            "analysis_date": now,
+            "analysis_date": None,
 
             # ==================================================
             # HISTÓRICO REAL DE GEADAS
             # ==================================================
 
-            "historical_frost": False,
+            "historical_frost": None,
 
-            "historical_total_days": 0,
+            "historical_total_days": None,
 
-            "historical_frost_days": 0,
+            "historical_frost_days": None,
 
-            "historical_frost_frequency": 0.0,
+            "historical_frost_frequency": None,
 
-            "historical_frost_episodes": 0,
+            "historical_frost_episodes": None,
 
             "historical_min_temperature": None,
 

@@ -1,0 +1,18 @@
+{
+  "schema": "pvca01_1_cape_cell_identity.v1",
+  "run_id": "PVCA011-RUN-CAPE-20261003T000000Z",
+  "physical_cell_id": "PENDENTE_DOCUMENTACAO_DA_GRADE",
+  "center_coordinates": {
+    "latitude": -21.75,
+    "longitude": -46.5
+  },
+  "artifact": {
+    "path": "research_outputs/PVCA-01.1/RUN_CAPE_TEMPORAL/EXECUCOES_REAL_V1/20261003T000000Z/open_meteo_original_response.json",
+    "sha256": "24c9d18193dda53bffad6506908ab1d266984e34180f5852fc77ddd4e35fe3fd"
+  },
+  "municipality": "Andradas",
+  "ibge_code": "3102605",
+  "crs": null,
+  "spatial_resolution": null,
+  "identity_status": "NAO_COMPROVADA"
+}
