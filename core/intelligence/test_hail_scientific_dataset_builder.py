@@ -1,6 +1,6 @@
 ﻿import csv
 import json
-import tempfile
+import uuid
 from pathlib import Path
 
 from django.test import SimpleTestCase
@@ -24,18 +24,23 @@ VARIABLES = {
     "relative_humidity_850hPa": ([80.0, 85.0], "%"),
 }
 
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
 
 class HailScientificDatasetBuilderTests(SimpleTestCase):
     def setUp(self):
-        self.temp = tempfile.TemporaryDirectory()
-        self.root = Path(self.temp.name)
+        self.root = PROJECT_ROOT / f"hail_builder_test_{uuid.uuid4().hex}"
+        self.root.mkdir()
         self.raw_path = self.root / "sample_raw.json"
         self.manifest_path = self.root / "manifest.csv"
         self._write_raw()
         self.builder = HailScientificDatasetBuilder(project_root=self.root)
 
     def tearDown(self):
-        self.temp.cleanup()
+        for path in (self.raw_path, self.manifest_path):
+            if path.exists():
+                path.unlink()
+        self.root.rmdir()
 
     def _write_raw(self):
         hourly = {

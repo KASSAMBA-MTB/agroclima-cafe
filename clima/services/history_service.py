@@ -523,14 +523,11 @@ class HistoryService:
                 )
             )
 
-            frost = False
+            frost = None
 
             if temperatura_minima is not None:
-
                 frost = (
-                    float(
-                        temperatura_minima
-                    )
+                    float(temperatura_minima)
                     <= self.FROST_THRESHOLD
                 )
 
@@ -724,7 +721,7 @@ class HistoryService:
                     ),
                     "geada": existing.get(
                         "geada",
-                        False,
+                        None,
                     ),
                 }
 
@@ -751,6 +748,7 @@ class HistoryService:
         indice_agroclima = []
 
         geadas = 0
+        frost_data_days = 0
 
         if days is None:
 
@@ -772,7 +770,9 @@ class HistoryService:
                     indice_agroclima,
                 )
 
-                if frost:
+                if frost is not None:
+                    frost_data_days += 1
+                if frost is True:
 
                     geadas += 1
 
@@ -805,7 +805,9 @@ class HistoryService:
                     indice_agroclima,
                 )
 
-                if frost:
+                if frost is not None:
+                    frost_data_days += 1
+                if frost is True:
 
                     geadas += 1
 
@@ -839,7 +841,7 @@ class HistoryService:
 
             "indice_agroclima": indice_agroclima,
 
-            "geadas": geadas,
+            "geadas": geadas if frost_data_days else None,
         }
 
     # ==========================================================
@@ -1088,7 +1090,7 @@ class HistoryService:
                 None
             )
 
-            return False
+            return None
 
         temperatura.append(
             record.get(
@@ -1141,12 +1143,8 @@ class HistoryService:
             None
         )
 
-        return bool(
-            record.get(
-                "geada",
-                False,
-            )
-        )
+        frost = record.get("geada")
+        return None if frost is None else bool(frost)
 
     # ==========================================================
     # RETORNO VAZIO
@@ -1175,7 +1173,7 @@ class HistoryService:
 
             "indice_agroclima": [],
 
-            "geadas": 0,
+            "geadas": None,
         }
 
 # ============================================================================

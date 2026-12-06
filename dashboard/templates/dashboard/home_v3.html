@@ -8,6 +8,7 @@ Dashboard Inteligente | AgroClima Café
 
 {% block extra_css %}
     <link rel="stylesheet" href="{% static 'dashboard/css/dashboard_v3_kpi_fix.css' %}">
+    <link rel="stylesheet" href="{% static 'dashboard/css/hydric_pressure_panel.css' %}">
 {% endblock %}
 
 
@@ -99,8 +100,11 @@ Dashboard Inteligente | AgroClima Café
                         <i class="bi bi-arrow-repeat"></i>
 
                         <small>
-                            Atualizado às
-                            {{ kpis.ultima_atualizacao|date:"H:i" }}
+                            {% if kpis.ultima_atualizacao %}
+                                Atualizado às {{ kpis.ultima_atualizacao|date:"H:i" }}
+                            {% else %}
+                                Atualização indisponível
+                            {% endif %}
                         </small>
 
                     </div>
@@ -130,7 +134,7 @@ Dashboard Inteligente | AgroClima Café
                 <div class="kpi-body">
 
                     <span class="kpi-title">
-                        Precipitação
+                        Precipitação (24h)
                     </span>
 
                     <h2 class="kpi-value">
@@ -148,7 +152,7 @@ Dashboard Inteligente | AgroClima Café
                     </h2>
 
                     <p class="kpi-description">
-                        Precipitação observada
+                        Acumulado recebido na janela de 24 horas
                     </p>
 
                 </div>
@@ -161,8 +165,11 @@ Dashboard Inteligente | AgroClima Café
                         <i class="bi bi-arrow-repeat"></i>
 
                         <small>
-                            Atualizado às
-                            {{ kpis.ultima_atualizacao|date:"H:i" }}
+                            {% if kpis.ultima_atualizacao %}
+                                Atualizado às {{ kpis.ultima_atualizacao|date:"H:i" }}
+                            {% else %}
+                                Atualização indisponível
+                            {% endif %}
                         </small>
 
                     </div>
@@ -192,15 +199,19 @@ Dashboard Inteligente | AgroClima Café
                 <div class="kpi-body">
 
                     <span class="kpi-title">
-                        Ocorrências de Geada
+                        Ocorrências de geada hoje
                     </span>
 
-                    <h2 class="kpi-value">
-                        {{ kpis.geadas }}
+                    <h2 id="kpi-frost-count" class="kpi-value">
+                        {% if chart_periods.hoje.resumo.geadas is not None and chart_periods.hoje.resumo.geadas != "" %}
+                            {{ chart_periods.hoje.resumo.geadas }}
+                        {% else %}
+                            --
+                        {% endif %}
                     </h2>
 
                     <p class="kpi-description">
-                        Ocorrências registradas
+                        Registros reconhecidos pelo serviço para o dia atual
                     </p>
 
                 </div>
@@ -213,8 +224,11 @@ Dashboard Inteligente | AgroClima Café
                         <i class="bi bi-arrow-repeat"></i>
 
                         <small>
-                            Atualizado às
-                            {{ kpis.ultima_atualizacao|date:"H:i" }}
+                            {% if kpis.ultima_atualizacao %}
+                                Atualizado às {{ kpis.ultima_atualizacao|date:"H:i" }}
+                            {% else %}
+                                Atualização indisponível
+                            {% endif %}
                         </small>
 
                     </div>
@@ -248,7 +262,11 @@ Dashboard Inteligente | AgroClima Café
                     </span>
 
                     <h2 class="kpi-value">
+                        {% if kpis.municipios is not None %}
                         {{ kpis.municipios }}
+                        {% else %}
+                        --
+                        {% endif %}
                     </h2>
 
                     <p class="kpi-description">
@@ -265,8 +283,11 @@ Dashboard Inteligente | AgroClima Café
                         <i class="bi bi-arrow-repeat"></i>
 
                         <small>
-                            Atualizado às
-                            {{ kpis.ultima_atualizacao|date:"H:i" }}
+                            {% if kpis.ultima_atualizacao %}
+                                Atualizado às {{ kpis.ultima_atualizacao|date:"H:i" }}
+                            {% else %}
+                                Atualização indisponível
+                            {% endif %}
                         </small>
 
                     </div>
@@ -349,6 +370,10 @@ Dashboard Inteligente | AgroClima Café
 
         {% include "dashboard/components/chart_panel.html" %}
 
+    </section>
+
+    <section class="dashboard-hydric-pressure" aria-label="Pressão hídrica regional">
+        {% include "dashboard/components/hydric_pressure_panel.html" %}
     </section>
 
 

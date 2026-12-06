@@ -1,6 +1,6 @@
 import json
 import sys
-import tempfile
+import uuid
 from pathlib import Path
 from unittest.mock import patch
 
@@ -60,9 +60,11 @@ class HailScientificDatasetCliTests(SimpleTestCase):
             self._record("control-1", "CONTROL", 300.0),
         ]
 
-        with tempfile.TemporaryDirectory() as directory:
-            output = Path(directory) / "report.json"
+        directory = PROJECT_ROOT / f"hail_cli_test_{uuid.uuid4().hex}"
+        directory.mkdir()
+        output = directory / "report.json"
 
+        try:
             with (
                 patch.object(
                     CLI.HailScientificDatasetBuilder,
@@ -87,6 +89,10 @@ class HailScientificDatasetCliTests(SimpleTestCase):
             self.assertTrue(output.is_file())
 
             report = json.loads(output.read_text(encoding="utf-8"))
+        finally:
+            if output.exists():
+                output.unlink()
+            directory.rmdir()
 
         self.assertEqual(
             report["status"],

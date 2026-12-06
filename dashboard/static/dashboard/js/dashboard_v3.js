@@ -266,6 +266,25 @@ const MapController = {
             fillOpacity:
                 0.00
 
+        },
+
+        unavailable: {
+
+            color:
+                "#777777",
+
+            weight:
+                1.6,
+
+            opacity:
+                0.80,
+
+            fillColor:
+                "#f0f0f0",
+
+            fillOpacity:
+                0.00
+
         }
 
     },
@@ -315,7 +334,8 @@ const MapController = {
         moderate: { color: "#287a40", weight: 2.0, opacity: 0.90, fillColor: "#287a40", fillOpacity: 0.25 },
         high: { color: "#9a6a00", weight: 2.0, opacity: 0.90, fillColor: "#9a6a00", fillOpacity: 0.25 },
         veryHigh: { color: "#a94c17", weight: 2.0, opacity: 0.90, fillColor: "#a94c17", fillOpacity: 0.25 },
-        extreme: { color: "#a52f2f", weight: 2.2, opacity: 0.95, fillColor: "#a52f2f", fillOpacity: 0.25 }
+        extreme: { color: "#a52f2f", weight: 2.2, opacity: 0.95, fillColor: "#a52f2f", fillOpacity: 0.25 },
+        unavailable: { color: "#777777", weight: 1.6, opacity: 0.80, fillColor: "#f0f0f0", fillOpacity: 0.35 }
 
     },
 
@@ -1447,7 +1467,7 @@ const MapController = {
 
         if (!point) {
 
-            return "none";
+            return "unavailable";
 
         }
 
@@ -1474,6 +1494,14 @@ const MapController = {
                     /[\u0300-\u036f]/g,
                     ""
                 );
+
+        const label = String(
+            point.precipitation_24h_class_label || ""
+        ).trim().toLowerCase();
+
+        if (label === "sem dado" || label === "unavailable") {
+            return "unavailable";
+        }
 
 
         const aliases = {
@@ -1532,30 +1560,7 @@ const MapController = {
         }
 
 
-        /*
-         * Fallback estritamente visual para o contrato atual:
-         * precipitação 24h exatamente igual a zero significa
-         * "Sem chuva". Nenhum limiar agroclimático é criado.
-         */
-        const value24h =
-            Number(
-                point.precipitation_24h_mm
-            );
-
-
-        if (
-            Number.isFinite(
-                value24h
-            ) &&
-            value24h === 0
-        ) {
-
-            return "none";
-
-        }
-
-
-        return "none";
+        return "unavailable";
 
     },
 
@@ -1632,14 +1637,14 @@ const MapController = {
                     ? this.normalizeSeverity(
                         point.severity
                     )
-                    : "none";
+                    : "unavailable";
 
 
             const baseStyle =
                 this.frostStyles[
                     severity
                 ] ||
-                this.frostStyles.none;
+                this.frostStyles.unavailable;
 
             /* A cor municipal vem do backend. */
             const territoryColor =
@@ -1717,7 +1722,7 @@ const MapController = {
                 this.precipitationStyles[
                     classification
                 ] ||
-                this.precipitationStyles.none
+                this.precipitationStyles.unavailable
             );
 
         }
@@ -4060,7 +4065,7 @@ const MapController = {
                 this.precipitationStyles[
                     classification
                 ] ||
-                this.precipitationStyles.none
+                this.precipitationStyles.unavailable
             );
         }
 
@@ -4089,7 +4094,7 @@ const MapController = {
                 this.frostStyles[
                     severity
                 ] ||
-                this.frostStyles.none;
+                this.frostStyles.unavailable;
 
             /* O backend é a autoridade da cor municipal. */
             return {
@@ -4544,7 +4549,7 @@ const MapController = {
             !severity
         ) {
 
-            return "none";
+            return "unavailable";
 
         }
 
@@ -4611,7 +4616,7 @@ const MapController = {
         }
 
 
-        return "none";
+        return "unavailable";
 
     },
 
@@ -6362,9 +6367,8 @@ const ChartController = {
        Não recalcula geadas ou tendência e não cria valores
        estáticos no frontend.
 
-       Como fallback de compatibilidade, temperatura e
-       precipitação podem ser calculadas a partir das séries
-       quando o campo correspondente do resumo não existir.
+       Se o resumo não fornecer um valor, a interface apresenta
+       indisponibilidade. O JavaScript não agrega as séries.
     ====================================================== */
 
     updatePeriodSummary(
@@ -6390,48 +6394,21 @@ const ChartController = {
                 ? period.resumo
                 : {};
 
-        const temperatures =
-            Array.isArray(period.temperatura)
-                ? period.temperatura
-                    .map(value => Number(value))
-                    .filter(Number.isFinite)
-                : [];
-
-        const precipitation =
-            Array.isArray(period.precipitacao)
-                ? period.precipitacao
-                    .map(value => Number(value))
-                    .filter(Number.isFinite)
-                : [];
-
         /*
          * ==================================================
          * 1 — TEMPERATURA MÉDIA
          *
-         * Prioridade absoluta para o valor consolidado pelo
-         * backend. O cálculo da série é somente fallback.
+         * Valor consolidado pelo backend.
          * ==================================================
          */
 
-        let temperatureAverage =
-            Number(summary.temperatura_media);
-
-        if (
-            !Number.isFinite(
-                temperatureAverage
-            )
-        ) {
-
-            temperatureAverage =
-                temperatures.length
-                    ? temperatures.reduce(
-                        (total, value) =>
-                            total + value,
-                        0
-                    ) / temperatures.length
-                    : null;
-
-        }
+        const rawTemperatureAverage = summary.temperatura_media;
+        const temperatureAverage =
+            rawTemperatureAverage === null ||
+            rawTemperatureAverage === undefined ||
+            rawTemperatureAverage === ""
+                ? null
+                : Number(rawTemperatureAverage);
 
         if (summaryItems[0]) {
 
@@ -6463,30 +6440,17 @@ const ChartController = {
          * ==================================================
          * 2 — PRECIPITAÇÃO ACUMULADA
          *
-         * Prioridade absoluta para o valor consolidado pelo
-         * backend. O cálculo da série é somente fallback.
+         * Valor consolidado pelo backend.
          * ==================================================
          */
 
-        let precipitationTotal =
-            Number(summary.precipitacao);
-
-        if (
-            !Number.isFinite(
-                precipitationTotal
-            )
-        ) {
-
-            precipitationTotal =
-                precipitation.length
-                    ? precipitation.reduce(
-                        (sum, value) =>
-                            sum + value,
-                        0
-                    )
-                    : null;
-
-        }
+        const rawPrecipitationTotal = summary.precipitacao;
+        const precipitationTotal =
+            rawPrecipitationTotal === null ||
+            rawPrecipitationTotal === undefined ||
+            rawPrecipitationTotal === ""
+                ? null
+                : Number(rawPrecipitationTotal);
 
         if (summaryItems[1]) {
 
@@ -6525,8 +6489,13 @@ const ChartController = {
          * ==================================================
          */
 
+        const rawFrostValue = summary.geadas;
         const frostValue =
-            Number(summary.geadas);
+            rawFrostValue === null ||
+            rawFrostValue === undefined ||
+            rawFrostValue === ""
+                ? null
+                : Number(rawFrostValue);
 
         if (summaryItems[2]) {
 
@@ -6538,9 +6507,7 @@ const ChartController = {
             if (valueElement) {
 
                 valueElement.textContent =
-                    Number.isFinite(
-                        frostValue
-                    )
+                    frostValue !== null && Number.isFinite(frostValue)
                         ? String(
                             summary.geadas
                         )

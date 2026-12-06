@@ -58,12 +58,12 @@
                         <small>
 
                             FRI:
-                            <strong>{{ insight.score }}</strong>
+                            <strong>{% if insight.score is not None %}{{ insight.score }}{% else %}--{% endif %}</strong>
 
                             &nbsp;|&nbsp;
 
                             Confiança:
-                            <strong>{{ insight.confidence }}</strong>
+                            <strong>{% if insight.confidence is not None %}{{ insight.confidence }}{% else %}--{% endif %}</strong>
 
                         </small>
 
@@ -87,12 +87,7 @@
 
                     </strong>
 
-                    <p>
-
-                        A plataforma ainda não possui dados
-                        suficientes para gerar análises.
-
-                    </p>
+                    <p>Nenhum insight foi fornecido para este contexto.</p>
 
                 </div>
 
@@ -101,6 +96,32 @@
         {% endif %}
 
     </div>
+
+    {% if recommendations %}
+        <div class="recommendations-list" aria-label="Recomendações fornecidas pelo backend">
+            <h3>Recomendações para {{ kpis.municipio_nome|default:"município de referência não informado" }}</h3>
+            {% for recommendation in recommendations %}
+                <article class="insight {{ recommendation.color|default:'secondary' }}">
+                    <i class="bi {{ recommendation.icon|default:'bi-clipboard-check' }}"></i>
+                    <div class="insight-content">
+                        <strong>{{ recommendation.title|default:"Recomendação" }}</strong>
+                        <p>{{ recommendation.recommendation|default:"Texto não fornecido." }}</p>
+                        {% if recommendation.severity is not None or recommendation.confidence is not None %}
+                            <small>
+                                {% if recommendation.severity is not None %}
+                                    Severidade informada: <strong>{{ recommendation.severity }}</strong>
+                                {% endif %}
+                                {% if recommendation.confidence is not None %}
+                                    {% if recommendation.severity is not None %}&nbsp;|&nbsp;{% endif %}
+                                    Confiança: <strong>{{ recommendation.confidence }}</strong>
+                                {% endif %}
+                            </small>
+                        {% endif %}
+                    </div>
+                </article>
+            {% endfor %}
+        </div>
+    {% endif %}
 
     <!-- ==========================================================
          RODAPÉ

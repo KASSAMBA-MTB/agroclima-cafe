@@ -1328,12 +1328,19 @@
 
     function buildGeadasPopup(point) {
 
+        const hasHistoricalRecords =
+            isFiniteNumber(point && point.historical_total_days) &&
+            Number(point.historical_total_days) > 0;
+
         const frostStatus =
-            point && point.frost
-                ? "Registro de geada"
-                : "Sem registro de geada";
+            !hasHistoricalRecords
+                ? "Histórico indisponível"
+                : point.frost
+                    ? "Registro de geada"
+                    : "Sem registro de geada";
 
         const occurrences =
+            hasHistoricalRecords &&
             isFiniteNumber(point && point.frost_occurrences)
                 ? formatInteger(point.frost_occurrences)
                 : MISSING;
@@ -1349,23 +1356,21 @@
             );
 
         const historicalDays =
+            hasHistoricalRecords &&
             isFiniteNumber(point && point.historical_frost_days)
                 ? formatInteger(point.historical_frost_days)
                 : MISSING;
 
-        const historicalTotal =
-            isFiniteNumber(point && point.historical_total_days)
-                ? formatInteger(point.historical_total_days)
-                : MISSING;
-
         const frequency =
             formatPercentage(
+                hasHistoricalRecords &&
                 isFiniteNumber(point && point.historical_frost_frequency)
                     ? Number(point.historical_frost_frequency)
                     : null
             );
 
         const episodes =
+            hasHistoricalRecords &&
             isFiniteNumber(point && point.historical_frost_episodes)
                 ? formatInteger(point.historical_frost_episodes)
                 : MISSING;

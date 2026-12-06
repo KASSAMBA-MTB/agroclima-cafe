@@ -127,6 +127,11 @@ class AgroClimateIndicatorServiceTests(unittest.TestCase):
         )
         self.assertIsNone(result["precipitation_1h_mm"])
         self.assertIsNone(result["precipitation_24h_mm"])
+        self.assertEqual(
+            result["precipitation_24h_class"],
+            AgroClimateIndicatorService.PRECIPITATION_CLASS_UNAVAILABLE,
+        )
+        self.assertEqual(result["precipitation_24h_class_label"], "Sem dado")
 
     def test_none_input_returns_empty_result(self):
         result = self.service.calculate(None)
@@ -142,6 +147,20 @@ class AgroClimateIndicatorServiceTests(unittest.TestCase):
         )
         self.assertIsNone(result["precipitation_1h_mm"])
         self.assertIsNone(result["precipitation_24h_mm"])
+        self.assertEqual(
+            result["precipitation_24h_class"],
+            AgroClimateIndicatorService.PRECIPITATION_CLASS_UNAVAILABLE,
+        )
+        self.assertEqual(result["precipitation_24h_class_label"], "Sem dado")
+
+    def test_observed_zero_precipitation_remains_no_rain(self):
+        result = self.service.calculate({"precipitation_24h_mm": 0})
+
+        self.assertEqual(
+            result["precipitation_24h_class"],
+            AgroClimateIndicatorService.PRECIPITATION_CLASS_NONE,
+        )
+        self.assertEqual(result["precipitation_24h_class_label"], "Sem chuva")
 
     def test_non_finite_values_do_not_create_indicators(self):
         for value in (
