@@ -248,3 +248,146 @@ O ajuste não duplica a sanitização da regra FRI: `KPIService` filtra o valor 
 - Commit funcional de consolidação publicado: `2c47f529e0309832de244dc0beff07fedde40c2e`. SHA remoto verificado após push: idêntico. O HEAD local após esta atualização documental será o commit seguinte, também publicado na mesma branch.
 - **Limitação externa:** o inventário legível registrou 91 diretórios inacessíveis; seus arquivos internos não podem ser classificados nem ter recuperação confirmada até existir acesso de leitura/listagem. A cópia em `%TEMP%\agroclima_recovery_20261217_212805` cobre 627 arquivos acessíveis e verificados, não o conteúdo oculto desses diretórios. Permanecem 401 entradas untracked visíveis no workspace, preservadas fora dos commits; sua classificação completa não foi concluída.
 - **Inicialização local:** `manage.py check` passou. O servidor foi iniciado para validação HTTP, mas `127.0.0.1:8765` recusou conexão no sandbox; não foi possível confirmar a resposta HTTP. Nenhum processo servidor foi deixado em execução.
+
+## Validação operacional e dependências locais — 2026-12-17
+
+### Rotas e execução HTTP
+
+- `agroclima/urls.py` inclui `dashboard.urls` na raiz e `clima.urls` em `clima/`. `dashboard/urls.py` mapeia `""` para `dashboard.views.home`, portanto a rota do Dashboard é `GET /`. `clima/urls.py` mapeia `single-run/forecast/` para `clima.views.single_run_forecast`, portanto a rota real é `GET /clima/single-run/forecast/`.
+- Antes da inicialização, `127.0.0.1:8765` estava livre. O servidor foi iniciado nesta execução com `.venv\Scripts\python.exe -u manage.py runserver 127.0.0.1:8765 --noreload`. Log: system check sem issues; Django 6.0.6; servidor anunciou `http://127.0.0.1:8765/`.
+- As duas requisições foram tentadas. `GET /`: sem código HTTP; conexão recusada pelo ambiente (`Impossível conectar-se ao servidor remoto`). `GET /clima/single-run/forecast/`: mesmo resultado. Não houve registros de requisição no log Django porque as conexões não chegaram ao servidor.
+- O startup avisou que existe uma migration não aplicada para `dashboard`. Nenhuma migration foi executada e o banco não foi alterado. O processo iniciado nesta execução foi encerrado por Ctrl+C; a verificação posterior confirmou a porta livre.
+
+### Dependências e demais untracked examinados
+
+- **Dependência de renderização confirmada:** `dashboard/templates/dashboard/home_v3.html` inclui `dashboard/components/hydric_pressure_panel.html` e aponta para `dashboard/css/hydric_pressure_panel.css`. O componente e a folha de estilo estão untracked. O template é necessário para a renderização do Dashboard; a ausência dele causa falha de template. O CSS é necessário para a apresentação do painel. O template consome o contexto regional que `DashboardService` já monta.
+- **Schemas CAPE:** os quatro JSON schemas em `schemas/pvca01-1-cape/` definem contratos para validação científica e ferramentas de governança. Não foram identificados como imports ou arquivos carregados pelo caminho HTTP do Dashboard ou de `single_run_forecast`; classificá-los como artefatos desse fluxo, não como dependências das duas rotas testadas.
+- **Backups, fixtures, testes, documentação e evidências:** não são carregados pelas rotas verificadas; permanecem preservados sem staging ou alteração. Não foi feita nova varredura geral.
+
+**Resultado:** a inicialização do Django ocorreu, mas a validação funcional HTTP ficou bloqueada pelo isolamento de rede local do sandbox. A rota principal tem dependências locais untracked identificadas; não foram adicionadas ao Git nesta atividade, conforme a instrução de não alterar Git. A migration pendente também permanece sem aplicação para respeitar a proibição de alteração do banco.
+## Resolução do bloqueio de conexão local — 2026-12-17
+
+### Causa comprovada e execução Windows
+
+- O executável confirmado foi `C:\Users\Walter\agroclima-cafe\.venv\Scripts\python.exe` (`sys.executable` apontou para o mesmo caminho). Antes da nova tentativa, não havia listener em `127.0.0.1:8765`.
+- Na tentativa anterior, o executor anunciou o servidor, mas a porta não aparecia para o cliente Windows separado e as duas conexões foram recusadas. A causa foi o isolamento de rede/processo entre o servidor iniciado pelo executor sandbox e o cliente local; não foi demonstrado bloqueio de firewall nem conflito de porta. Os processos da tentativa foram identificados pela linha de comando exata do runserver, encerrados, e a porta foi confirmada livre.
+- Para a execução confirmatória, servidor e cliente foram iniciados no mesmo processo Windows local, sem gravar logs em arquivos. O Django abriu `127.0.0.1:8765`, e o cliente conseguiu receber resposta HTTP. Isso confirma que o bind e a aplicação funcionam no ambiente Windows local quando ambos compartilham o mesmo contexto de rede. Nenhuma configuração, firewall ou arquivo além deste acompanhamento foi alterado.
+
+### Forecast: inspeção e resultado HTTP
+
+- `clima/views.py` valida os parâmetros e chama `SingleRunForecastQueryService`; este usa `SingleRunDomainService` e `SingleRunReadService`. A leitura executa consultas `get()`/`filter()` sobre `ClimateModelRun` e `ClimateForecastRecord`, sem coleta externa ou gravação. A chamada realizada usou uma identidade de RUN inexistente, portanto não causou efeito colateral.
+- `GET /clima/single-run/forecast/?source=OPEN_METEO&model=IFS&run_datetime=2026-12-01T00%3A00%3A00Z&lat=-22&lon=-46&cell_selection=nearest` retornou **404** com corpo `{"error": "RUN não encontrado."}`. A rota, o banco de leitura e a serialização JSON responderam pelo cliente local.
+
+### Rota principal e restrição de banco
+
+- `GET /` mapeia para `dashboard.views.home`. A cadeia chama `DashboardFacade` e `DashboardService._refresh_current_weather()`. O banco contém seis municípios. Para cada município, `WeatherService.update_current_weather()` pode chamar Open-Meteo, criar/reativar `WeatherStation`, gravar cache e persistir `WeatherObservation`.
+- **`GET /` não foi enviado.** Embora solicitado como teste, seu comportamento observado no código pode coletar dados externos e gravar no banco, o que conflita com a proibição explícita de alterar banco de dados e de executar efeitos colaterais sem autorização. Não há código HTTP para essa rota nesta validação; ela permanece não aprovada. Nenhuma migration foi aplicada.
+
+### Logs e estado final
+
+```text
+Performing system checks...
+System check identified no issues (0 silenced).
+You have 1 unapplied migration(s) ... dashboard.
+Django version 6.0.6, using settings 'agroclima.settings'
+Starting development server at http://127.0.0.1:8765/
+Not Found: /clima/single-run/forecast/
+[17/Dec/2026 22:16:03] "GET /clima/single-run/forecast/?... HTTP/1.1" 404 37
+```
+
+O subprocesso Python criado pela validação foi encerrado pelo próprio harness após a requisição; não houve traceback Django. Verificação final: processo de servidor encerrado e porta `8765` livre. O código de saída reportado pelo subprocesso após `terminate()` foi `1`; a resposta HTTP 404 e o log de requisição foram recebidos antes do encerramento.
+
+**Conclusão:** a conexão recusada anterior foi resolvida para execução e cliente no mesmo contexto Windows local. A rota forecast foi validada com resposta HTTP real 404 e sem efeitos colaterais. A rota `/` permanece deliberadamente não testada por seu efeito de coleta/gravação incompatível com as restrições desta execução.
+## Diagnóstico read-only do HTTP 404 — origem do RUN — 2026-12-17
+
+### Fluxo e identidade consultada
+
+1. `agroclima/urls.py` monta `clima.urls` sob `clima/`; `clima/urls.py` associa `single-run/forecast/` à view `clima.views.single_run_forecast`.
+2. A view exige os parâmetros `source`, `model`, `run_datetime`, `lat`, `lon` e `cell_selection`. Converte `run_datetime` ISO-8601 para datetime timezone-aware e `lat`/`lon` para `Decimal`.
+3. `SingleRunForecastQueryService.get_forecast()` encaminha os seis valores para `SingleRunDomainService.get_context()`.
+4. `SingleRunDomainService` chama `SingleRunReadService.get_run()`, que executa `ClimateModelRun.objects.get()` com igualdade exata nos seis campos. Não procura por PK, não faz fallback por data/modelo/coordenadas aproximadas e não adquire RUN.
+5. A identidade única é armazenada em `ClimateModelRun` (`clima_climatemodelrun`), pela constraint `climate_model_run_identity_uniq`. As observações horárias ficam em `ClimateForecastRecord` (`clima_climateforecastrecord`), ligadas por FK `model_run`; sua constraint é RUN + forecast_datetime + variable.
+6. Se o `.get()` não encontra exatamente uma linha, Django levanta `ClimateModelRun.DoesNotExist`; a view captura a exceção e devolve JSON 404 `{"error": "RUN não encontrado."}`. Parâmetro ausente ou datetime/coordenada inválidos retornam 400 antes da consulta.
+
+### Consulta ao banco e resultado
+
+Foi usado `manage.py shell` apenas para consultas ORM de leitura (`COUNT`, `GROUP BY` por source, filtro de identidade e listagem de campos de identidade). Não houve INSERT, UPDATE, DELETE, migration ou nova chamada HTTP.
+
+- Tabelas consultadas: `clima_climatemodelrun` e `clima_climateforecastrecord`.
+- RUNs persistidos: **3**. Registros de forecast: **2.016**. Cada RUN listado possui **672** registros.
+- Agrupamento por source: somente `open_meteo_single_runs` (3 RUNs).
+- Identidade da requisição que produziu o 404 real: `source=OPEN_METEO`, `model=IFS`, `run_datetime=2026-12-01T00:00:00Z`, `lat=-22`, `lon=-46`, `cell_selection=nearest`. Filtro exato: **0 linhas**; também não há RUN em 2026-12-01.
+- Registros existentes:
+
+| ID | source | model | run_datetime UTC | lat | lon | cell_selection | registros |
+|---:|---|---|---|---:|---:|---|---:|
+| 3 | `open_meteo_single_runs` | `ecmwf_ifs025` | 2026-04-02 00:00 | -21.750000 | -46.500000 | `land` | 672 |
+| 4 | `open_meteo_single_runs` | `ecmwf_ifs025` | 2026-04-15 00:00 | -21.750000 | -46.500000 | `land` | 672 |
+| 1 | `open_meteo_single_runs` | `ecmwf_ifs025` | 2026-10-03 00:00 | -21.750000 | -46.500000 | `land` | 672 |
+
+Logo, há RUNs persistidos que atendem ao contrato, mas nenhum atende à identidade da URL anterior. O RUN id 1, por exemplo, é identificado pela chave composta `open_meteo_single_runs / ecmwf_ifs025 / 2026-10-03T00:00:00Z / -21.750000 / -46.500000 / land`. A view não aceita o ID `1` isoladamente.
+
+### Causa comprovada e correção mínima recomendada
+
+O 404 foi causado por identidade incompatível com a persistência, e não por ausência total de RUNs, coleta externa, falha de serialização ou tabela inexistente. A URL anterior usou `OPEN_METEO` em vez do valor de escolha persistido `open_meteo_single_runs`; `IFS` em vez de `ecmwf_ifs025`; data sem RUN; coordenadas `-22/-46` em vez da célula persistida `-21.750000/-46.500000`; e `nearest` em vez de `land`. A consulta exige igualdade exata em todos os seis campos.
+
+**Recomendação mínima, não executada:** para consultar um RUN já persistido, construir a URL a partir da identidade canônica completa retornada/armazenada para aquele RUN, preservando source, model, datetime com timezone, coordenadas da célula e cell_selection. Não trocar por um PK, por coordenadas requisitadas aproximadas, nem por aliases como `OPEN_METEO` sem mudar formalmente o contrato. A request correta para o RUN id 1 usaria os seis valores listados acima.
+
+### Testes existentes e contrato
+
+- `clima/test_views_G7_5_CONSUMIDOR_OPERACIONAL_V1.py`, classe `SingleRunForecastViewTests`: cria fixture com source `open_meteo_single_runs`, model `ecmwf_ifs025`, RUN `2026-10-03T00:00:00Z`, coordenadas Decimal e `land`; testa HTTP 200 e preservação do contrato. O teste `test_unknown_run_returns_404` altera a data para 2026-10-04 e espera 404; parâmetros ausentes esperam 400 e POST espera 405.
+- `clima/test_single_run_forecast_query_service.py`: verifica repasse da identidade e preservação/ordenação do payload pelo serviço.
+- `clima/test_single_run_forecast_query_integration_G7_5_V1.py`: cria RUN e 672 forecast records e confere contagens, variáveis, provenance e `MISSING` sem converter para zero.
+
+Esses testes confirmam o contrato da implementação: RUN existente com identidade exata resulta em 200; identidade não persistida resulta em 404. Não foram executados testes nesta etapa nem reexecutada a rota.
+## Investigação do consumidor e identidade canônica — 2026-12-17
+
+### Chamador da rota
+
+Busca literal por `single-run/forecast/` em `dashboard` e `clima` encontrou somente a declaração em `clima/urls.py` e chamadas nos testes de view. A busca no código de produção por `single_run_forecast`, `cell_selection` e pelos valores canônicos não encontrou frontend, serviço, template ou outro chamador montando essa URL. Portanto, não há arquivo/função de produção responsável por transmitir os seis parâmetros de forma incorreta.
+
+A URL que produziu o 404 em 2026-12-17 foi montada manualmente pelo diagnóstico anterior, não por um consumidor da aplicação: `source=OPEN_METEO`, `model=IFS`, `run_datetime=2026-12-01T00:00:00Z`, `lat=-22`, `lon=-46`, `cell_selection=nearest`. O filtro exato não encontra linha porque essa identidade não corresponde às identidades persistidas.
+
+### Consulta de confirmação, somente leitura
+
+Consulta ORM em `ClimateModelRun` com `Count('records')`; nenhuma escrita. Resultado atual: três RUNs e 2.016 registros, 672 por RUN. As identidades completas continuam:
+
+| id (metadado; a rota não consulta por PK) | source | model | run_datetime UTC | lat | lon | cell_selection | registros |
+|---:|---|---|---|---:|---:|---|---:|
+| 3 | `open_meteo_single_runs` | `ecmwf_ifs025` | 2026-04-02T00:00:00Z | -21.750000 | -46.500000 | `land` | 672 |
+| 4 | `open_meteo_single_runs` | `ecmwf_ifs025` | 2026-04-15T00:00:00Z | -21.750000 | -46.500000 | `land` | 672 |
+| 1 | `open_meteo_single_runs` | `ecmwf_ifs025` | 2026-10-03T00:00:00Z | -21.750000 | -46.500000 | `land` | 672 |
+
+A consulta usa a chave composta exata `source + model + run_datetime + lat + lon + cell_selection`. Não há seleção automática, alias, busca aproximada ou fallback.
+
+### Comparação e decisão de correção
+
+| Campo | URL manual que retornou 404 | RUN persistido selecionável (exemplo id 1) |
+|---|---|---|
+| `source` | `OPEN_METEO` | `open_meteo_single_runs` |
+| `model` | `IFS` | `ecmwf_ifs025` |
+| `run_datetime` | `2026-12-01T00:00:00Z` | `2026-10-03T00:00:00Z` |
+| `lat` | `-22` | `-21.750000` |
+| `lon` | `-46` | `-46.500000` |
+| `cell_selection` | `nearest` | `land` |
+
+A identidade canônica utilizável deve vir do RUN explicitamente escolhido, por exemplo os seis valores do id 1 acima; datas/coordenadas não devem ser fixadas em código. **Não foi feita correção funcional:** o repositório não contém o consumidor de produção a alterar. Criar um novo seletor ou escolher um dos três RUNs sem requisito de produto seria inventar comportamento, contrariando a seleção explícita solicitada. A view e sua igualdade exata permaneceram intactas. Correção mínima recomendada ao responsável pelo consumidor ainda não identificado: obter a identidade completa do RUN escolhido na origem operacional já prevista e transmitir os seis campos sem aliases/conversões que mudem a identidade.
+
+### Testes e integridade
+
+- `clima/test_views_G7_5_CONSUMIDOR_OPERACIONAL_V1.py`, classe `SingleRunForecastViewTests`, constrói URL e fixture com a identidade canônica (`open_meteo_single_runs`, `ecmwf_ifs025`, `2026-10-03T00:00:00Z`, coordenadas Decimal e `land`). O teste de identidade existente espera 200; `test_unknown_run_returns_404` muda a data para 2026-10-04 e espera 404. Também cobre 400 para parâmetros ausentes e 405 para POST.
+- `clima/test_single_run_forecast_query_service.py` cobre repasse dos campos e serialização do serviço; `clima/test_single_run_forecast_query_integration_G7_5_V1.py` cobre RUN e registros persistidos em fixture.
+- Os testes foram inspecionados, mas não executados nesta atividade para evitar que o runner crie ou altere bancos de teste. Nenhum RUN ou forecast record foi modificado. A consulta final confirmou novamente 3 RUNs e 2.016 registros.
+- Alteração desta atividade: somente este acompanhamento executivo. Nenhum arquivo funcional, configuração, migration ou referência Git foi alterado.
+## Validação final do endpoint Single-Run — 2026-12-17
+
+- Consulta ORM somente leitura antes do GET confirmou `ClimateModelRun` id `1`: `source=open_meteo_single_runs`, `model=ecmwf_ifs025`, `run_datetime=2026-10-03T00:00:00+00:00`, `lat=-21.750000`, `lon=-46.500000`, `cell_selection=land`; existem 672 `ClimateForecastRecord` relacionados.
+- Executável do cliente e servidor: `C:\Users\Walter\agroclima-cafe\.venv\Scripts\python.exe`. A porta `127.0.0.1:8765` estava livre antes da execução.
+- Foi feita exatamente uma requisição GET local, sem acessar `/`:
+  `/clima/single-run/forecast/?source=open_meteo_single_runs&model=ecmwf_ifs025&run_datetime=2026-10-03T00%3A00%3A00Z&lat=-21.750000&lon=-46.500000&cell_selection=land`
+- Resposta: **HTTP 200**, 57.143 bytes. JSON: `contract_version=1.0`, `frequency=HOURLY`, RUN id `1` com os seis campos da identidade correspondentes; `forecast_count=48`, `record_count=672`, 14 variáveis. O primeiro horário é `2026-10-03T00:00:00Z`; precipitação está `value=null`, `value_status=MISSING`, coerente com os registros persistidos. Último horário: `2026-10-04T23:00:00Z`.
+- Log Django: system check sem issues; Django 6.0.6; servidor iniciou em `http://127.0.0.1:8765/`; uma linha de acesso para o GET acima com `200 57143`. O startup avisou sobre migration pendente de `dashboard`; nenhuma migration foi aplicada.
+- O processo temporário foi encerrado pelo harness após a resposta. O código de saída `1` decorre do encerramento solicitado via `terminate()`, sem traceback ou erro Django. Verificação final: processo `26444` encerrado e porta `8765` livre.
+- Nenhum teste automatizado, GET `/`, coleta externa, escrita no banco ou alteração de Git/configuração foi realizado nesta validação.
+
+**Critério de aceite atendido:** o endpoint devolveu HTTP 200 para a identidade confirmada no banco e a resposta correspondeu aos 48 horários/672 registros persistidos.
