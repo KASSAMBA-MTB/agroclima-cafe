@@ -25,6 +25,7 @@ Versão..........: 2.12 — correção da integração da ETo corrente no gráfi
 ===============================================================================
 """
 
+import math
 from statistics import mean
 
 from django.utils import timezone
@@ -703,16 +704,18 @@ class ChartService:
         for value in values:
             if value is None:
                 continue
+            if isinstance(value, bool):
+                continue
 
             try:
-                valid.append(
-                    float(value)
-                )
+                number = float(value)
             except (
                 TypeError,
                 ValueError,
             ):
                 continue
+            if math.isfinite(number):
+                valid.append(number)
 
         return valid
 

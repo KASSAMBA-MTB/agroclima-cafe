@@ -32,6 +32,7 @@ from core.intelligence.hail_threshold_classification_service import HailThreshol
 
 from datetime import timedelta
 import logging
+import math
 
 from clima.models import (
     HistoricalWeatherDaily,
@@ -623,14 +624,14 @@ class DashboardService:
                 },
             )
 
-            summary["total_records"] += 1
-
             minimum = self._to_float(
                 record.temperatura_minima
             )
 
-            if minimum is None:
+            if minimum is None or not math.isfinite(minimum):
                 continue
+
+            summary["total_records"] += 1
 
             if (
                 summary["minimum_temperature"] is None
@@ -1057,7 +1058,7 @@ class DashboardService:
                 )
             )
 
-            if historical is None:
+            if historical is None or historical["total_records"] == 0:
 
                 enriched["frost"] = None
                 enriched["frost_occurrences"] = None
@@ -1895,7 +1896,14 @@ class DashboardService:
             for name in names:
                 value = getattr(dto, name, None)
                 if value is not None:
-                    return self._to_float(value)
+                    if isinstance(value, bool):
+                        return None
+                    number = self._to_float(value)
+                    return (
+                        number
+                        if number is not None and math.isfinite(number)
+                        else None
+                    )
             return None
 
         def aggregate(values):
@@ -1903,10 +1911,28 @@ class DashboardService:
                 return None
             if any(value is None for value in values):
                 return None
-            return sum(values) / len(values)
+            scale = max(abs(value) for value in values)
+            if scale == 0:
+                return 0.0
+            return (
+                sum(value / scale for value in values)
+                / len(values)
+                * scale
+            )
+
+        def temperature_value(dto):
+            for name in ("temperature", "temperatura"):
+                raw_value = getattr(dto, name, None)
+                if raw_value is None:
+                    continue
+                if isinstance(raw_value, bool):
+                    return None
+                value = self._to_float(raw_value)
+                return value if value is not None and math.isfinite(value) else None
+            return None
 
         temperature_values = [
-            dto_value(dto, "temperature", "temperatura")
+            temperature_value(dto)
             for dto in dto_by_name.values()
             if dto is not None
         ]

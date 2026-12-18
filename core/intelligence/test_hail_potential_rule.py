@@ -1,3 +1,4 @@
+
 """
 Testes da HailPotentialRule — MP-01.11
 
@@ -85,6 +86,22 @@ class HailPotentialRuleTests(unittest.TestCase):
         )
         self.assertIsNone(result["experimental_evaluation"]["potential_level"])
         self.assertFalse(result["experimental_evaluation"]["operational"])
+
+    def test_rule_discards_unapproved_potential_level(self):
+        original_evaluate = self.rule.service.evaluate
+
+        def evaluate_with_unapproved_level(context):
+            payload = original_evaluate(context).as_dict()
+            payload["potential_level"] = "HIGH"
+            return payload
+
+        self.rule.service.evaluate = evaluate_with_unapproved_level
+        try:
+            result = self.rule.evaluate(self.context)
+        finally:
+            self.rule.service.evaluate = original_evaluate
+
+        self.assertIsNone(result["potential_level"])
 
     def test_missing_required_data(self):
         context = dict(self.context)

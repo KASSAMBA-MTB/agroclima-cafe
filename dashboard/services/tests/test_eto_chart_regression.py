@@ -100,6 +100,125 @@ class EToChartRegressionTests(TestCase):
         self.assertEqual(result["eto_mm_day"], 3.76)
         self.assertEqual(result["municipios"], 6)
 
+    def test_kpi_service_preserves_canonical_regional_rain_values(self):
+        """A observação de referência não substitui valores regionais canônicos."""
+        service = KPIService()
+        context = self._build_kpi_context()
+        context["rain_now"] = False
+        context["precipitation_1h_mm"] = 1.5
+        context["observation"] = MagicMock(
+            rain_now=True,
+            chuva_agora=True,
+            precipitation_1h_mm=9.0,
+            precipitacao_1h=9.0,
+        )
+
+        with patch(
+            "dashboard.services.kpi_service.Municipio.objects.count",
+            return_value=6,
+        ), patch(
+            "dashboard.services.kpi_service.Municipio.objects.all",
+        ) as all_municipios, patch.object(
+            service.iac,
+            "calculate",
+            return_value={
+                "index": 50.0,
+                "classification": "Moderado",
+                "color": "#999999",
+                "icon": "bi-dash-circle",
+                "scores": {},
+            },
+        ), patch.object(
+            service,
+            "_get_historical_frost_context",
+            return_value=self._build_historical_frost_context(),
+        ):
+            all_municipios.return_value.order_by.return_value = [
+                context["municipio"]
+            ]
+            result = service.get_kpis(canonical_context=context)
+
+        self.assertIs(result["chuva_agora"], False)
+        self.assertEqual(result["precipitacao_1h"], 1.5)
+
+    def test_kpi_service_does_not_fill_missing_canonical_rain_with_local_value(self):
+        """Lacuna regional permanece indisponível mesmo com observação local."""
+        service = KPIService()
+        context = self._build_kpi_context()
+        context["rain_now"] = None
+        context["precipitation_1h_mm"] = None
+        context["observation"] = MagicMock(
+            rain_now=True,
+            precipitation_1h_mm=9.0,
+        )
+
+        with patch(
+            "dashboard.services.kpi_service.Municipio.objects.count",
+            return_value=6,
+        ), patch(
+            "dashboard.services.kpi_service.Municipio.objects.all",
+        ) as all_municipios, patch.object(
+            service.iac,
+            "calculate",
+            return_value={
+                "index": 50.0,
+                "classification": "Moderado",
+                "color": "#999999",
+                "icon": "bi-dash-circle",
+                "scores": {},
+            },
+        ), patch.object(
+            service,
+            "_get_historical_frost_context",
+            return_value=self._build_historical_frost_context(),
+        ):
+            all_municipios.return_value.order_by.return_value = [
+                context["municipio"]
+            ]
+            result = service.get_kpis(canonical_context=context)
+
+        self.assertIsNone(result["chuva_agora"])
+        self.assertIsNone(result["precipitacao_1h"])
+
+    def test_kpi_service_uses_legacy_rain_values_when_canonical_keys_are_absent(self):
+        """Contextos legados sem as chaves canônicas mantêm compatibilidade."""
+        service = KPIService()
+        context = self._build_kpi_context()
+        context.pop("rain_now")
+        context.pop("precipitation_1h_mm")
+        context["observation"] = MagicMock(
+            rain_now=True,
+            precipitation_1h_mm=0.0,
+        )
+
+        with patch(
+            "dashboard.services.kpi_service.Municipio.objects.count",
+            return_value=6,
+        ), patch(
+            "dashboard.services.kpi_service.Municipio.objects.all",
+        ) as all_municipios, patch.object(
+            service.iac,
+            "calculate",
+            return_value={
+                "index": 50.0,
+                "classification": "Moderado",
+                "color": "#999999",
+                "icon": "bi-dash-circle",
+                "scores": {},
+            },
+        ), patch.object(
+            service,
+            "_get_historical_frost_context",
+            return_value=self._build_historical_frost_context(),
+        ):
+            all_municipios.return_value.order_by.return_value = [
+                context["municipio"]
+            ]
+            result = service.get_kpis(canonical_context=context)
+
+        self.assertIs(result["chuva_agora"], True)
+        self.assertEqual(result["precipitacao_1h"], 0.0)
+
     def test_chart_today_uses_persisted_eto_source(self):
         """O perÃodo Hoje deve utilizar a ETo fornecida por _get_today_eto()."""
         current_kpis = {

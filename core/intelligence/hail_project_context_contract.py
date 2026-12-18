@@ -1,7 +1,7 @@
-"""Contrato canÃ´nico do contexto global de avaliaÃ§Ã£o meteorolÃ³gica de granizo.
+"""Contrato canônico do contexto global de avaliação meteorológica de granizo.
 
-Transporta avaliaÃ§Ãµes municipais jÃ¡ calculadas. NÃ£o define limiares, nÃ£o
-classifica potencial e nÃ£o representa ocorrÃªncia factual de granizo.
+Transporta avaliações municipais já calculadas. Não define limiares, não
+classifica potencial e não representa ocorrência factual de granizo.
 """
 from dataclasses import dataclass
 from typing import Any
@@ -45,7 +45,7 @@ class HailProjectContextContract:
     ) -> "HailProjectContextContract":
         """Normalize an existing municipal assessment without recalculation."""
         if not isinstance(hail, dict):
-            raise TypeError("hail deve ser um dicionÃ¡rio de avaliaÃ§Ã£o municipal")
+            raise TypeError("hail deve ser um dicionário de avaliação municipal")
 
         status = hail.get("assessment_status")
         if not isinstance(status, str) or not status.strip():

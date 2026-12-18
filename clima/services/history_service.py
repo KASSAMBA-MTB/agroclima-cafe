@@ -49,6 +49,7 @@ A camada de inteligência não pertence a este serviço.
 """
 
 from datetime import timedelta
+from math import isfinite
 
 from django.db.models import Avg, Min, Max
 from django.utils import timezone
@@ -1009,12 +1010,19 @@ class HistoryService:
         ):
             return None
 
-        total = sum(
-            float(
-                precipitation_by_date[data]
-            )
-            for data in expected_dates
-        )
+        daily_values = []
+        for data in expected_dates:
+            try:
+                value = float(precipitation_by_date[data])
+            except (TypeError, ValueError, OverflowError):
+                return None
+            if not isfinite(value):
+                return None
+            daily_values.append(value)
+
+        total = sum(daily_values)
+        if not isfinite(total):
+            return None
 
         return round(total, 1)
 

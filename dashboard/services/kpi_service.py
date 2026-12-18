@@ -24,6 +24,8 @@ Versão..........: 2.7
 ===============================================================================
 """
 
+from math import isfinite
+
 from django.utils import timezone
 
 from core.intelligence.agroclima_index import AgroClimaIndex
@@ -167,20 +169,26 @@ class KPIService:
             canonical_context.get("cloud_cover")
         )
 
-        # Compatibilidade com WeatherObservation legado.
-        rain_now = self._weather_value(
-            observation,
-            "rain_now",
-            "chuva_agora",
-        )
+        # O contexto canônico já aplica a regra regional de disponibilidade.
+        # Só usa o modelo legado quando um consumidor antigo não forneceu a
+        # chave; um valor None canônico deve continuar significando indisponível.
+        if "rain_now" not in canonical_context:
+            rain_now = self._weather_value(
+                observation,
+                "rain_now",
+                "chuva_agora",
+            )
 
-        precipitation_1h = self._to_float(
-            self._weather_value(
+        precipitation_1h_value = canonical_context.get(
+            "precipitation_1h_mm"
+        )
+        if "precipitation_1h_mm" not in canonical_context:
+            precipitation_1h_value = self._weather_value(
                 observation,
                 "precipitation_1h_mm",
                 "precipitacao_1h",
             )
-        )
+        precipitation_1h = self._to_float(precipitation_1h_value)
 
         # ======================================================
         # ÍNDICE AGROCLIMA
@@ -539,11 +547,14 @@ class KPIService:
         minimum_temperature = None
 
         for record in records:
+            raw_minimum = record.temperatura_minima
+            if isinstance(raw_minimum, bool):
+                continue
             minimum = self._to_float(
-                record.temperatura_minima
+                raw_minimum
             )
 
-            if minimum is None:
+            if minimum is None or not isfinite(minimum):
                 continue
 
             # A frequência usa somente dias com temperatura mínima válida.

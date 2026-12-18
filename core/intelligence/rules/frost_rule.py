@@ -90,6 +90,8 @@ class FrostRule(BaseRule):
         historical = context.get(
             "historical_frost"
         )
+        if not isinstance(historical, bool):
+            historical = None
 
         historical_total_days = context.get(
             "historical_total_days"
@@ -110,6 +112,13 @@ class FrostRule(BaseRule):
         historical_min_temperature = context.get(
             "historical_min_temperature"
         )
+
+        # Invalid telemetry is unavailable evidence, not a measured value.
+        temperature = self._finite_context_number(temperature)
+        humidity = self._finite_context_number(humidity)
+        wind = self._finite_context_number(wind)
+        cloud = self._finite_context_number(cloud)
+        altitude = self._finite_context_number(altitude)
 
         # ------------------------------------------------------
         # Data de análise
@@ -324,6 +333,22 @@ class FrostRule(BaseRule):
 
             "created_at": analysis_date,
         }
+
+    @staticmethod
+    def _finite_context_number(value):
+        if value is None or isinstance(value, bool):
+            return None
+        try:
+            number = float(value)
+        except (TypeError, ValueError, OverflowError):
+            return None
+        return number if math.isfinite(number) else None
+
+    @staticmethod
+    def _valid_count(value):
+        if value is None or value < 0 or not value.is_integer():
+            return None
+        return value
 
     # ==========================================================
     # SCORES
@@ -552,6 +577,29 @@ class FrostRule(BaseRule):
         O histórico não inventa risco: ausência de ocorrência
         produz contribuição zero.
         """
+
+        historical = historical if isinstance(historical, bool) else None
+        total_days = self._finite_context_number(total_days)
+        frost_days = self._finite_context_number(frost_days)
+        frequency = self._finite_context_number(frequency)
+        episodes = self._finite_context_number(episodes)
+        minimum_temperature = self._finite_context_number(minimum_temperature)
+
+        total_days = self._valid_count(total_days)
+        frost_days = self._valid_count(frost_days)
+        episodes = self._valid_count(episodes)
+
+        if frequency is not None and not 0 <= frequency <= 1:
+            frequency = None
+
+        if (
+            total_days is not None
+            and frost_days is not None
+            and frost_days > total_days
+        ):
+            total_days = None
+            frost_days = None
+            frequency = None
 
         if (
             total_days is None

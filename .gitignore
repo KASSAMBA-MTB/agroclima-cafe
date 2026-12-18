@@ -20,3 +20,9 @@ venv/
 
 # Logs
 *.log
+
+# Node.js
+node_modules/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

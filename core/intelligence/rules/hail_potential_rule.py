@@ -1,31 +1,31 @@
 """
-AgroClima CafÃ©
+AgroClima Café
 
-Hail Potential Rule â€” MP-01.11
+Hail Potential Rule — MP-01.11
 
-Regra especialista de integraÃ§Ã£o do potencial meteorolÃ³gico de granizo
-Ã  arquitetura BaseRule / RuleEngine.
+Regra especialista de integração do potencial meteorológico de granizo
+à arquitetura BaseRule / RuleEngine.
 
 Responsabilidades
 -----------------
 - consumir exclusivamente o HailPotentialService;
 - adaptar HailPotentialContract para o contrato do RuleEngine;
-- preservar CAPE, shear 925â€“500 hPa e CAPE-SHEAR;
+- preservar CAPE, shear 925–500 hPa e CAPE-SHEAR;
 - preservar provenance, drivers e data_quality;
-- representar ausÃªncia de dados como INSUFFICIENT_DATA;
-- nÃ£o criar classificaÃ§Ã£o normativa enquanto os limiares nÃ£o estiverem
+- representar ausência de dados como INSUFFICIENT_DATA;
+- não criar classificação normativa enquanto os limiares não estiverem
   homologados;
-- nÃ£o gerar score, probabilidade, alerta ou recomendaÃ§Ã£o;
-- nÃ£o alterar FRI ou qualquer regra existente.
+- não gerar score, probabilidade, alerta ou recomendação;
+- não alterar FRI ou qualquer regra existente.
 
 Canal
 -----
 context
 
-A utilizaÃ§Ã£o de "context" impede que o resultado seja enviado
+A utilização de "context" impede que o resultado seja enviado
 automaticamente ao InsightEngine ou ao AlertEngine.
 
-VersÃ£o: 1.0
+Versão: 1.0
 """
 
 from core.intelligence.base_rule import BaseRule
@@ -39,15 +39,15 @@ class HailPotentialRule(BaseRule):
     """
     Integra o HailPotentialService ao contrato BaseRule.
 
-    A regra Ã© deliberadamente fina: nÃ£o reproduz nenhum cÃ¡lculo do
-    serviÃ§o e nÃ£o cria novos critÃ©rios meteorolÃ³gicos.
+    A regra é deliberadamente fina: não reproduz nenhum cálculo do
+    serviço e não cria novos critérios meteorológicos.
     """
 
     id = "HAIL_POTENTIAL_001"
     name = "Hail Potential Rule"
     description = (
-        "AvaliaÃ§Ã£o do potencial meteorolÃ³gico de ambiente favorÃ¡vel "
-        "a granizo, sem probabilidade ou classificaÃ§Ã£o normativa."
+        "Avaliação do potencial meteorológico de ambiente favorável "
+        "a granizo, sem probabilidade ou classificação normativa."
     )
 
     VERSION = "1.0"
@@ -59,9 +59,9 @@ class HailPotentialRule(BaseRule):
 
     def evaluate(self, context):
         """
-        Executa o serviÃ§o canÃ´nico e adapta seu contrato para o RuleEngine.
+        Executa o serviço canônico e adapta seu contrato para o RuleEngine.
 
-        A ausÃªncia de dados permanece explicitamente como
+        A ausência de dados permanece explicitamente como
         INSUFFICIENT_DATA.
         """
 
@@ -109,15 +109,15 @@ class HailPotentialRule(BaseRule):
         # ------------------------------------------------------
         # Estado normativo
         # ------------------------------------------------------
-        # Enquanto os limiares de classificaÃ§Ã£o nÃ£o estiverem
+        # Enquanto os limiares de classificação não estiverem
         # homologados, potential_level permanece None.
-        # A regra nÃ£o inventa uma classificaÃ§Ã£o.
+        # A regra não inventa uma classificação.
         # ------------------------------------------------------
 
-        result.setdefault("potential_level", None)
+        result["potential_level"] = None
 
         # ------------------------------------------------------
-        # ProveniÃªncia da regra
+        # Proveniência da regra
         # ------------------------------------------------------
 
         provenance = result.get("provenance")
